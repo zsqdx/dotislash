@@ -14,10 +14,10 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 ## Getting started
 
 <details><summary>How do I start?</summary>
-<p>Open the app and tap <strong>Download and start</strong>. The AI model downloads once, about 2.5 GB on most iPhones, and after that the app works without a connection. Then type a message, tap a suggestion, or tap the waveform to talk.</p></details>
+<p>Open the app and tap <strong>Download and start</strong>. The Dot companion model downloads once (about 1 GB), and after that the app works without a connection. Then type a message, tap a suggestion, or tap the waveform to talk.</p></details>
 
 <details><summary>Which model should I choose?</summary>
-<p>The welcome page picks one for your iPhone: Standard where it has 8 GB of memory or more, Lite otherwise. Both read photos and look things up on the web. The Models page lists every size, from Lite to Max, and says so if your iPhone doesn't have the memory for one. See <a href="/models/">Models</a> for sizes and requirements.</p></details>
+<p>The welcome page downloads Dot, a fast everyday companion that reads photos, speaks naturally, and searches the web when needed. On iPhones with 8 GB of memory or more, you can also download Pro (a 35B model) for heavier tasks and Dig deeper research; on 6 GB iPhones, Standard adds deeper reasoning. The Models page shows only what your iPhone can run. See <a href="/models/">Models</a> for sizes and requirements.</p></details>
 
 <details><summary>A download is taking a long time.</summary>
 <p>The page shows the speed while it downloads. Keep the app open on Wi-Fi for the fastest download; it carries on in the background if you leave. If it says "Waiting for Wi-Fi…", join a Wi-Fi network, or turn on <strong>Settings → Downloads → Use cellular data</strong> and download again. A download that stops picks up where it left off when it can.</p></details>
@@ -60,10 +60,10 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 ## Plans and purchases
 
 <details><summary>What is free, and what does Pro add?</summary>
-<p>Free: the Lite model without limits, chat, web search, reading files and photos, first aid, and the app lock. Free use also includes 20 Standard replies and 5 Pro replies a day, 3 slide decks, documents or games a week, Dig deeper once a day, and one scheduled task. <strong>Dotislash Pro</strong> removes these limits. <strong>Dotislash Max</strong> adds the 180B Max model, on iPhones with 12 GB of memory.</p></details>
+<p>Free: Dot without limits, chat, voice, web search, reading files and photos, first aid, and the app lock. Free use also includes 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, Dig deeper once a day, and one scheduled task. <strong>Dotislash Pro</strong> removes all of these limits.</p></details>
 
 <details><summary>How much does it cost?</summary>
-<p>Pro: $59.99 a year with a 14-day free trial, $7.99 a week, or $149.99 once. Max: $99.99 a year with a 14-day free trial. Prices in other countries are set by the App Store and shown in the app before you buy.</p></details>
+<p>Pro: $59.99 a year with a 14-day free trial, or $149.99 once for lifetime access. Prices in other countries are set by the App Store and shown in the app before you buy.</p></details>
 
 <details><summary>How do I cancel, or get a refund?</summary>
 <p>Open <strong>Settings → Plan → Manage subscription</strong> in the app, or Settings → your name → Subscriptions on your iPhone. Cancel at least a day before the trial or the period ends and you won't be charged again. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>

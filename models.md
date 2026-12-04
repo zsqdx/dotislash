@@ -1,15 +1,21 @@
 ---
 layout: default
 title: "Dotislash Models: AI Models That Run on Your iPhone"
-description: "The AI models Dotislash runs on the iPhone, from a small one for older iPhones to a 35B model on 8 GB iPhones and a 180B model on 12 GB iPhones."
+description: "The AI models Dotislash runs on the iPhone, from the instant Dot companion to a 35B Pro model on iPhones with 8 GB of memory or more."
 permalink: /models/
 ---
 
 # Models
 
-*Last updated: November 22, 2026*
+*Last updated: December 4, 2026*
 
 Dotislash runs its AI models on the iPhone itself. You pick a size on the Models page; the app offers the ones your iPhone has the memory for, and downloads no others.
+
+## Dot
+
+**1.05 GB download · for an iPhone with 4 GB of memory or more · free without limits**
+
+The instant, cool-running daily companion. Answers in under a second, reads photos on-device, and works completely offline.
 
 ## Mini
 
@@ -17,33 +23,21 @@ Dotislash runs its AI models on the iPhone itself. You pick a size on the Models
 
 Made for older iPhones, whose graphics chip the larger models can't use well. It chats and answers; it has no tools.
 
-## Lite
-
-**1.2 GB download · for an iPhone with 4 GB of memory or more · free without limits**
-
-Small and quick to download: a good way to try the app, and the one for iPhones with less memory.
-
 ## Standard
 
-**2.5 GB download · for an iPhone with 8 GB of memory or more · 20 replies a day free, no limit with Dotislash Pro**
+**2.5 GB download · for 6 GB iPhones · 20 replies a day free, no limit with Dotislash Pro**
 
-The fast default. It reads photos and looks things up on the web.
+Balanced model offered on 6 GB iPhones that can't run Pro. It reads photos, makes slides, and handles Dig deeper research.
 
 ## Pro
 
-**14.6 GB download · for an iPhone with 8 GB of memory or more · 5 replies a day free, no limit with Dotislash Pro**
+**22.6 GB download · for an iPhone with 8 GB of memory or more · 5 replies a day free, no limit with Dotislash Pro**
 
-Stronger answers, a little slower. Asked to research something, it decides what to look up and reads the pages.
-
-## Max
-
-**66.4 GB download · for an iPhone with 12 GB of memory · 3 replies a day free, no limit with Dotislash Max**
-
-For deep research. Much stronger, much slower, and a very large download.
+The strongest 35B model. Powers Dig deeper research, reads photos, thinks deeply, and writes code and games.
 
 ## Good to know
 
-Reading photos needs a vision file of 0.4 to 0.9 GB, which downloads with the model. The app shows the two sizes together before you download.
+Reading photos needs a vision file of 0.2 to 0.7 GB, which downloads with the model. The app shows the two sizes together before you download.
 
 The models are open-weight models, used under their publishers' licenses. Each model's license is shown beside it on the Models page of the app.
 

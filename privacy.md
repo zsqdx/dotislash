@@ -6,7 +6,7 @@ description: What Dotislash does with your data: almost nothing, because the AI 
 
 # Privacy Policy
 
-*Last updated: November 22, 2026*
+*Last updated: December 4, 2026*
 
 Dotislash, by Suqin Zhang, is an AI assistant that runs on your iPhone. This page says what that means for your data.
 
@@ -29,13 +29,13 @@ The diagnostic log records which model was loaded, how fast it ran and which fea
 | What you do | Who receives what |
 |---|---|
 | Download a model | Hugging Face (huggingface.co), or one of its mirrors (hf-mirror.com, modelscope.cn) when that is faster, receives the request for the file. |
-| Ask something that needs current information, with web search on | The words of your question, and for a follow-up the question before it, go to Bing and DuckDuckGo, or to Wikipedia if both fail. Your iPhone then opens the top results' websites to read them. |
-| Ask about the weather, the news or a share price | Weather comes from Open-Meteo and wttr.in, headlines from Google News, prices from Yahoo Finance. They receive the place, topic or ticker you asked about. |
+| Ask something that needs current information, with web search on | Your iPhone searches the web using the words of your question (and for a follow-up, the question before it), then opens the top results' websites directly to read them. |
+| Ask about the weather, the news or a share price | Your iPhone looks up current weather, news headlines, or market prices directly from public web sources for the place, topic, or ticker you asked about. |
 | Paste a link | Your iPhone opens that page from its website. |
-| Ask about places near you or how to get somewhere, with location on | Your position goes to Apple Maps to find places and routes, and to the weather services for a local forecast. Your town's name may be added to a web search. |
+| Ask about places near you or how to get somewhere, with location on | Your position goes to Apple Maps to find places and routes, and may be used for a local forecast. Your town's name may be added to a web search. |
 | Ask for a reminder or a calendar event | Nothing goes online. The app adds it to, or reads it from, Reminders or Calendar on your iPhone, with your permission. |
 | Tap Report under a response | An email to us, containing that response, which you see and send yourself. |
-| Buy Dotislash Pro or Max, or restore a purchase | Apple handles the payment under its own privacy policy. We receive no name, email or card details from it. The app asks Apple, on your iPhone, which plan is active, and counts the free replies and files left on your iPhone. |
+| Buy Dotislash Pro, or restore a purchase | Apple handles the payment under its own privacy policy. We receive no name, email or card details from it. The app asks Apple, on your iPhone, which plan is active, and counts the free replies and files left on your iPhone. |
 
 Each of these services receives the request directly from your iPhone, including your IP address, as with any visit to a website, and its own privacy policy applies. We do not receive any of these requests or their results.
 

@@ -19,11 +19,11 @@ Most AI agents think in a data center. Dotislash plans every step on the iPhone 
 - **Makes things.** PowerPoint decks, Word documents and small games, ready to edit and share.
 - **Runs on a schedule.** Ask it for the news or the weather every morning.
 
-## Big models, on a phone
+## Fast everyday AI, plus Pro on your phone
 
+- **Dot:** a fast companion model with photo vision and voice, always free.
 - **Pro:** a 35B model, fully offline, on iPhones with 8 GB of memory or more.
-- **Max:** a 180B model on iPhones with 12 GB of memory.
-- **Dig deeper:** research that takes its time, on the bigger model.
+- **Dig deeper:** multi-step research powered by Pro, right on your iPhone.
 
 ## Why on the iPhone
 

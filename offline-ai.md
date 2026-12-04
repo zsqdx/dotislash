@@ -35,6 +35,6 @@ Only two things go online, and only when you use them: downloading a model, once
 
 ## Which iPhones
 
-Dotislash picks a model your iPhone has the memory for. A small model runs on iPhone 11 and older, a light one from 4 GB of memory, the 35B Pro model from 8 GB, and the 180B Max model on iPhones with 12 GB. See [the models](/models/).
+Dotislash picks a model your iPhone has the memory for. Mini runs on iPhone 11 and older, Dot runs from 4 GB of memory, Standard adds deeper reasoning on 6 GB iPhones, and the 35B Pro model runs on iPhones with 8 GB of memory or more. See [the models](/models/).
 
 [See what Dotislash does](/) · [Private AI for documents](/private-ai/) · [The AI agent](/ai-agent/)
