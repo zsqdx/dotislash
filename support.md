@@ -16,6 +16,15 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <details><summary>How do I start?</summary>
 <p>Open the app and tap <strong>Download and start</strong>. The Dot companion model downloads once (about 1 GB), and after that the app works without a connection. Then type a message, tap a suggestion, or tap the waveform to talk.</p></details>
 
+<details><summary>Does Dotislash work offline, including in Airplane Mode?</summary>
+<p>Yes. After you download a model once (starting at about 1 GB for the Dot companion), the AI runs directly on your device with no internet connection—even in Airplane Mode, on a flight, or with no signal. Chat, writing, translation, reading PDFs, Office files and photos, making slides and Word documents, voice, and offline first-aid steps all work without a connection.</p></details>
+
+<details><summary>Does Dotislash upload my chats or files to the cloud?</summary>
+<p>No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Only optional web search and location requests go online directly from your device when enabled, and switching off <strong>Settings → Search the web when needed</strong> ensures nothing leaves your device.</p></details>
+
+<details><summary>Which iPhones and Macs can run Dotislash?</summary>
+<p>Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the 35B Pro model (22.6 GB) for iPhones with 8 GB of memory or more and Apple Silicon Macs. See <a href="/models/">Models</a> for details.</p></details>
+
 <details><summary>Which model should I choose?</summary>
 <p>The welcome page downloads Dot, a fast everyday companion that reads photos, speaks naturally, and searches the web when needed. On iPhones with 8 GB of memory or more, you can also download Pro (a 35B model) for heavier tasks and Dig deeper research; on 6 GB iPhones, Standard adds deeper reasoning. The Models page shows only what your iPhone can run. See <a href="/models/">Models</a> for sizes and requirements.</p></details>
 
@@ -91,3 +100,60 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 ## Acknowledgements
 
 Dotislash is built on open-source software. Licenses are in **Settings → About → Acknowledgements**. The models are made by their publishers under their own licenses, shown beside each model in the app.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Dotislash work offline, including in Airplane Mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. After you download a model once (starting at about 1 GB for the Dot companion), the AI runs directly on your device with no internet connection—even in Airplane Mode, on a flight, or with no signal. Chat, writing, translation, reading PDFs, Office files and photos, making slides and Word documents, voice, and offline first-aid steps all work without a connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Dotislash upload my chats or files to the cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Only optional web search and location requests go online directly from your device when enabled, and switching off Settings → Search the web when needed ensures nothing leaves your device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which iPhones and Macs can run Dotislash?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the 35B Pro model (22.6 GB) for iPhones with 8 GB of memory or more and Apple Silicon Macs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is free in Dotislash, and how much does Pro cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dotislash is free to start and includes unlimited Dot chats, voice, web search, reading files and photos, offline first aid, and the app lock, plus 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. Dotislash Pro removes all of these limits for $59.99 a year with a 14-day free trial, or $149.99 once for lifetime access."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I cancel, or get a refund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open Settings → Plan → Manage subscription in the app, or Settings → your name → Subscriptions on your iPhone. Cancel at least a day before the trial or billing period ends and you won't be charged again. Refunds are handled by Apple at reportaproblem.apple.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I delete my data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tap Settings → Erase all my data (from the Settings gear in the Hub tab) to erase all chats, memory, scheduled tasks, and documents in one tap (downloaded models stay). You can also touch and hold a chat in the drawer to delete it, swipe left on a model in Hub → Models to delete it, clear items in Hub → Memory, or delete the app to remove everything it stored."
+      }
+    }
+  ]
+}
+</script>
