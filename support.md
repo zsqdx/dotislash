@@ -8,7 +8,7 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 
 <div class="box">
 <p><strong>Contact:</strong> <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a>. We usually reply within two working days.</p>
-<p>In the app, <strong>Settings → How to use</strong> shows everything it can do, with examples to tap.</p>
+<p>In the app, <strong>Hub → Guide</strong> (or <strong>Settings → How to use</strong>) shows everything it can do, with examples to tap.</p>
 </div>
 
 ## Getting started
@@ -23,10 +23,10 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <p>The page shows the speed while it downloads. Keep the app open on Wi-Fi for the fastest download; it carries on in the background if you leave. If it says "Waiting for Wi-Fi…", join a Wi-Fi network, or turn on <strong>Settings → Downloads → Use cellular data</strong> and download again. A download that stops picks up where it left off when it can.</p></details>
 
 <details><summary>How do I change the language?</summary>
-<p><strong>Settings → Language</strong>: English, 简体中文 or 繁體中文. The assistant itself answers in the language you write in.</p></details>
+<p><strong>Settings → Language</strong>: System, English, 简体中文, 繁體中文, 日本語, 한국어, Deutsch, Français, or Español. The assistant itself answers in the language you write in.</p></details>
 
 <details><summary>Where are my chats, and the other pages?</summary>
-<p>Swipe right anywhere, or tap the button at the top left. The drawer has New chat, Documents, Models and Settings, and your saved chats under them. Touch and hold a chat to rename or delete it.</p></details>
+<p>The bottom bar has three tabs: <strong>Home</strong>, <strong>Dot</strong>, and <strong>Hub</strong>. Swipe right anywhere, or tap the button at the top left, to open the chat drawer for New chat, Dot, and your saved chats (touch and hold a chat to rename or delete it). The <strong>Hub</strong> tab holds Models, Scheduled, Voice, Documents, Memory, Customize, Emergency, Guide, and the Settings gear at the top right.</p></details>
 
 ## What it can do
 
@@ -49,7 +49,7 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <p>Tap the waveform at the right of the message box and speak. It answers out loud; tap the circle to interrupt. Speech is turned into text on your iPhone.</p></details>
 
 <details><summary>What does it remember?</summary>
-<p>Tell it what to keep in mind ("remember that I'm vegetarian") and it uses that in later chats. <strong>Settings → Memory</strong> shows what it knows and lets you delete any of it, or turn memory off.</p></details>
+<p>Tell it what to keep in mind ("remember that I'm vegetarian") and it uses that in later chats. <strong>Hub → Memory</strong> (or <strong>Settings → Memory</strong>) shows what it knows and lets you delete any of it, or turn memory off.</p></details>
 
 <details><summary>Why does it ask for my location?</summary>
 <p>For questions like "coffee near me", "how long to the airport" or "will it rain today". It is used only for questions that need it, and you can switch it off in <strong>Settings → Use my location</strong>.</p></details>
@@ -60,7 +60,7 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 ## Plans and purchases
 
 <details><summary>What is free, and what does Pro add?</summary>
-<p>Free: Dot without limits, chat, voice, web search, reading files and photos, first aid, and the app lock. Free use also includes 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, Dig deeper once a day, and one scheduled task. <strong>Dotislash Pro</strong> removes all of these limits.</p></details>
+<p>Free: Dot without limits, chat, voice, web search, reading files and photos, first aid, and the app lock. Free use also includes 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. <strong>Dotislash Pro</strong> removes all of these limits.</p></details>
 
 <details><summary>How much does it cost?</summary>
 <p>Pro: $59.99 a year with a 14-day free trial, or $149.99 once for lifetime access. Prices in other countries are set by the App Store and shown in the app before you buy.</p></details>
@@ -86,7 +86,7 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <p>Tap <strong>Report</strong> under the response. This opens an email to us with the response, which you see before you send it.</p></details>
 
 <details><summary>How do I delete my data?</summary>
-<p>Touch and hold a chat in the drawer to delete it. Swipe left on a model in Models to delete it. <strong>Settings → Memory</strong> clears what it remembers. Deleting the app deletes everything it stored. To have an email you sent us deleted, write to the address above.</p></details>
+<p>Tap <strong>Settings → Erase all my data</strong> (from the Settings gear in the <strong>Hub</strong> tab) to erase all chats, memory, scheduled tasks, and documents in one tap (downloaded models stay). You can also touch and hold a chat in the drawer to delete it, swipe left on a model in <strong>Hub → Models</strong> to delete it, or clear items in <strong>Hub → Memory</strong>. Deleting the app deletes everything it stored. To have an email you sent us deleted, write to the address above.</p></details>
 
 ## Acknowledgements
 

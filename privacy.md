@@ -6,7 +6,7 @@ description: What Dotislash does with your data: almost nothing, because the AI 
 
 # Privacy Policy
 
-*Last updated: December 4, 2026*
+*Last updated: December 16, 2026*
 
 Dotislash, by Suqin Zhang, is an AI assistant that runs on your iPhone. This page says what that means for your data.
 
@@ -45,9 +45,9 @@ Every search and page the assistant used is shown in its reply.
 
 - **Web search:** turn off Settings → Search the web when needed. The assistant then answers only from what it knows.
 - **Location:** turn off Settings → Use my location, or change the permission in the iPhone's Settings.
-- **Memory:** Settings → Memory shows what it remembers. Delete any line, forget everything, or turn memory off.
+- **Memory:** **Hub → Memory** (or **Settings → Memory**) shows what it remembers. Delete any line, forget everything, or turn memory off.
 - **Reminders, Calendar, microphone, speech:** each asks for permission the first time, and can be changed in the iPhone's Settings.
-- **Delete data:** delete a chat from the drawer, a model from Models, or the app to remove everything it stored.
+- **Delete data:** open Settings from the **Hub** tab and tap **Settings → Erase all my data** to erase all chats, memory, scheduled tasks, and documents in one tap. You can also delete a chat from the drawer, remove a downloaded model from **Hub → Models**, or delete the app to remove everything it stored.
 
 ## If you contact us
 

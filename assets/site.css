@@ -17,7 +17,10 @@ img { max-width: 100%; height: auto; }
 .brand:hover { text-decoration: none; }
 .brand img { border-radius: 8px; display: block; }
 .top nav, .foot nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.top nav { align-items: center; }
 .top nav a, .foot nav a { color: var(--ink2); font-size: 15px; font-weight: 500; }
+.top nav a.nav-cta { background: var(--grad); color: #fff; padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; }
+.top nav a.nav-cta:hover { text-decoration: none; filter: brightness(1.1); transform: translateY(-1px); }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
 /* the home page */
@@ -76,6 +79,8 @@ h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.12; letter-spacing: -0.03
 .page th, .page td { text-align: left; vertical-align: top; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); color: var(--ink2); min-width: 130px; }
 .page th { color: var(--ink); font-weight: 650; }
 .page hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
+.page .btn.main { background: var(--grad); color: #fff; box-shadow: 0 10px 24px rgba(59, 43, 184, 0.25); }
+.page .btn.main:hover { filter: brightness(1.08); }
 .box { background: var(--soft); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; margin: 22px 0; }
 .box p { margin: 6px 0; }
 details { border-bottom: 1px solid var(--line); padding: 4px 0; }
@@ -94,7 +99,7 @@ details p { margin: 0 0 16px; }
   .copy { padding-bottom: 28px; }
   .grid, .steps { grid-template-columns: 1fr 1fr; }
   .shots { grid-template-columns: 1fr 1fr; }
-  .shots .shot:last-child { display: none; }
+  .shots:not(.two) .shot:last-child { display: none; }
   section { padding: 56px 0; }
 }
 @media (max-width: 560px) {
@@ -124,4 +129,4 @@ details p { margin: 0 0 16px; }
 @media (max-width: 860px) { .duo { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .points { grid-template-columns: 1fr; } .shots.two { grid-template-columns: 1fr 1fr; } }
 section[id] { scroll-margin-top: 68px; }
-@media (max-width: 560px) { .top nav a[href="/#features"] { display: none; } }
+@media (max-width: 560px) { .top nav a[href="/#agent"], .top nav a[href="/#features"] { display: none; } .top nav { gap: 6px 12px; } .top nav a.nav-cta { padding: 5px 12px; font-size: 13.5px; } }

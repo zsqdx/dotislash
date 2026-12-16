@@ -16,7 +16,7 @@ Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体�
 <p><strong>亲自验证：</strong>打开飞行模式，随便问一句。它能回答，就说明什么都没发出去。</p>
 </div>
 
-<p><a class="btn main" href="https://testflight.apple.com/join/dwBfKNj7">加入 TestFlight 测试版</a></p>
+<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">在 App Store 下载</a></p>
 
 ## 你的文件只属于你
 
@@ -31,7 +31,7 @@ Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体�
 - 做可编辑、可分享的 PPT、Word 文档和小游戏。
 - 算数用 Python 算，不靠猜。
 - 定时执行：每天早上的新闻或天气。
-- 语音对话、记忆、中英文界面。
+- 语音对话、记忆，支持中、英、日、韩、德、法、西语界面。
 
 ## 手机上的大模型
 
@@ -45,6 +45,6 @@ Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体�
 
 ## 免费版与 Pro
 
-免费下载使用，包括 Dot 无限对话、看图、语音、联网搜索和读文件。免费版另有每天 5 条 Pro 回复，每周 3 个 PPT、文档或游戏，以及每天 1 次深挖。Dotislash Pro 解除全部限制，含免费试用。
+免费下载使用，包括 Dot 无限对话、看图、自然语音、联网搜索和读文件。免费版另有每天 5 条 Pro 回复、每周 3 个 PPT、文档或游戏、1 个定时任务，以及每日免费深挖。Dotislash Pro 解除全部限制，含 14 天免费试用。
 
 [English](/) · [隐私政策](/privacy.html) · [支持](/support.html) · 联系我们：[sqz@dotislash.app](mailto:sqz@dotislash.app)

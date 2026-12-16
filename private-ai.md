@@ -39,4 +39,6 @@ Read the [privacy policy](/privacy.html) for exactly what goes online, when, and
 - Anyone with a private paper: a lease, a medical report, a letter from the bank.
 - Employees whose company restricts outside AI because data may not leave.
 
+<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">Download on the App Store</a></p>
+
 [See what Dotislash does](/) · [Offline AI](/offline-ai/) · [The AI agent](/ai-agent/)

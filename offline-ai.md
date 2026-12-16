@@ -37,4 +37,6 @@ Only two things go online, and only when you use them: downloading a model, once
 
 Dotislash picks a model your iPhone has the memory for. Mini runs on iPhone 11 and older, Dot runs from 4 GB of memory, Standard adds deeper reasoning on 6 GB iPhones, and the 35B Pro model runs on iPhones with 8 GB of memory or more. See [the models](/models/).
 
+<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">Download on the App Store</a></p>
+
 [See what Dotislash does](/) · [Private AI for documents](/private-ai/) · [The AI agent](/ai-agent/)

@@ -29,4 +29,6 @@ Most AI agents think in a data center. Dotislash plans every step on the iPhone 
 
 Your question, the files you attach and the agent's reasoning stay on the device. Only the searches go out, and one switch turns them off. And when there is no connection at all, it still answers from what it knows.
 
+<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">Download on the App Store</a></p>
+
 [See what Dotislash does](/) · [Offline AI](/offline-ai/) · [Private AI for documents](/private-ai/)
