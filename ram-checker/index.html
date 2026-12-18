@@ -1,0 +1,456 @@
+---
+layout: default
+wide: true
+title: "Can My iPhone Run Local AI? 2026 iPhone & Mac RAM & Jetsam Checker | Dotislash"
+description: "Check whether your iPhone (13 through 18 Pro Max & Air), iPad, or Apple Silicon Mac can run offline local AI models, including iOS Jetsam memory ceilings and 35B Pro support."
+permalink: /ram-checker/
+---
+<span class="eyebrow">Interactive Compatibility Tool · Updated 2026</span>
+<h1>Can My iPhone Run Local AI?</h1>
+<p class="lead-page">Select your iPhone, iPad, or Apple Silicon Mac to see its hardware RAM, real iOS Jetsam memory ceiling, and which offline AI tiers—including <strong>Dot</strong> (free forever), <strong>Standard</strong>, and <strong>35B Pro</strong>—run cleanly in Airplane Mode.</p>
+
+<div class="checker-panel" id="ram-checker">
+  <div class="checker-controls">
+    <div>
+      <label for="device-select">Choose your Apple device</label>
+      <select id="device-select" class="device-select" aria-label="Choose your Apple device">
+        <optgroup label="iPhone 18 &amp; 17 Series (2025–2026)">
+          <option value="iphone-18-pro-max">iPhone 18 Pro Max (12 GB · A20 Pro)</option>
+          <option value="iphone-18-pro">iPhone 18 Pro (12 GB · A20 Pro)</option>
+          <option value="iphone-17-pro-max" selected>iPhone 17 Pro Max (12 GB · A19 Pro)</option>
+          <option value="iphone-17-pro">iPhone 17 Pro (12 GB · A19 Pro)</option>
+          <option value="iphone-air">iPhone Air (12 GB · A19 Pro)</option>
+          <option value="iphone-17">iPhone 17 (8 GB · A19)</option>
+        </optgroup>
+        <optgroup label="iPhone 16 &amp; 15 Series">
+          <option value="iphone-16-pro-max">iPhone 16 Pro Max (8 GB · A18 Pro)</option>
+          <option value="iphone-16-pro">iPhone 16 Pro (8 GB · A18 Pro)</option>
+          <option value="iphone-16-plus">iPhone 16 Plus (8 GB · A18)</option>
+          <option value="iphone-16">iPhone 16 (8 GB · A18)</option>
+          <option value="iphone-16e">iPhone 16e (8 GB · A18)</option>
+          <option value="iphone-15-pro-max">iPhone 15 Pro Max (8 GB · A17 Pro)</option>
+          <option value="iphone-15-pro">iPhone 15 Pro (8 GB · A17 Pro)</option>
+          <option value="iphone-15-plus">iPhone 15 Plus (6 GB · A16)</option>
+          <option value="iphone-15">iPhone 15 (6 GB · A16)</option>
+        </optgroup>
+        <optgroup label="iPhone 14 &amp; 13 Series">
+          <option value="iphone-14-pro-max">iPhone 14 Pro Max (6 GB · A16)</option>
+          <option value="iphone-14-pro">iPhone 14 Pro (6 GB · A16)</option>
+          <option value="iphone-14-plus">iPhone 14 Plus (6 GB · A15)</option>
+          <option value="iphone-14">iPhone 14 (6 GB · A15)</option>
+          <option value="iphone-13-pro-max">iPhone 13 Pro Max (6 GB · A15)</option>
+          <option value="iphone-13-pro">iPhone 13 Pro (6 GB · A15)</option>
+          <option value="iphone-13">iPhone 13 (4 GB · A15)</option>
+          <option value="iphone-13-mini">iPhone 13 mini (4 GB · A15)</option>
+          <option value="iphone-se-3">iPhone SE (3rd gen) (4 GB · A15)</option>
+        </optgroup>
+        <optgroup label="iPad Air &amp; iPad Pro (Apple Silicon)">
+          <option value="ipad-pro-m4-16">iPad Pro M4 · 1TB/2TB (16 GB · M4)</option>
+          <option value="ipad-pro-m4-8">iPad Pro M4 · 256GB/512GB (8 GB · M4)</option>
+          <option value="ipad-pro-m2-16">iPad Pro M1 / M2 · 1TB/2TB (16 GB · M1/M2)</option>
+          <option value="ipad-pro-m2-8">iPad Pro M1 / M2 · 128–512GB (8 GB · M1/M2)</option>
+          <option value="ipad-air-m1-m3">iPad Air M1 / M2 / M3 (8 GB · M1–M3)</option>
+        </optgroup>
+        <optgroup label="Apple Silicon Mac (M1–M4)">
+          <option value="mac-8gb">Apple Silicon Mac (8 GB Unified)</option>
+          <option value="mac-16gb">Apple Silicon Mac (16 GB Unified)</option>
+          <option value="mac-24gb">Apple Silicon Mac (24 GB Unified)</option>
+          <option value="mac-32gb">Apple Silicon Mac (32–36 GB Unified)</option>
+          <option value="mac-48gb">Apple Silicon Mac (48–64 GB Unified)</option>
+          <option value="mac-128gb">Apple Silicon Mac (96–128 GB Unified)</option>
+        </optgroup>
+      </select>
+    </div>
+    <button type="button" id="copy-share-btn" class="btn subtle">Copy Result to Share</button>
+  </div>
+
+  <div class="quick-chips" aria-label="Popular devices">
+    <button type="button" class="chip-btn" data-dev="iphone-18-pro-max">iPhone 18 Pro Max</button>
+    <button type="button" class="chip-btn" data-dev="iphone-17-pro-max">iPhone 17 Pro Max</button>
+    <button type="button" class="chip-btn" data-dev="iphone-air">iPhone Air</button>
+    <button type="button" class="chip-btn" data-dev="iphone-16-pro">iPhone 16 Pro</button>
+    <button type="button" class="chip-btn" data-dev="iphone-15-pro">iPhone 15 Pro</button>
+    <button type="button" class="chip-btn" data-dev="iphone-15">iPhone 15</button>
+    <button type="button" class="chip-btn" data-dev="iphone-13">iPhone 13</button>
+    <button type="button" class="chip-btn" data-dev="ipad-pro-m4-16">iPad Pro M4 16GB</button>
+    <button type="button" class="chip-btn" data-dev="mac-16gb">Mac 16GB</button>
+  </div>
+
+  <div class="ram-summary">
+    <div class="stat-box">
+      <div class="stat-label">Hardware RAM</div>
+      <div class="stat-val" id="stat-ram">12 GB</div>
+      <div class="stat-sub" id="stat-chip">Apple A19 Pro · iOS</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label" id="stat-ceiling-label">Practical iOS Jetsam Ceiling</div>
+      <div class="stat-val" id="stat-ceiling">~8.5–9.2 GB</div>
+      <div class="stat-sub" id="stat-ceiling-note">Usable by one app before OS eviction</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-label">Recommended Dotislash Tier</div>
+      <div class="stat-val" id="stat-tier">Pro (35B Offline)</div>
+      <div class="stat-sub" id="stat-tier-note">Full 35B reasoning + direct vision</div>
+    </div>
+  </div>
+
+  <div class="mem-bar-wrap">
+    <div class="mem-bar-head">
+      <span id="bar-left">Usable app ceiling (~75% of RAM)</span>
+      <span id="bar-right">OS, GPU display buffers &amp; background reserve</span>
+    </div>
+    <div class="mem-bar-track">
+      <div class="mem-bar-usable" id="bar-fill" style="width:74%;"></div>
+      <div class="mem-bar-os"></div>
+    </div>
+  </div>
+
+  <div class="cap-grid" id="cap-grid"></div>
+
+  <div class="box" id="device-advice" style="margin: 0 0 20px;"></div>
+
+  <div class="checker-actions">
+    <a class="btn main" id="cta-link" href="https://apps.apple.com/app/id6830996469">Download Dotislash Free on the App Store</a>
+    <span style="font-size:14px;color:var(--ink2);" id="cta-note">Dot is free forever · Pro has a 14-day free trial ($59.99/yr or $149.99 lifetime)</span>
+  </div>
+</div>
+
+<h2>Why 8 GB of iPhone RAM Does Not Mean 8 GB for Local AI</h2>
+<p>Every iPhone shares its unified memory between iOS itself, the display compositor, active camera or audio buffers, background system daemons, and your foreground app. Unlike macOS—which can page inactive memory out to fast SSD swap—<strong>iOS enforces strict per-process Jetsam limits and does not swap Metal GPU buffers to flash storage</strong>.</p>
+<p>If an on-device AI app tries to allocate past the Jetsam ceiling for your hardware tier, iOS terminates the process instantly with zero warning. That is why manual model-runner apps often crash mid-reply when users download files sized solely by advertised RAM.</p>
+<ul>
+  <li><strong>4 GB iPhones (iPhone 13, 13 mini, SE 3):</strong> Practical foreground headroom is roughly <strong>2.0–2.4 GB</strong>. Ideal for fast, cool-running compact companions like <strong>Dot</strong> (~1.05 GB download), photo vision, offline voice, and PDF reading.</li>
+  <li><strong>6 GB iPhones (iPhone 13 Pro, 14 series, 15 / 15 Plus):</strong> Practical headroom rises to roughly <strong>3.6–4.0 GB</strong>. Unlocks <strong>Dot</strong> plus Dotislash's <strong>Standard</strong> tier (~2.5 GB) for deeper offline reasoning, documents, and slides.</li>
+  <li><strong>8 GB iPhones (iPhone 15 Pro, 16 series, 17):</strong> Practical headroom reaches roughly <strong>5.5–6.2 GB</strong> with Apple's increased-memory-limit entitlement. Unlocks Dotislash's <strong>35B Pro</strong> tier offline (with Dot handling photo vision so Pro retains maximum headroom for reasoning and Dig deeper research).</li>
+  <li><strong>12 GB iPhones (iPhone Air, 17 Pro / Pro Max, 18 Pro / Pro Max):</strong> Practical headroom reaches roughly <strong>8.5–9.2 GB</strong>. Runs the <strong>35B Pro</strong> tier at full speed (30+ tokens/sec on modern Pro silicon) with direct Pro photo vision and generous multi-document context.</li>
+  <li><strong>Apple Silicon iPad &amp; Mac (8 GB–128 GB):</strong> M-series iPads mirror iPadOS Jetsam ceilings (~6 GB on 8 GB models, ~12 GB on 16 GB models), while Apple Silicon Macs allow ~75% of unified memory for GPU workloads with sustained thermal headroom.</li>
+</ul>
+
+<h2>Complete Apple Device RAM &amp; Local AI Reference Matrix</h2>
+<div class="compare-wrap">
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>Device Family</th>
+        <th>Hardware RAM</th>
+        <th>Practical App Ceiling</th>
+        <th>Dot (Free Forever)</th>
+        <th>Standard (6 GB+)</th>
+        <th>Pro (35B Offline)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>iPhone 13 / 13 mini / SE 3</td>
+        <td>4 GB</td>
+        <td>~2.0–2.4 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-no">Needs 6 GB+</td>
+        <td class="t-no">Needs 8 GB+</td>
+      </tr>
+      <tr>
+        <td>iPhone 13 Pro / 14 Series / 15 &amp; 15 Plus</td>
+        <td>6 GB</td>
+        <td>~3.6–4.0 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-no">Needs 8 GB+</td>
+      </tr>
+      <tr>
+        <td>iPhone 15 Pro / 16 Series / 16e / 17</td>
+        <td>8 GB</td>
+        <td>~5.5–6.2 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-part">Replaced by Pro</td>
+        <td class="t-yes">35B Offline (Dot handles vision)</td>
+      </tr>
+      <tr class="hl">
+        <td>iPhone Air / 17 Pro / 17 Pro Max / 18 Pro / 18 Pro Max</td>
+        <td>12 GB</td>
+        <td>~8.5–9.2 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-part">Replaced by Pro</td>
+        <td class="t-yes">35B Offline + Direct Pro Vision</td>
+      </tr>
+      <tr>
+        <td>iPad Air &amp; iPad Pro (M1–M4, 8 GB)</td>
+        <td>8 GB</td>
+        <td>~5.8–6.4 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-part">Replaced by Pro</td>
+        <td class="t-yes">35B Offline</td>
+      </tr>
+      <tr>
+        <td>iPad Pro (M1–M4, 16 GB)</td>
+        <td>16 GB</td>
+        <td>~11.5–12.5 GB</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-part">Replaced by Pro</td>
+        <td class="t-yes">35B Offline + Direct Vision</td>
+      </tr>
+      <tr>
+        <td>Apple Silicon Mac (M1–M4, 8–128 GB)</td>
+        <td>8–128 GB</td>
+        <td>~6–96 GB unified</td>
+        <td class="t-yes">Full support</td>
+        <td class="t-part">Replaced by Pro</td>
+        <td class="t-yes">35B Offline + Direct Vision</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+<details open>
+  <summary>Can an 8 GB iPhone (like iPhone 15 Pro, 16, or 17) really run a 35B AI model offline?</summary>
+  <p>Yes. Dotislash's <strong>Pro</strong> tier is engineered specifically for 8 GB+ iPhones and Apple Silicon Macs, managing active memory within iOS Jetsam limits. On 8 GB iPhones, Dot handles photo vision so Pro preserves maximum memory headroom for deep 35B reasoning; on 12 GB iPhones (iPhone Air, 17 Pro, 18 Pro) and Apple Silicon Macs, Pro handles photo vision directly as well.</p>
+</details>
+<details>
+  <summary>Why does my iPhone close local AI apps when I load large models?</summary>
+  <p>iOS terminates any app that exceeds its per-process Jetsam memory limit, because Metal GPU buffers on iOS do not swap to storage. Dotislash prevents surprise crashes by showing only the models vetted for your device's exact RAM tier on the in-app Models screen.</p>
+</details>
+<details>
+  <summary>Does Dotislash work without Wi-Fi or cellular signal?</summary>
+  <p>Yes. After a one-time model download (starting at 1.05 GB for Dot), chat, PDF/Word/Excel/PowerPoint reading, editable PPTX/DOCX creation, on-device Python math, photo vision, natural offline voice, and 1-tap offline first-aid cards all run completely in Airplane Mode.</p>
+</details>
+<details>
+  <summary>What is free vs. paid in Dotislash?</summary>
+  <p><strong>Dot</strong> is free forever with unlimited chats, photo vision, natural offline voice, web search, file reading, Face ID lock, and offline first aid. Free use also includes 5 Pro replies per day (or 20 Standard replies on 6 GB iPhones), 3 decks/documents per week, daily Dig deeper sessions, and 1 scheduled task. <strong>Dotislash Pro</strong> unlocks unlimited usage for $59.99/year (with a 14-day free trial) or $149.99 once for lifetime access.</p>
+</details>
+
+<p style="margin-top:30px;">
+  <a href="/compare/best-offline-ai-apps-iphone/">Compare offline iPhone AI apps</a> ·
+  <a href="/offline-pdf-ai-iphone/">Private PDF &amp; contract AI</a> ·
+  <a href="/ollama-for-iphone/">Ollama on iPhone guide</a> ·
+  <a href="/models/">Dotislash model sizes</a>
+</p>
+
+<script>
+(function() {
+  var DEVICES = {
+    "iphone-18-pro-max": { name: "iPhone 18 Pro Max", ram: 12, chip: "Apple A20 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B reasoning + direct Pro vision", cat: "12gb", advice: "Flagship on-device headroom. Your iPhone 18 Pro Max runs Dotislash's 35B Pro model completely offline with direct Pro photo vision, fast token generation, and generous context for long PDFs and contracts." },
+    "iphone-18-pro": { name: "iPhone 18 Pro", ram: 12, chip: "Apple A20 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B reasoning + direct Pro vision", cat: "12gb", advice: "Identical 12 GB unified memory and A20 Pro bandwidth as Pro Max. Runs Dotislash's 35B Pro tier offline with direct photo vision and multi-step Dig deeper research." },
+    "iphone-17-pro-max": { name: "iPhone 17 Pro Max", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B reasoning + direct Pro vision", cat: "12gb", advice: "With 12 GB RAM and A19 Pro, iPhone 17 Pro Max easily runs Dotislash's 35B Pro tier offline—including direct Pro photo vision, long PDF contract analysis, and editable slide generation." },
+    "iphone-17-pro": { name: "iPhone 17 Pro", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B reasoning + direct Pro vision", cat: "12gb", advice: "12 GB RAM gives iPhone 17 Pro full headroom for Dotislash's 35B Pro tier offline with direct Pro vision and zero cloud uploads." },
+    "iphone-air": { name: "iPhone Air", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B reasoning + direct Pro vision", cat: "12gb", advice: "Despite its ultra-thin form factor, iPhone Air packs 12 GB RAM and A19 Pro—enough to run Dotislash's 35B Pro model and direct photo vision offline. For long sustained sessions, Dot stays ultra-cool." },
+    "iphone-17": { name: "iPhone 17", ram: 8, chip: "Apple A19 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "8 GB RAM unlocks Dotislash's 35B Pro model offline. Dot automatically handles photo vision so Pro keeps maximum memory headroom for deep reasoning and documents." },
+    "iphone-16-pro-max": { name: "iPhone 16 Pro Max", ram: 8, chip: "Apple A18 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "iPhone 16 Pro Max runs Dotislash's 35B Pro tier offline cleanly. Close heavy 3D games before long Pro sessions to preserve full Jetsam headroom; Dot runs instantly anytime." },
+    "iphone-16-pro": { name: "iPhone 16 Pro", ram: 8, chip: "Apple A18 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "Full support for both Dot (free forever) and the 35B Pro offline tier. Dot handles photo vision on 8 GB devices so Pro stays fast and crash-free within iOS Jetsam limits." },
+    "iphone-16-plus": { name: "iPhone 16 Plus", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "8 GB RAM makes iPhone 16 Plus fully eligible for Dotislash's 35B Pro tier offline, alongside unlimited free Dot chat, PDF reading, voice, and slide creation." },
+    "iphone-16": { name: "iPhone 16", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "Standard iPhone 16 includes 8 GB RAM—unlocking Dotislash's 35B Pro offline tier as well as the instant free Dot companion." },
+    "iphone-16e": { name: "iPhone 16e", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "With 8 GB RAM and the A18 chip, iPhone 16e supports both Dot (free forever) and Dotislash's 35B Pro tier completely offline." },
+    "iphone-15-pro-max": { name: "iPhone 15 Pro Max", ram: 8, chip: "Apple A17 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "The first iPhone with 8 GB RAM—and fully capable of running Dotislash's 35B Pro tier offline. Dot handles photo vision so Pro keeps maximum memory for reasoning." },
+    "iphone-15-pro": { name: "iPhone 15 Pro", ram: 8, chip: "Apple A17 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", tierNote: "35B offline · Dot handles vision", cat: "8gb", advice: "iPhone 15 Pro's 8 GB RAM unlocks Dotislash's 35B Pro tier offline alongside unlimited free Dot, PDF/Office tools, local Python math, and offline voice." },
+    "iphone-15-plus": { name: "iPhone 15 Plus", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "6 GB iPhones sit below the 8 GB threshold for 35B Pro, so Dotislash offers the balanced Standard tier (~2.5 GB) alongside instant free Dot—with full offline PDF reading, slides, voice, and vision." },
+    "iphone-15": { name: "iPhone 15", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "Runs Dot (free forever) and Dotislash's Standard tier (~2.5 GB) cleanly within 6 GB Jetsam limits, including PDF/Office reading, slides, photo vision, and offline voice." },
+    "iphone-14-pro-max": { name: "iPhone 14 Pro Max", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "Supports Dot (free forever) and Standard (~2.5 GB) for deeper offline reasoning, slides, and Dig deeper research—all vetted for 6 GB Jetsam ceilings." },
+    "iphone-14-pro": { name: "iPhone 14 Pro", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "Runs Dot and Standard smoothly offline on 6 GB RAM. Includes offline PDF/Office agent, local Python math, photo vision, and natural voice." },
+    "iphone-14-plus": { name: "iPhone 14 Plus", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "6 GB RAM gives iPhone 14 Plus access to both instant free Dot and the Standard tier for deeper offline tasks and slide decks." },
+    "iphone-14": { name: "iPhone 14", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "Great daily offline setup: Dot runs in under a second with zero limits, and Standard (~2.5 GB) handles heavier reading, writing, and slide creation." },
+    "iphone-13-pro-max": { name: "iPhone 13 Pro Max", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "With 6 GB RAM, iPhone 13 Pro Max runs both Dot (free forever) and Standard (~2.5 GB) cleanly offline—including PDFs, Office files, voice, and vision." },
+    "iphone-13-pro": { name: "iPhone 13 Pro", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", tierNote: "Dot + Standard offline reasoning", cat: "6gb", advice: "6 GB RAM unlocks both Dot and Standard offline inside iOS Jetsam limits. 35B Pro requires an 8 GB+ iPhone or Apple Silicon Mac." },
+    "iphone-13": { name: "iPhone 13", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (Free Forever)", tierNote: "Fast 1.05 GB daily companion", cat: "4gb", advice: "4 GB iPhones have tight ~2.0–2.4 GB Jetsam ceilings. Dotislash's Dot companion (~1.05 GB) is built specifically to stay fast, cool, and crash-free on 4 GB devices—with unlimited free chat, photo vision, offline voice, PDF reading, and first aid." },
+    "iphone-13-mini": { name: "iPhone 13 mini", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (Free Forever)", tierNote: "Fast 1.05 GB daily companion", cat: "4gb", advice: "Dot (~1.05 GB) fits comfortably inside iPhone 13 mini's 4 GB RAM ceiling—giving you unlimited free offline AI, photo vision, voice, PDF reading, and 1-tap first aid." },
+    "iphone-se-3": { name: "iPhone SE (3rd gen)", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (Free Forever)", tierNote: "Fast 1.05 GB daily companion", cat: "4gb", advice: "A15 silicon runs Dot (~1.05 GB) quickly and reliably within 4 GB Jetsam limits. Standard requires 6 GB+ and 35B Pro requires 8 GB+." },
+    "ipad-pro-m4-16": { name: "iPad Pro M4 (16 GB)", ram: 16, chip: "Apple M4 · iPadOS", ceiling: "~11.5–12.5 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "Desktop-class 35B + direct vision", cat: "12gb", advice: "Massive memory headroom and M4 bandwidth. Runs Dotislash's 35B Pro tier offline effortlessly alongside long PDFs, Office suites, and slide editing." },
+    "ipad-pro-m4-8": { name: "iPad Pro M4 (8 GB)", ram: 8, chip: "Apple M4 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", tierNote: "35B offline · M4 throughput", cat: "8gb", advice: "M4 silicon delivers blazing offline speeds and 8 GB RAM unlocks Dotislash's 35B Pro tier cleanly inside iPadOS memory limits." },
+    "ipad-pro-m2-16": { name: "iPad Pro M1 / M2 (16 GB)", ram: 16, chip: "Apple M1 / M2 · iPadOS", ceiling: "~11.5–12.5 GB", pct: 76, tier: "Pro (35B Offline)", tierNote: "35B offline + direct vision", cat: "12gb", advice: "16 GB RAM provides abundant Jetsam headroom for Dotislash's 35B Pro model, long contracts, and direct photo vision offline." },
+    "ipad-pro-m2-8": { name: "iPad Pro M1 / M2 (8 GB)", ram: 8, chip: "Apple M1 / M2 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", tierNote: "35B offline · M-series speed", cat: "8gb", advice: "8 GB M-series iPad Pro supports both Dot (free forever) and Dotislash's 35B Pro tier offline." },
+    "ipad-air-m1-m3": { name: "iPad Air (M1 / M2 / M3, 8 GB)", ram: 8, chip: "Apple M1–M3 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", tierNote: "35B offline · M-series speed", cat: "8gb", advice: "All M-series iPad Air models include 8 GB RAM—unlocking Dotislash's 35B Pro tier offline alongside unlimited free Dot." },
+    "mac-8gb": { name: "Apple Silicon Mac (8 GB)", ram: 8, chip: "Apple M1–M4 · macOS", ceiling: "~6 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "Runs via Apple Silicon Mac app", cat: "mac8", advice: "Dotislash runs natively on Apple Silicon Macs. On 8 GB Macs, keep browser tabs light during 35B Pro sessions for smooth offline throughput, or use Dot for instant everyday work." },
+    "mac-16gb": { name: "Apple Silicon Mac (16 GB)", ram: 16, chip: "Apple M1–M4 · macOS", ceiling: "~12 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "Full 35B offline + multitasking", cat: "mac", advice: "16 GB unified memory is the sweet spot on macOS: run Dotislash's 35B Pro tier completely offline alongside Xcode, Safari, and Office with zero cloud uploads." },
+    "mac-24gb": { name: "Apple Silicon Mac (24 GB)", ram: 24, chip: "Apple M2–M4 · macOS", ceiling: "~18 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "Effortless 35B offline + heavy apps", cat: "mac", advice: "Abundant unified memory for full 35B Pro offline reasoning, huge PDF/Excel workspaces, slide generation, and zero slowdowns." },
+    "mac-32gb": { name: "Apple Silicon Mac (32–36 GB)", ram: 32, chip: "Apple M1–M4 Pro/Max · macOS", ceiling: "~24–27 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "High-bandwidth workstation speed", cat: "mac", advice: "Pro/Max unified memory bandwidth delivers desktop-workstation offline speed for Dotislash's 35B Pro tier, long document agents, and local Python analysis." },
+    "mac-48gb": { name: "Apple Silicon Mac (48–64 GB)", ram: 48, chip: "Apple M1–M4 Pro/Max · macOS", ceiling: "~36–48 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "Maximum sustained offline speed", cat: "mac", advice: "Zero memory pressure—run Dotislash's 35B Pro model offline at full Apple Silicon memory bandwidth alongside any professional workload." },
+    "mac-128gb": { name: "Apple Silicon Mac (96–128 GB)", ram: 128, chip: "Apple M2–M4 Max/Ultra · macOS", ceiling: "~72–96 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", tierNote: "Ultra-class offline throughput", cat: "mac", advice: "Extreme unified memory headroom for instantaneous local execution of Dotislash's 35B Pro tier, multi-document workflows, and confidential legal/financial work." }
+  };
+
+  function getCaps(d) {
+    var is12 = d.cat === "12gb" || d.cat === "mac";
+    var is8 = d.cat === "8gb" || d.cat === "mac8";
+    var is6 = d.cat === "6gb";
+    var is4 = d.cat === "4gb";
+
+    var standardBadge, standardDesc;
+    if (is6) {
+      standardBadge = { cls: "badge-green", txt: "Supported" };
+      standardDesc = "2.5 GB balanced model tailored for 6 GB iPhones. 20 replies/day free, unlimited with Pro.";
+    } else if (is8 || is12) {
+      standardBadge = { cls: "badge-amber", txt: "Upgraded to Pro" };
+      standardDesc = "Your device skips Standard because it has enough memory to run the stronger 35B Pro tier directly.";
+    } else {
+      standardBadge = { cls: "badge-muted", txt: "Needs 6 GB+" };
+      standardDesc = "Requires a 6 GB iPhone (13 Pro, 14 series, or 15/15 Plus). Dot runs without limits on 4 GB.";
+    }
+
+    var proBadge, proDesc;
+    if (is12) {
+      proBadge = { cls: "badge-green", txt: "Full 35B + Vision" };
+      proDesc = "22.6 GB 35B Pro runs completely offline with direct Pro photo vision & Dig deeper research. 5/day free or unlimited with Pro.";
+    } else if (is8) {
+      proBadge = { cls: "badge-green", txt: "35B Offline Ready" };
+      proDesc = "22.6 GB 35B Pro runs completely offline. Dot handles photo vision so Pro keeps maximum RAM headroom for reasoning.";
+    } else {
+      proBadge = { cls: "badge-amber", txt: "Needs 8 GB+" };
+      proDesc = "35B Pro requires an 8 GB+ iPhone (15 Pro, 16 series, 17, Air, 18 Pro), M-series iPad, or Apple Silicon Mac.";
+    }
+
+    return [
+      {
+        title: "Dot (Free Forever)",
+        badge: { cls: "badge-green", txt: "Instant · Unlimited" },
+        desc: "1.05 GB download. Answers in under a second, stays cool, and runs 100% offline with zero usage limits."
+      },
+      {
+        title: "Standard (6 GB+ Tier)",
+        badge: standardBadge,
+        desc: standardDesc
+      },
+      {
+        title: "Pro (35B Offline)",
+        badge: proBadge,
+        desc: proDesc
+      },
+      {
+        title: "Offline PDF & Office Agent",
+        badge: { cls: "badge-green", txt: "Full Support" },
+        desc: "Read PDF, Word, Excel, PowerPoint, EPUB & photos locally; export editable PPTX & DOCX files; run on-device Python math."
+      },
+      {
+        title: "Offline Voice & Photo Vision",
+        badge: { cls: "badge-green", txt: "On-Device" },
+        desc: "Hands-free natural offline neural voice and on-device photo understanding—zero audio or images sent to any server."
+      },
+      {
+        title: "1-Tap Offline First Aid",
+        badge: { cls: "badge-green", txt: "Zero Network" },
+        desc: "Instant offline step cards for CPR, choking, bleeding & burns. General first-aid info; always call emergency services first."
+      }
+    ];
+  }
+
+  var selectEl = document.getElementById("device-select");
+  var copyBtn = document.getElementById("copy-share-btn");
+  var chips = document.querySelectorAll(".chip-btn");
+  var currentKey = "iphone-17-pro-max";
+
+  function render(key, updateUrl) {
+    if (!DEVICES[key]) key = "iphone-17-pro-max";
+    currentKey = key;
+    var d = DEVICES[key];
+    selectEl.value = key;
+
+    document.getElementById("stat-ram").textContent = d.ram + " GB";
+    document.getElementById("stat-chip").textContent = d.chip;
+    document.getElementById("stat-ceiling-label").textContent = d.cat.indexOf("mac") === 0 ? "macOS Unified GPU Budget" : "Practical iOS Jetsam Ceiling";
+    document.getElementById("stat-ceiling").textContent = d.ceiling;
+    document.getElementById("stat-ceiling-note").textContent = d.cat.indexOf("mac") === 0 ? "~75% default unified wired limit" : "Safe per-app RAM before iOS eviction";
+    document.getElementById("stat-tier").textContent = d.tier;
+    document.getElementById("stat-tier-note").textContent = d.tierNote;
+
+    document.getElementById("bar-left").textContent = "Usable app headroom: " + d.ceiling + " (~" + d.pct + "%)";
+    document.getElementById("bar-right").textContent = d.cat.indexOf("mac") === 0 ? "macOS & active apps" : "iOS, GPU display & background reserve";
+    document.getElementById("bar-fill").style.width = d.pct + "%";
+
+    var grid = document.getElementById("cap-grid");
+    grid.innerHTML = getCaps(d).map(function(c) {
+      return '<div class="cap-card"><div class="cap-top"><span class="cap-title">' + c.title + '</span><span class="badge ' + c.badge.cls + '">' + c.badge.txt + '</span></div><p class="cap-desc">' + c.desc + '</p></div>';
+    }).join("");
+
+    document.getElementById("device-advice").innerHTML = "<p><strong>Verdict for " + d.name + ":</strong> " + d.advice + "</p>";
+    document.getElementById("cta-link").textContent = "Get Dotislash for " + d.name;
+
+    chips.forEach(function(btn) {
+      btn.classList.toggle("active", btn.getAttribute("data-dev") === key);
+    });
+
+    if (updateUrl && window.history && window.history.replaceState) {
+      var u = new URL(window.location.href);
+      u.searchParams.set("device", key);
+      window.history.replaceState({}, "", u.toString());
+    }
+  }
+
+  selectEl.addEventListener("change", function() { render(selectEl.value, true); });
+  chips.forEach(function(btn) {
+    btn.addEventListener("click", function() { render(btn.getAttribute("data-dev"), true); });
+  });
+
+  copyBtn.addEventListener("click", function() {
+    var d = DEVICES[currentKey];
+    var shareUrl = "https://dotislash.app/ram-checker/?device=" + encodeURIComponent(currentKey);
+    var summary = d.name + " (" + d.ram + " GB RAM, " + d.ceiling + " usable ceiling) -> Recommended offline AI tier: " + d.tier + ". Check yours: " + shareUrl;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(summary).then(function() {
+        copyBtn.textContent = "Copied Result!";
+        setTimeout(function() { copyBtn.textContent = "Copy Result to Share"; }, 2000);
+      });
+    } else {
+      window.prompt("Copy your result:", summary);
+    }
+  });
+
+  var params = new URLSearchParams(window.location.search);
+  var requested = params.get("device");
+  render(requested && DEVICES[requested] ? requested : "iphone-17-pro-max", false);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Dotislash: Private AI Agent",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "iOS 17 or later, macOS (Apple Silicon)",
+      "url": "https://dotislash.app/",
+      "downloadUrl": "https://apps.apple.com/app/id6830996469",
+      "offers": [
+        { "@type": "Offer", "name": "Dotislash Free (Dot Forever)", "price": "0", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Dotislash Pro Yearly (14-day free trial)", "price": "59.99", "priceCurrency": "USD" },
+        { "@type": "Offer", "name": "Dotislash Pro Lifetime", "price": "149.99", "priceCurrency": "USD" }
+      ],
+      "description": "Offline on-device AI agent for iPhone and Apple Silicon Mac offering Dot (free forever), Standard (6 GB iPhones), and 35B Pro (8 GB+ iPhones and Apple Silicon Macs)."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can an 8 GB iPhone (iPhone 15 Pro, 16, or 17) run a 35B AI model offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Dotislash's Pro tier runs a 35B model completely offline on iPhones with 8 GB of RAM or more and on Apple Silicon Macs. On 8 GB iPhones, Dot handles photo vision so Pro preserves maximum memory headroom for reasoning; on 12 GB iPhones (iPhone Air, 17 Pro, 18 Pro) and Macs, Pro handles photo vision directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't 8 GB of iPhone RAM give 8 GB of memory to local AI apps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS reserves unified memory for the operating system, display buffers, and background services, and iOS Metal GPU buffers do not swap to flash storage. Apps exceeding their per-process iOS Jetsam ceiling are immediately terminated by the system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which iPhone models support Dotislash offline AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dotislash runs on iPhone with iOS 17 or later and Apple Silicon Macs. 4 GB iPhones (iPhone 13, 13 mini, SE 3) run Dot free forever; 6 GB iPhones (13 Pro, 14 series, 15, 15 Plus) add Standard; 8 GB+ iPhones (15 Pro, 16 series, 17, Air, 17 Pro, 18 Pro) and Apple Silicon Macs run the 35B Pro tier offline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Dotislash cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dotislash is free to download with unlimited Dot chats, photo vision, offline natural voice, PDF/Office reading, Face ID lock, and offline first aid, plus daily free Pro/Standard replies. Dotislash Pro removes all limits for $59.99/year with a 14-day free trial or $149.99 once for lifetime access."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

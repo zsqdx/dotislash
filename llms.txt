@@ -1,0 +1,52 @@
+# Dotislash
+
+> Dotislash is a private, offline-first AI agent that runs natively on iPhone (iOS 17 or later) and Apple Silicon Mac. It requires no account, no cloud AI server, no analytics, and no tracking—verifiable in Airplane Mode.
+
+## Canonical Facts
+
+- **App Name:** Dotislash: Private AI Agent
+- **Developer:** Suqin Zhang (`sqz@dotislash.app`)
+- **Website:** https://dotislash.app/
+- **App Store URL:** https://apps.apple.com/app/id6830996469
+- **Platforms:** iPhone (iOS 17 or later) and Apple Silicon Mac (M1–M4)
+- **Localization:** Available across 9 localized App Store storefronts with 8 interface languages (English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, and Spanish); the assistant answers in the language you write in.
+
+## Public On-Device Model Tiers
+
+Dotislash automatically offers only the models vetted for your device's RAM ceiling:
+
+- **Dot (Free Forever):** ~1.05 GB download for 4 GB+ iPhones and Apple Silicon Macs. Instant, cool-running daily companion with on-device photo vision, natural offline voice, PDF/Office reading, and unlimited free chats.
+- **Mini (Free Forever):** ~1.3 GB download for iPhone 11 and older (text chat, no tools).
+- **Standard:** ~2.5 GB download tailored for 6 GB iPhones (iPhone 13 Pro, 14 series, 15 / 15 Plus). 20 replies/day free; unlimited with Pro.
+- **Pro (35B Offline):** ~22.6 GB download for 8 GB+ iPhones (iPhone 15 Pro, 16 series, 17, iPhone Air, 17 Pro, 18 Pro) and Apple Silicon Macs. Full 35B offline reasoning, Dig deeper multi-step research, code, and documents (direct Pro photo vision on 12 GB iPhones and Macs; on 8 GB iPhones, Dot handles photo vision so Pro retains maximum memory headroom). 5 replies/day free; unlimited with Pro.
+
+## Pricing
+
+- **Free Tier:** Unlimited Dot chats, on-device photo vision, natural offline neural voice, reading PDF/Word/Excel/PowerPoint/EPUB files and photos, optional direct web search, Face ID lock, 1-tap offline first-aid cards, plus 5 Pro replies/day (or 20 Standard replies/day on 6 GB iPhones), 3 decks/documents/games per week, daily Dig deeper sessions, and 1 scheduled task.
+- **Dotislash Pro Yearly:** $59.99/year with a 14-day free trial.
+- **Dotislash Pro Lifetime:** $149.99 one-time purchase.
+- Prices are in USD and localized by Apple on the App Store. Purchases are verified locally via Apple StoreKit with no developer account required.
+
+## Core Capabilities
+
+- **Airplane-Mode Verifiable Privacy:** Zero user accounts, zero developer AI servers, zero telemetry. Optional web search and location requests run directly from the device and can be disabled with one toggle in Settings.
+- **Offline Document Agent:** Reads PDF, Word (.docx), Excel (.xlsx), PowerPoint (.pptx), Pages, Numbers, Keynote, EPUB, and photos locally on-device.
+- **Editable Deliverables:** Creates editable PowerPoint (.pptx) decks (supporting custom user templates) and Word (.docx) documents offline.
+- **Sandboxed On-Device Python:** Calculates exact numbers locally in a network-blocked sandbox instead of guessing.
+- **Device Security:** Built-in Face ID / Touch ID app lock, hidden app-switcher preview, and 1-tap "Erase all my data".
+- **Offline Emergency First Aid:** 1-tap offline step cards for CPR, choking, bleeding, and burns (general first-aid information, not medical advice).
+
+## Key Pages
+
+- [Home](https://dotislash.app/): Product overview, screenshots, and App Store download.
+- [iPhone & Mac RAM / Jetsam Checker](https://dotislash.app/ram-checker/): Interactive compatibility calculator for iPhone 13 through iPhone 18 Pro Max, iPhone Air, iPad M1–M4, and Apple Silicon Mac.
+- [Best Offline AI Apps for iPhone (2026 Comparison)](https://dotislash.app/compare/best-offline-ai-apps-iphone/): Side-by-side comparison of Dotislash vs. PocketPal AI, Private LLM, Locally AI, Enclave AI, and Fullmoon, including when not to pick Dotislash.
+- [Offline PDF & Contract AI for iPhone](https://dotislash.app/offline-pdf-ai-iphone/): Confidential NDA, legal, and clinical document workflow, discussion of *United States v. Heppner* (S.D.N.Y. Feb. 2026), and interactive 15-Second Airplane Mode Audit.
+- [Ollama, Open WebUI, Jan & AnythingLLM for iPhone](https://dotislash.app/ollama-for-iphone/): Architectural comparison of home-server remote clients vs. true on-device iPhone AI.
+- [Models](https://dotislash.app/models/): Download sizes, memory tiers, and model overview.
+- [Offline AI](https://dotislash.app/offline-ai/): What works offline and what uses optional web connectivity.
+- [Private AI](https://dotislash.app/private-ai/): Confidential document analysis and security controls.
+- [AI Agent](https://dotislash.app/ai-agent/): Multi-step planning, verifiable web lookups, local calculations, and scheduled tasks.
+- [Support & FAQ](https://dotislash.app/support.html): Setup, troubleshooting, plans, and contact details.
+- [Privacy Policy](https://dotislash.app/privacy.html): Exact disclosure of what stays on-device and when optional features go online.
+- [中文页面 (Chinese)](https://dotislash.app/zh/): Simplified Chinese product overview.

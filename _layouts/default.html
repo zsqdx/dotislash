@@ -47,7 +47,7 @@
     <a class="nav-cta" href="https://apps.apple.com/app/id6830996469">Download</a>
   </nav>
 </header>
-{% if page.home %}{{ content }}{% else %}<main class="page">
+{% if page.home %}{{ content }}{% else %}<main class="page{% if page.wide %} page-wide{% endif %}">
 {{ content }}
 </main>{% endif %}
 <footer class="foot">
@@ -57,6 +57,10 @@
       <a href="/support.html">Support</a>
       <a href="/privacy.html">Privacy policy</a>
       <a href="/models/">Models</a>
+      <a href="/ram-checker/">RAM checker</a>
+      <a href="/compare/best-offline-ai-apps-iphone/">Compare</a>
+      <a href="/offline-pdf-ai-iphone/">Offline PDF AI</a>
+      <a href="/ollama-for-iphone/">Ollama on iPhone</a>
       <a href="/offline-ai/">Offline AI</a>
       <a href="/private-ai/">Private AI</a>
       <a href="/ai-agent/">AI agent</a>
