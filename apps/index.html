@@ -1,0 +1,154 @@
+---
+sitemap: true
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>On-Device iPhone Apps — CrispFrame, AirVault, LoomRead, WakeCall &amp; Dotislash</title>
+<meta name="description" content="Private, offline-first iOS apps powered by Apple Silicon: 4K video restoration, encrypted voice journaling, offline audiobooks, AI wake-up calls, and private AI.">
+<meta property="og:title" content="On-Device iPhone Apps — Zero Cloud Uploads">
+<meta property="og:description" content="CrispFrame 4K Video Restorer · AirVault Voice Diary · LoomRead Offline Audiobook · WakeCall AI Alarm · Dotislash Private AI">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="/assets/studio/icon-crispframe.png">
+<style>
+  :root {
+    --bg: #000000;
+    --surface: #111114;
+    --surface-hover: #18181c;
+    --hairline: rgba(255,255,255,0.09);
+    --text: #f5f5f7;
+    --muted: #8e8e93;
+    --amber: #e5a93b;
+    --green: #30d158;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 36px 18px 48px;
+  }
+  .wrap { max-width: 480px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 28px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 12px; font-weight: 500; color: var(--muted);
+    background: var(--surface); border: 0.5px solid var(--hairline);
+    border-radius: 999px; padding: 6px 12px; margin-bottom: 14px;
+  }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+  h1 { margin: 0 0 8px; font-size: 28px; font-weight: 700; letter-spacing: -0.6px; }
+  .sub { margin: 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+  .list { display: flex; flex-direction: column; gap: 12px; }
+  .card {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 15px;
+    background: var(--surface);
+    border: 0.5px solid var(--hairline);
+    border-radius: 18px;
+    text-decoration: none; color: inherit;
+    transition: background .15s ease, transform .15s ease, border-color .15s ease;
+  }
+  .card:hover, .card:active {
+    background: var(--surface-hover);
+    border-color: rgba(255,255,255,0.18);
+    transform: translateY(-1px);
+  }
+  .card.featured {
+    border-color: rgba(229,169,59,0.45);
+    background: linear-gradient(180deg, #171512 0%, #111114 100%);
+  }
+  .icon {
+    width: 58px; height: 58px; border-radius: 14px; flex-shrink: 0;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    border: 0.5px solid rgba(255,255,255,0.12);
+  }
+  .meta { flex: 1; min-width: 0; }
+  .title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .name { font-size: 16.5px; font-weight: 600; letter-spacing: -0.2px; }
+  .tag {
+    font-size: 10.5px; font-weight: 600; padding: 2px 7px; border-radius: 999px;
+    background: rgba(229,169,59,0.16); color: var(--amber);
+  }
+  .desc { margin: 3px 0 0; font-size: 13.5px; line-height: 1.38; color: var(--muted); }
+  .cta {
+    font-size: 13px; font-weight: 600;
+    padding: 7px 13px; border-radius: 999px; flex-shrink: 0;
+    background: #f5f5f7; color: #000;
+  }
+  .secondary-links {
+    display: flex; justify-content: center; gap: 18px;
+    margin-top: 28px; font-size: 13px;
+  }
+  .secondary-links a { color: var(--muted); text-decoration: none; }
+  .secondary-links a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="pill"><span class="dot"></span>100% On-Device · Works in Airplane Mode</div>
+      <h1>Built for Apple Silicon.</h1>
+      <p class="sub">Private iPhone utilities that run locally on Neural Engine &amp; Metal — zero cloud uploads, zero accounts.</p>
+    </header>
+
+    <section class="list">
+      <a class="card featured" href="/crispframe/">
+        <img class="icon" src="/assets/studio/icon-crispframe.png" alt="CrispFrame">
+        <div class="meta">
+          <div class="title-row"><span class="name">CrispFrame</span><span class="tag">4K Video &amp; Photo</span></div>
+          <p class="desc">Restore blurry 480p–1080p footage &amp; grainy night shots to 4K offline.</p>
+        </div>
+        <span class="cta">Preview</span>
+      </a>
+
+      <a class="card" href="https://apps.apple.com/app/id6849722157">
+        <img class="icon" src="/assets/studio/icon-airvault.png" alt="AirVault">
+        <div class="meta">
+          <div class="title-row"><span class="name">AirVault</span></div>
+          <p class="desc">Private offline voice diary with Face ID lock &amp; on-device reflection.</p>
+        </div>
+        <span class="cta">Get</span>
+      </a>
+
+      <a class="card" href="https://apps.apple.com/app/id6849722167">
+        <img class="icon" src="/assets/studio/icon-loomread.png" alt="LoomRead">
+        <div class="meta">
+          <div class="title-row"><span class="name">LoomRead</span></div>
+          <p class="desc">Turn EPUBs, PDFs &amp; paper books into offline multi-voice audiobooks.</p>
+        </div>
+        <span class="cta">Get</span>
+      </a>
+
+      <a class="card" href="https://apps.apple.com/app/id6849721930">
+        <img class="icon" src="/assets/studio/icon-wakecall.png" alt="WakeCall">
+        <div class="meta">
+          <div class="title-row"><span class="name">WakeCall</span></div>
+          <p class="desc">AI wake-up voice calls with iOS AlarmKit Silent bypass &amp; camera proof.</p>
+        </div>
+        <span class="cta">Get</span>
+      </a>
+
+      <a class="card" href="https://apps.apple.com/app/id6830996469">
+        <img class="icon" src="/assets/icon-180.png" alt="Dotislash">
+        <div class="meta">
+          <div class="title-row"><span class="name">Dotislash</span></div>
+          <p class="desc">Private on-device AI agent for research, PDFs, slides &amp; documents.</p>
+        </div>
+        <span class="cta">Get</span>
+      </a>
+    </section>
+
+    <footer class="secondary-links">
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/support.html">Support</a>
+      <a href="mailto:sqz@dotislash.app">Contact</a>
+    </footer>
+  </main>
+</body>
+</html>

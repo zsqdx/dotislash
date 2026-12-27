@@ -6,14 +6,14 @@ description: What Dotislash does with your data: almost nothing, because the AI 
 
 # Privacy Policy
 
-*Last updated: December 16, 2026*
+*Last updated: December 27, 2026*
 
-Dotislash, by Suqin Zhang, is an AI assistant that runs on your iPhone. This page says what that means for your data.
+This Privacy Policy applies to all offline-first iOS and macOS apps published by Suqin Zhang: **CrispFrame**, **AirVault**, **LoomRead**, **WakeCall**, and **Dotislash**.
 
 <div class="box">
-<p><strong>We collect no data through the app.</strong> There is no account, no analytics, no advertising and no tracking. We only receive what you choose to email us.</p>
-<p><strong>The AI runs on your iPhone.</strong> Your chats, the files and photos you attach, what it remembers about you and the documents it makes are stored only on your device.</p>
-<p><strong>Some features go online, straight from your iPhone</strong> to the service that answers them, never through us. The table below lists each one, and each can be switched off.</p>
+<p><strong>We collect no data through any of our apps.</strong> There are no accounts, no third-party analytics, no advertising SDKs, and no tracking. We only receive what you choose to email us.</p>
+<p><strong>Everything runs on your iPhone.</strong> Your photos, videos, voice journal entries, books, alarms, chats, and generated files are processed strictly on-device via Apple Neural Engine and Metal, and never leave your device.</p>
+<p><strong>CrispFrame, AirVault, LoomRead, and WakeCall work 100% offline</strong> (even in Airplane Mode). Only optional model downloads or optional web-search features in Dotislash connect directly from your iPhone to the service listed below, never through us.</p>
 </div>
 
 ## What stays on your iPhone
