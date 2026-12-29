@@ -7,11 +7,22 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 # Support
 
 <div class="box">
-<p><strong>Contact:</strong> <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a>. We usually reply within two working days.</p>
-<p>In the app, <strong>Hub → Guide</strong> (or <strong>Settings → How to use</strong>) shows everything it can do, with examples to tap.</p>
+<p><strong>Contact:</strong> <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a>. We usually reply within two working days. This page covers <strong>Dotislash</strong>, <strong>CrispFrame</strong>, <strong>AirVault</strong>, <strong>LoomRead</strong>, and <strong>WakeCall</strong>.</p>
+<p>For <strong>CrispFrame: 4K Video &amp; Photo</strong>, see <a href="/crispframe/">dotislash.app/crispframe/</a> or the CrispFrame FAQ section below. In Dotislash, <strong>Hub → Guide</strong> (or <strong>Settings → How to use</strong>) shows everything it can do.</p>
 </div>
 
-## Getting started
+## CrispFrame: 4K Video &amp; Photo
+
+<details><summary>How does CrispFrame work, and does it use generative AI or cloud servers?</summary>
+<p>CrispFrame is a 100% offline, strictly deterministic on-device super-resolution and low-light denoising utility powered by Apple Neural Engine and Metal. It offers three local restoration modes (<strong>4K Upscale</strong>, <strong>Night Denoise</strong>, and <strong>Cinema Restore</strong>) and works completely in Airplane Mode. It has no text prompts, no generative image synthesis or face/body templates, no cloud uploads, no user accounts, and no social or user-to-user sharing. Exported photos (HEIC/PNG) and 4K HEVC videos stay strictly on your own iPhone.</p></details>
+
+<details><summary>What is free in CrispFrame, and how much does CrispFrame Pro cost?</summary>
+<p>CrispFrame is free to download with unlimited live Before/After previews on built-in samples and your own photos and videos. <strong>CrispFrame Pro</strong> unlocks unlimited watermark-free 4K video and photo exports: <strong>$49.99/year</strong> (includes a 7-day free trial and Family Sharing), <strong>$6.99/week</strong>, or <strong>$99.99</strong> one-time Lifetime purchase (Family Sharing; an introductory welcome offer of $29.99/year may also be offered in-app). Prices in other countries are set by the App Store and shown before purchase. Manage or cancel anytime in iPhone Settings → Apple Account → Subscriptions, or restore purchases in CrispFrame Settings → Restore Purchases.</p></details>
+
+<details><summary>How do I report a bug, issue, or safety concern in CrispFrame?</summary>
+<p>Email <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a> anytime. We monitor support daily and respond within two working days.</p></details>
+
+## Dotislash — Getting started
 
 <details><summary>How do I start?</summary>
 <p>Open the app and tap <strong>Download and start</strong>. The Dot companion model downloads once (about 1 GB), and after that the app works without a connection. Then type a message, tap a suggestion, or tap the waveform to talk.</p></details>
