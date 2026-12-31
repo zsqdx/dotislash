@@ -3,3 +3,10 @@ description: Private AI with an agent that runs on your iPhone. It researches, s
 url: https://dotislash.app
 plugins:
   - jekyll-sitemap
+
+# Keep the search verification file public without listing it as a landing page.
+defaults:
+  - scope:
+      path: "google1a81500788d3d90b.html"
+    values:
+      sitemap: false
