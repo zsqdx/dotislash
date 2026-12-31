@@ -2,7 +2,7 @@
 // Use only the provider token issued by App Store Connect. Leave empty for plain links.
 (() => {
   const providerToken = '129743226';
-  const sources = new Set(['site', 'demo', 'gh', 'ig', 'tt', 'xhs', 'yt']);
+  const sources = new Set(['site', 'demo', 'plans', 'gh', 'ig', 'tt', 'xhs', 'yt']);
   const params = new URLSearchParams(location.search);
   const requestedApps = params.getAll('app');
   const requestedSources = params.getAll('src');
