@@ -11,6 +11,8 @@ permalink: /models/
 
 For [a first pass through a private PDF](/#private-files), start with Dot if your device offers it. You can skip the large Pro download. **Hub → Models** lists compatible options. Download sizes refer to storage. RAM is the memory needed to run a model.
 
+[Check your device and free allowance](/ram-checker/?use=model) before purchasing. A plan upgrade cannot make an incompatible model run.
+
 ## Dot
 
 **About 1.05 GB plus 203 MB for vision · 4 GB RAM or more**
