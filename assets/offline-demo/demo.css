@@ -62,3 +62,16 @@ footer{padding-bottom:36px}
 .plan-guide .links{margin-top:25px}
 .plan-guide small{max-width:78ch}
 @media(max-width:620px){.plan-split{grid-template-columns:1fr;gap:23px}.plan-guide{padding:28px 0}.plan-guide .use-case{font-size:17px}}
+
+.plan-costs{width:100%;max-width:695px;border-collapse:collapse;margin:20px 0 22px;font-variant-numeric:tabular-nums}
+.plan-costs caption{color:var(--dim);font-size:14px;text-align:left;margin-bottom:8px}
+.plan-costs :is(th,td){text-align:right;border-bottom:1px solid var(--line);padding:10px 0 10px 14px}
+.plan-costs th:first-child{text-align:left;padding-left:0}
+.plan-costs tbody th{font-weight:400}
+.plan-costs thead th{font-weight:650}
+.plan-guide .checkout-note{margin-top:14px}
+@media(max-width:460px){
+ .plan-costs{font-size:15px}
+ .plan-costs :is(th,td){padding-left:6px}
+ .plan-costs th:first-child{padding-left:0}
+}
