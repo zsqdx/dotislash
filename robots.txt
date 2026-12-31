@@ -26,3 +26,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dotislash.app/sitemap.xml
+Sitemap: https://dotislash.app/video-sitemap.xml

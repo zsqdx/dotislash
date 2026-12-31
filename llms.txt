@@ -38,6 +38,9 @@ Dotislash automatically offers only the models vetted for your device's RAM ceil
 
 ## Key Pages
 
+- [Offline PDF demo](https://dotislash.app/watch/): 16-second iPhone video with test PDF, transcript and offline steps.
+- [PDFs offline auf dem iPhone lesen](https://dotislash.app/de/): Deutsches Video mit Beispieldatei und Anleitung.
+
 - [Home](https://dotislash.app/): Product overview, screenshots, and App Store download.
 - [iPhone & Mac RAM / Jetsam Checker](https://dotislash.app/ram-checker/): Interactive compatibility calculator for iPhone 13 through iPhone 18 Pro Max, iPhone Air, iPad M1–M4, and Apple Silicon Mac.
 - [Best Offline AI Apps for iPhone (2026 Comparison)](https://dotislash.app/compare/best-offline-ai-apps-iphone/): Side-by-side comparison of Dotislash vs. PocketPal AI, Private LLM, Locally AI, Enclave AI, and Fullmoon, including when not to pick Dotislash.

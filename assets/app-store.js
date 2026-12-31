@@ -12,7 +12,7 @@
     if (!/^https:\/\/apps\.apple\.com\/app\/id\d+$/.test(link.href)) continue;
     const shortcut = link.dataset.storeRedirect;
     const direct = requestedApps.length === 1 && requestedApps[0] === link.dataset.app;
-    const defaultSource = shortcut ?? (direct ? '' : 'site');
+    const defaultSource = shortcut ?? link.dataset.campaign ?? (direct ? '' : 'site');
     const source = requestedSources.length === 0 ? defaultSource
       : requestedSources.length === 1 ? requestedSources[0] : '';
 

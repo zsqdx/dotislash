@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://dotislash.app/watch/</loc><video:video>
+<video:thumbnail_loc>https://dotislash.app/assets/offline-demo/en.jpg</video:thumbnail_loc>
+<video:title>Can your iPhone read a PDF in Airplane Mode?</video:title>
+<video:description>Watch an iPhone find two deadlines in a sample PDF with Wi-Fi off. Download the same file and try the free Dot model without an account.</video:description>
+<video:content_loc>https://dotislash.app/assets/offline-demo/en.mp4</video:content_loc>
+<video:duration>16</video:duration><video:publication_date>2026-12-31T10:40:00-08:00</video:publication_date>
+</video:video></url>
+<url><loc>https://dotislash.app/de/</loc><video:video>
+<video:thumbnail_loc>https://dotislash.app/assets/offline-demo/de.jpg</video:thumbnail_loc>
+<video:title>Kann dein iPhone im Flugmodus Fragen zu einem PDF beantworten?</video:title>
+<video:description>Sieh dir an, wie ein iPhone ohne WLAN zwei Fristen aus einem PDF liest. Lade das Beispiel herunter und teste das kostenlose Dot-Modell ohne Anmeldung.</video:description>
+<video:content_loc>https://dotislash.app/assets/offline-demo/de.mp4</video:content_loc>
+<video:duration>16</video:duration><video:publication_date>2026-12-31T10:39:00-08:00</video:publication_date>
+</video:video></url>
+</urlset>
