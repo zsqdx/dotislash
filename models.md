@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "Dotislash Models: AI Models That Run on Your iPhone"
-description: "The AI models Dotislash runs on the iPhone, from the instant Dot companion to a 35B Pro model on iPhones with 8 GB of memory or more."
+description: "The AI models Dotislash runs on the iPhone, including Dot (about 1.05 GB plus 203 MB for vision) and optional 35B Pro (about 22.62 GB, 8 GB RAM or more)."
 permalink: /models/
 ---
 
 # Models
 
-*Last updated: December 16, 2026*
+*Last updated: December 31, 2026*
 
-Dotislash runs its AI models on the iPhone itself. You pick a size on the Models page; the app offers the ones your iPhone has the memory for, and downloads no others.
+For [a first pass through a private PDF](/#private-files), start with Dot if your device offers it. You can skip the large Pro download. **Hub → Models** lists compatible options. Download sizes refer to storage. RAM is the memory needed to run a model.
 
 ## Dot
 
-**1.05 GB download · for an iPhone with 4 GB of memory or more · free without limits**
+**About 1.05 GB plus 203 MB for vision · 4 GB RAM or more**
 
-The instant, cool-running daily companion. Answers in under a second, reads photos on-device, and works completely offline.
+Dot can answer questions about a local PDF or photo offline. Allow about 1.25 GB for the two files together and extra space for the app and your documents.
 
 ## Mini
 
@@ -31,9 +31,9 @@ Balanced model offered on 6 GB iPhones that can't run Pro. It reads photos, make
 
 ## Pro
 
-**22.6 GB download · for an iPhone with 8 GB of memory or more · 5 replies a day free, no limit with Dotislash Pro**
+**Optional · about 22.62 GB across two model files · 8 GB RAM or more**
 
-The strongest 35B model. Powers Dig deeper research, thinks deeply, and writes code and games. On 12 GB iPhones it also reads photos directly (on 8 GB iPhones, Dot handles photo vision so Pro keeps maximum memory for reasoning).
+The 35B model is available for more complex tasks and Dig deeper. Check available storage and use Wi-Fi for this larger download. On 8 GB iPhones, Dot handles photos. On supported devices, Pro can use a separate vision file.
 
 ## Good to know
 

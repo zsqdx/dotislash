@@ -1,16 +1,16 @@
 ---
 layout: default
 title: "Private AI for Confidential Documents on iPhone | Dotislash"
-description: "Summarize contracts, medical reports and company files with an AI that runs on your iPhone. No account, no server, no upload. Locked with Face ID, erased in one tap."
+description: "Check contract dates and other details in local PDFs with Dotislash. Read files offline, use the app lock and review the results against the source."
 permalink: /private-ai/
 ---
 
 # Private AI for confidential documents
 
-A client's contract, a medical report, a payslip, a file that may not leave the company: the things people hold back from a cloud AI. Dotislash reads them on the iPhone, and nothing is uploaded.
+Ask for the renewal date and notice deadline in a contract, along with the sentence behind each date. Check the result against the original. Try the [sample PDF workflow](/offline-pdf-ai-iphone/) before working with sensitive documents.
 
 <div class="box">
-<p><strong>No account, no server, no analytics, no ads.</strong> The AI model runs on your iPhone, so your documents and your questions about them stay there.</p>
+<p><strong>Start with Dot.</strong> The model is about 1.05 GB plus 203 MB for vision. The optional 35B Pro model is about 22.62 GB and needs at least 8 GB of RAM. <a href="/models/">Compare downloads</a>.</p>
 </div>
 
 ## What you can do with a document
@@ -27,9 +27,9 @@ It reads PDF, Word, Excel, PowerPoint and EPUB files and photos.
 
 - **On the iPhone.** The model processes everything on the device. There is no server of ours to send it to.
 - **Locked.** Turn on Face ID or Touch ID for the app, and its contents are hidden in the app switcher.
-- **Erasable.** One tap erases every chat, file and memory.
-- **Verifiable.** Turn on Airplane Mode and it still works, which shows nothing is being sent.
-- **Optional web.** Web search only runs when a question needs today's facts, every search is shown, and one switch turns it off.
+- **Erasable.** Clear chats, generated documents and memory in Settings. Downloaded models are managed separately.
+- **Offline reading.** Save a local copy, then disconnect from cellular data and Wi-Fi before opening a private document.
+- **Optional web.** Search terms may include words from your question. Disable automatic search in Settings for private work.
 
 Read the [privacy policy](/privacy.html) for exactly what goes online, when, and to whom.
 

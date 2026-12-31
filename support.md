@@ -1,40 +1,44 @@
 ---
 layout: default
-title: "Dotislash Support: Help for the Private AI App for iPhone"
-description: "How to start with Dotislash, the private AI agent for iPhone: models, web search, slides and documents, plans, purchases, first aid and troubleshooting."
+shared: true
+title: "Support for Dotislash, AirVault, LoomRead, WakeCall and CrispFrame"
+description: "Get help with private files, voice journals, offline reading, alarms, model downloads, trials and restoring purchases. View the CrispFrame preview."
 ---
 
 # Support
 
 <div class="box">
-<p><strong>Contact:</strong> <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a>. We usually reply within two working days. This page covers <strong>Dotislash</strong>, <strong>CrispFrame</strong>, <strong>AirVault</strong>, <strong>LoomRead</strong>, and <strong>WakeCall</strong>.</p>
-<p>For <strong>CrispFrame: 4K Video &amp; Photo</strong>, see <a href="/crispframe/">dotislash.app/crispframe/</a> or the CrispFrame FAQ section below. In Dotislash, <strong>Hub → Guide</strong> (or <strong>Settings → How to use</strong>) shows everything it can do.</p>
+<p><a href="#dotislash">Dotislash</a> · <a href="#airvault">AirVault</a> · <a href="#loomread">LoomRead</a> · <a href="#wakecall">WakeCall</a> · <a href="#crispframe">CrispFrame preview</a></p>
+<p><a href="#purchases">Trials and purchases</a> · <a href="/apps/">Find an app</a> · <a href="/privacy.html">Privacy</a></p>
+<p>Email <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a> with the app name, device, iOS version and steps to reproduce the issue. Please leave out private files, recordings, book text and account details. We usually reply within two working days.</p>
 </div>
 
-## CrispFrame: 4K Video &amp; Photo
+<h2 id="purchases">Trials and purchases</h2>
 
-<details><summary>How does CrispFrame work, and does it use generative AI or cloud servers?</summary>
-<p>CrispFrame is a 100% offline, strictly deterministic on-device super-resolution and low-light denoising utility powered by Apple Neural Engine and Metal. It offers three local restoration modes (<strong>4K Upscale</strong>, <strong>Night Denoise</strong>, and <strong>Cinema Restore</strong>) and works completely in Airplane Mode. It has no text prompts, no generative image synthesis or face/body templates, no cloud uploads, no user accounts, and no social or user-to-user sharing. Exported photos (HEIC/PNG) and 4K HEVC videos stay strictly on your own iPhone.</p></details>
+<details><summary>How can I tell if I’ll be charged today?</summary>
+<p>Check the selected plan and Apple’s purchase sheet before confirming. A trial depends on your Apple Account, region and plan. If Apple shows no trial, expect a charge when you confirm. If details are missing or unexpected, dismiss the sheet and reconnect before trying again.</p>
+<p>For AirVault, LoomRead and WakeCall, the annual plan may offer eligible accounts a seven-day trial. Weekly plans have no trial. A demo or sample does not start a subscription.</p></details>
 
-<details><summary>What is free in CrispFrame, and how much does CrispFrame Pro cost?</summary>
-<p>CrispFrame is free to download with unlimited live Before/After previews on built-in samples and your own photos and videos. <strong>CrispFrame Pro</strong> unlocks unlimited watermark-free 4K video and photo exports: <strong>$49.99/year</strong> (includes a 7-day free trial and Family Sharing), <strong>$6.99/week</strong>, or <strong>$99.99</strong> one-time Lifetime purchase (Family Sharing; an introductory welcome offer of $29.99/year may also be offered in-app). Prices in other countries are set by the App Store and shown before purchase. Manage or cancel anytime in iPhone Settings → Apple Account → Subscriptions, or restore purchases in CrispFrame Settings → Restore Purchases.</p></details>
+<details><summary>How do I manage or restore a purchase?</summary>
+<p>Check the renewal date or cancel in <strong>iPhone Settings → your name → Subscriptions</strong>. Set your own reminder if needed. To restore, connect to the internet with the Apple Account used for the purchase. Open the same app’s purchase screen and tap <strong>Restore Purchases</strong> or <strong>Restore</strong>. In Dotislash use <strong>Settings → Plan → Restore purchases</strong>.</p>
+<p>Restoring a purchase checks access with Apple. It does not restore local books, journals or chats. Avoid deleting the app to troubleshoot a purchase.</p></details>
 
-<details><summary>How do I report a bug, issue, or safety concern in CrispFrame?</summary>
-<p>Email <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a> anytime. We monitor support daily and respond within two working days.</p></details>
+<h2 id="dotislash">Dotislash — Getting started</h2>
 
-## Dotislash — Getting started
+<details><summary>How do I check dates in a private PDF offline?</summary>
+<p>Download Dot over Wi-Fi if it’s offered on your device. The model is about <strong>1.05 GB</strong> plus <strong>203 MB</strong> for vision. You can skip the optional 35B Pro model for this task. Save a text PDF locally and disconnect from Wi-Fi and cellular data. Tap <strong>+</strong>, attach the file and ask “List each date, what it means and the exact sentence it came from.” Compare every answer with the original. Try the <a href="/#private-files">fictional contract</a> first.</p></details>
 
 <details><summary>How do I start?</summary>
-<p>Open the app and tap <strong>Download and start</strong>. The Dot companion model downloads once (about 1 GB), and after that the app works without a connection. Then type a message, tap a suggestion, or tap the waveform to talk.</p></details>
+<p>Open the app and tap <strong>Download and start</strong>. Once the model is ready, type a message, tap a suggestion or tap the waveform to talk. See <strong>Hub → Guide</strong> for a walkthrough.</p></details>
 
 <details><summary>Does Dotislash work offline, including in Airplane Mode?</summary>
-<p>Yes. After you download a model once (starting at about 1 GB for the Dot companion), the AI runs directly on your device with no internet connection—even in Airplane Mode, on a flight, or with no signal. Chat, writing, translation, reading PDFs, Office files and photos, making slides and Word documents, voice, and offline first-aid steps all work without a connection.</p></details>
+<p>Yes. Once a compatible model is installed, you can chat and read local text PDFs offline with Dot. Photos require the vision file. Web search, downloads and restoring purchases need a connection.</p></details>
 
 <details><summary>Does Dotislash upload my chats or files to the cloud?</summary>
-<p>No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Only optional web search and location requests go online directly from your device when enabled, and switching off <strong>Settings → Search the web when needed</strong> ensures nothing leaves your device.</p></details>
+<p>No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Optional searches can include words from your questions. Opening web links and using location services can also make network requests. For private documents, work offline. See the <a href="/privacy.html">privacy policy</a>.</p></details>
 
 <details><summary>Which iPhones and Macs can run Dotislash?</summary>
-<p>Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the 35B Pro model (22.6 GB) for iPhones with 8 GB of memory or more and Apple Silicon Macs. See <a href="/models/">Models</a> for details.</p></details>
+<p>Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the optional 35B Pro model (about 22.62 GB across two files) for iPhones with 8 GB of memory or more and Apple Silicon Macs. See <a href="/models/">Models</a> for details.</p></details>
 
 <details><summary>Which model should I choose?</summary>
 <p>The welcome page downloads Dot, a fast everyday companion that reads photos, speaks naturally, and searches the web when needed. On iPhones with 8 GB of memory or more, you can also download Pro (a 35B model) for heavier tasks and Dig deeper research; on 6 GB iPhones, Standard adds deeper reasoning. The Models page shows only what your iPhone can run. See <a href="/models/">Models</a> for sizes and requirements.</p></details>
@@ -54,7 +58,7 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <p>The assistant decides on your iPhone what a message needs. When the answer depends on today's facts, such as prices, news or opening hours, it looks them up itself: you see each search and each page it reads as a step, then the answer with its sources. Ask it to research or compare something and it works through several steps before it answers. Numbers that weren't in what it read are underlined.</p></details>
 
 <details><summary>How does web search work?</summary>
-<p>You don't have to ask for it or word a message in any special way: the assistant searches when a question needs current information, and shows which pages it read. Paste a link into a message and it reads that page. Switch it off in <strong>Settings → Search the web when needed</strong>, and nothing leaves your iPhone.</p></details>
+<p>You don't have to ask for it or word a message in any special way: the assistant searches when a question needs current information, and shows which pages it read. Paste a link into a message and it reads that page. Turn off automatic search in <strong>Settings → Search the web when needed</strong>.</p></details>
 
 <details><summary>How do I make slides or a document?</summary>
 <p>Say it: "make a slide deck about our Q3 results" or "write a one-page project update as a Word document". Tap the file in the reply to edit it, change its theme, play it as a slideshow, or share it as PowerPoint or PDF. Then just say what to change: "make slide 2 shorter", "make it dark", "add a slide about pricing".</p></details>
@@ -77,21 +81,21 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 <details><summary>Is the first aid medical advice?</summary>
 <p>No. The first-aid steps in the Emergency page and in replies are general first-aid information. They are not medical advice, a diagnosis or a substitute for first-aid training, and the assistant can make mistakes. In an emergency, call your local emergency number first; the call button is at the top of the Emergency page.</p></details>
 
-## Plans and purchases
+## Dotislash plans and purchases
 
 <details><summary>What is free, and what does Pro add?</summary>
 <p>Free: Dot without limits, chat, voice, web search, reading files and photos, first aid, and the app lock. Free use also includes 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. <strong>Dotislash Pro</strong> removes all of these limits.</p></details>
 
 <details><summary>How much does it cost?</summary>
-<p>Pro: $59.99 a year with a 14-day free trial, or $149.99 once for lifetime access. Prices in other countries are set by the App Store and shown in the app before you buy.</p></details>
+<p>The US App Store price is $59.99 a year or $149.99 for lifetime access. Eligible accounts may see a 14-day trial on the annual plan. Check the local price and any trial on Apple’s purchase sheet before confirming.</p></details>
 
 <details><summary>How do I cancel, or get a refund?</summary>
-<p>Open <strong>Settings → Plan → Manage subscription</strong> in the app, or Settings → your name → Subscriptions on your iPhone. Cancel at least a day before the trial or the period ends and you won't be charged again. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+<p>Open <strong>Settings → Plan → Manage subscription</strong> in the app, or Settings → your name → Subscriptions on your iPhone. Check the cancellation deadline and confirm the updated status with Apple. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
 
 <details><summary>I bought Pro, but the app still shows Free.</summary>
 <p>Open <strong>Settings → Plan → Restore purchases</strong>, signed in with the Apple Account you bought with. A purchase also carries over to a new iPhone this way. No account with us is needed.</p></details>
 
-## Problems
+## Dotislash troubleshooting
 
 <details><summary>The app closed while a model was loading or replying.</summary>
 <p>iOS closes apps that use more memory than it allows. Close other apps, or restart your iPhone, and try again. A smaller model uses less memory.</p></details>
@@ -112,6 +116,47 @@ description: "How to start with Dotislash, the private AI agent for iPhone: mode
 
 Dotislash is built on open-source software. Licenses are in **Settings → About → Acknowledgements**. The models are made by their publishers under their own licenses, shown beside each model in the app.
 
+<h2 id="airvault">AirVault</h2>
+
+<details><summary>How do I make my first reflection card?</summary>
+<p>Choose a session, speak a few sentences or tap the keyboard to type. Tap <strong>End &amp; Save</strong> and wait for the card to appear. Reopen it from your journal. Keep private notes on your device when asking for help.</p></details>
+
+<details><summary>Can I write offline if the microphone or a voice pack isn’t working?</summary>
+<p>Yes. Use the keyboard to continue. For dictation, check Microphone and Speech Recognition access in iPhone Settings and make sure your language supports on-device dictation. Install any missing speech resources while online. Choose an installed system voice if a studio voice is unavailable. Without the optional AI model, AirVault uses built-in prompts and can still make a basic card.</p></details>
+
+<details><summary>Why am I still seeing a limit after a week?</summary>
+<p>Free use checks two counts. You need fewer than three calls in the last seven days and fewer than three saved cards to start another session. Waiting changes the call count, but saved cards remain. If you already purchased access, <a href="#purchases">restore your purchase</a> before changing your journal.</p></details>
+
+<h2 id="loomread">LoomRead</h2>
+
+<details><summary>How do I listen to my own book?</summary>
+<p>Try the built-in sample, then import a DRM-free EPUB, TXT or text-based PDF from Files. Open it and tap Play. If a PDF is silent, check that you can select its text. An image-only scan may need text recognition first.</p></details>
+
+<details><summary>Can I listen before the voice models finish downloading?</summary>
+<p>Keep the book on your device and use an installed system voice. Download optional voices or the Book Assistant over Wi-Fi before a trip. Without the assistant model, book questions can return matching passages instead of a generated explanation.</p></details>
+
+<details><summary>Why do playback or character voices differ from the sample?</summary>
+<p>Free listening is limited to five minutes a day and one imported book. The built-in demo can play multiple roles. Multi-voice playback for your own books requires Pro. Check <a href="#purchases">trial eligibility and purchases</a> before confirming a plan.</p></details>
+
+<h2 id="wakecall">WakeCall</h2>
+
+<details><summary>Did the demo schedule an alarm?</summary>
+<p>No. You can preview a caller or try an immediate demo. Saving or enabling a scheduled alarm requires Pro or an active trial. After purchasing or <a href="#purchases">restoring access</a>, reopen the app, check the alarm is enabled and verify the next scheduled time.</p></details>
+
+<details><summary>Why didn’t I hear the alarm?</summary>
+<p>On iOS 26 or later, check alarm permission for WakeCall. Earlier supported iOS versions use time-sensitive notifications. Check notification and sound permissions, volume, Silent mode and Focus settings. Test a near-term alarm with the phone locked under your usual settings. Keep a backup alarm for important mornings.</p></details>
+
+<details><summary>Do I need to download a voice pack before bed?</summary>
+<p>WakeCall can use installed system voices and built-in replies without extra models. Download optional voice or conversation packs over Wi-Fi and preview the caller offline. A voice preview does not test alarm delivery.</p></details>
+
+<h2 id="crispframe">CrispFrame preview</h2>
+
+<details><summary>Where can I try the before-and-after comparison?</summary>
+<p>CrispFrame is not yet available on the App Store. Open the <a href="/crispframe/">photo preview</a> and drag the divider or use the arrow keys. It uses a sample image and needs no upload. Results vary with the source material.</p></details>
+
+<details><summary>How do I report an issue or safety concern?</summary>
+<p>Email <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a> with a description of the issue. You do not need to send personal photos or videos.</p></details>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,7 +167,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "Does Dotislash work offline, including in Airplane Mode?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. After you download a model once (starting at about 1 GB for the Dot companion), the AI runs directly on your device with no internet connection—even in Airplane Mode, on a flight, or with no signal. Chat, writing, translation, reading PDFs, Office files and photos, making slides and Word documents, voice, and offline first-aid steps all work without a connection."
+        "text": "Yes. Once a compatible model is installed, you can chat and read local text PDFs offline with Dot. Photos require the vision file. Web search, downloads and restoring purchases need a connection."
       }
     },
     {
@@ -130,7 +175,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "Does Dotislash upload my chats or files to the cloud?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Only optional web search and location requests go online directly from your device when enabled, and switching off Settings → Search the web when needed ensures nothing leaves your device."
+        "text": "No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Optional searches can include words from your questions. Opening web links and using location services can also make network requests. For private documents, work offline."
       }
     },
     {
@@ -138,7 +183,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "Which iPhones and Macs can run Dotislash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the 35B Pro model (22.6 GB) for iPhones with 8 GB of memory or more and Apple Silicon Macs."
+        "text": "Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the optional 35B Pro model (about 22.62 GB across two files) for iPhones with 8 GB of memory or more and Apple Silicon Macs."
       }
     },
     {
@@ -146,7 +191,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "What is free in Dotislash, and how much does Pro cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dotislash is free to start and includes unlimited Dot chats, voice, web search, reading files and photos, offline first aid, and the app lock, plus 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. Dotislash Pro removes all of these limits for $59.99 a year with a 14-day free trial, or $149.99 once for lifetime access."
+        "text": "Dotislash is free to start and includes unlimited Dot chats, voice, web search, reading files and photos, offline first aid, and the app lock, plus 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. US prices are $59.99 a year or $149.99 for lifetime access. Eligible accounts may see a 14-day annual plan trial. Check Apple’s purchase sheet before confirming."
       }
     },
     {
@@ -154,7 +199,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "How do I cancel, or get a refund?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open Settings → Plan → Manage subscription in the app, or Settings → your name → Subscriptions on your iPhone. Cancel at least a day before the trial or billing period ends and you won't be charged again. Refunds are handled by Apple at reportaproblem.apple.com."
+        "text": "Open Settings → Plan → Manage subscription in the app, or Settings → your name → Subscriptions on your iPhone. Check the cancellation deadline and confirm the updated status with Apple. Refunds are handled by Apple at reportaproblem.apple.com."
       }
     },
     {

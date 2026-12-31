@@ -10,7 +10,7 @@ permalink: /offline-ai/
 Most AI apps send every message to a data center, so they stop the moment the connection does. Dotislash is different: its AI models run on the iPhone itself. Once a model is downloaded, it answers with no Wi-Fi and no signal.
 
 <div class="box">
-<p><strong>Try it yourself:</strong> turn on Airplane Mode and ask anything. If it answers, nothing was sent.</p>
+<p><strong>Try it yourself.</strong> Once Dot is installed, turn off Wi-Fi and cellular data, then try the <a href="/#private-files">fictional contract</a>. Check each date in the answer against the original.</p>
 </div>
 
 ## What works offline
@@ -24,7 +24,7 @@ Most AI apps send every message to a data center, so they stop the moment the co
 
 ## What needs a connection
 
-Only two things go online, and only when you use them: downloading a model, once, and searching the web for today's facts. Web search can be switched off in Settings, and every search shows in the reply. With it off, nothing leaves the iPhone at all.
+Model downloads, web searches, opening links, live information and App Store transactions need a connection. Search terms may include words from your question. See [what goes online](/privacy.html).
 
 ## Where it helps
 

@@ -6,11 +6,10 @@ sitemap: true
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="apple-itunes-app" content="app-id=6852584731">
-<title>CrispFrame — Offline 4K Video &amp; Photo Restoration for iPhone</title>
-<meta name="description" content="Restore blurry 480p–1080p videos and grainy low-light photos into crisp 4K directly on your iPhone. Powered by Apple Neural Engine. Works in Airplane Mode.">
-<meta property="og:title" content="CrispFrame — Offline 4K Video &amp; Photo Restoration">
-<meta property="og:description" content="Zero cloud uploads. Works in Airplane Mode on Apple Neural Engine.">
+<title>CrispFrame Preview — On-device photo and video restoration</title>
+<meta name="description" content="Compare a night photo before and after noise reduction. CrispFrame is a preview and is not yet available on the App Store.">
+<meta property="og:title" content="CrispFrame Preview — Photo and video restoration for iPhone">
+<meta property="og:description" content="Drag the divider to compare a sample photo. No upload needed.">
 <meta property="og:image" content="https://dotislash.app/assets/studio/crisp-after.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="/assets/studio/icon-crispframe.png">
@@ -22,7 +21,6 @@ sitemap: true
     --text: #f5f5f7;
     --muted: #8e8e93;
     --amber: #e5a93b;
-    --green: #30d158;
   }
   * { box-sizing: border-box; }
   body {
@@ -38,12 +36,7 @@ sitemap: true
   .back { color: var(--muted); text-decoration: none; font-size: 14px; }
   h1 { margin: 0 0 10px; font-size: 34px; line-height: 1.08; letter-spacing: -0.8px; text-align: center; }
   .lead { margin: 0 auto 22px; max-width: 440px; font-size: 16px; line-height: 1.45; color: var(--muted); text-align: center; }
-  .cta-wrap { display: flex; justify-content: center; gap: 10px; margin-bottom: 26px; }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    background: #f5f5f7; color: #000; font-weight: 600; font-size: 16px;
-    padding: 13px 26px; border-radius: 14px; text-decoration: none;
-  }
+  .compare:focus-visible { outline: 3px solid var(--amber); outline-offset: 4px; }
   .compare {
     position: relative; width: 100%; aspect-ratio: 3 / 4; max-height: 620px;
     border-radius: 20px; overflow: hidden; border: 0.5px solid rgba(255,255,255,0.14);
@@ -73,19 +66,12 @@ sitemap: true
   .tag.left { left: 14px; }
   .tag.right { right: 14px; color: var(--amber); }
   .hint { text-align: center; font-size: 12.5px; color: var(--muted); margin: 10px 0 28px; }
-  .specs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 24px; }
-  .spec {
-    background: var(--surface); border: 0.5px solid var(--hairline);
-    border-radius: 14px; padding: 14px 12px; text-align: center;
-  }
-  .spec strong { display: block; font-size: 18px; letter-spacing: -0.3px; margin-bottom: 4px; }
-  .spec span { font-size: 12px; color: var(--muted); }
   .points { display: flex; flex-direction: column; gap: 12px; margin-bottom: 30px; }
   .point {
     background: var(--surface); border: 0.5px solid var(--hairline);
     border-radius: 14px; padding: 15px 16px;
   }
-  .point h3 { margin: 0 0 4px; font-size: 15.5px; }
+  .point h2 { margin: 0 0 4px; font-size: 15.5px; }
   .point p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--muted); }
   footer { text-align: center; font-size: 13px; color: var(--muted); }
   footer a { color: var(--muted); text-decoration: none; margin: 0 10px; }
@@ -94,55 +80,39 @@ sitemap: true
 <body>
   <main class="wrap">
     <nav>
-      <a class="brand" href="/crispframe/"><img src="/assets/studio/icon-crispframe.png" alt="CrispFrame">CrispFrame</a>
+      <a class="brand" href="/crispframe/"><img src="/assets/studio/icon-crispframe.png" alt="">CrispFrame</a>
       <a class="back" href="/apps/">All Apps</a>
     </nav>
 
-    <h1>Clarity, restored.</h1>
-    <p class="lead">Upscale blurry 480p–1080p videos and clean high-ISO night photos into sharp 4K — 100% on-device on iPhone.</p>
+    <h1>CrispFrame preview</h1>
+    <p class="lead">See how noise reduction changes a low-light photo. CrispFrame is not yet available on the App Store.</p>
 
-    <div class="cta-wrap">
-      <a class="btn" href="https://apps.apple.com/app/id6852584731">Download on App Store</a>
-    </div>
-
-    <div class="compare" id="compare">
-      <img src="/assets/studio/crisp-after.jpg" alt="Restored">
-      <img class="before-layer" id="beforeImg" src="/assets/studio/crisp-before.jpg" alt="ISO 12800 Before">
+    <div class="compare" id="compare" role="slider" tabindex="0"
+         aria-label="Original photo visible" aria-valuemin="4" aria-valuemax="96" aria-valuenow="50"
+         aria-valuetext="50% original" aria-describedby="hint">
+      <img src="/assets/studio/crisp-after.jpg" alt="After noise reduction">
+      <img class="before-layer" id="beforeImg" src="/assets/studio/crisp-before.jpg" alt="Original night photo">
       <div class="divider" id="divider"><div class="knob">‹ ›</div></div>
-      <div class="tag left">ISO 12800</div>
+      <div class="tag left">Original</div>
       <div class="tag right">Denoised</div>
     </div>
-    <p class="hint">Drag across the image to compare before &amp; after</p>
-
-    <div class="specs">
-      <div class="spec"><strong>7.5 FPS</strong><span>540p → 4K on A20 Pro</span></div>
-      <div class="spec"><strong>0 Cloud</strong><span>Works in Airplane Mode</span></div>
-      <div class="spec"><strong>37 MB</strong><span>All neural models included</span></div>
-    </div>
+    <p class="hint" id="hint">Drag the divider or use the left and right arrow keys to compare.</p>
 
     <div class="points">
       <div class="point">
-        <h3>True 4K Video &amp; Photo Super-Resolution</h3>
-        <p>Reconstruct fine edges and real texture from soft 480p–1080p footage without waxy smoothing, with filmstrip frame scrubbing, clip trimming, and bit-exact original audio.</p>
+        <h2>What to look for</h2>
+        <p>Compare the grain in the shadows and the texture along edges. Noise reduction can soften fine detail. Results depend on the source photo or video.</p>
       </div>
       <div class="point">
-        <h3>Clean High-ISO Night Denoising</h3>
-        <p>Remove heavy low-light luminance and chroma grain while preserving natural wood, fabric, and skin detail — plus 120Hz live Intensity blending.</p>
-      </div>
-      <div class="point">
-        <h3>Private by Architecture</h3>
-        <p>Everything runs strictly in local Apple Neural Engine &amp; Metal memory. No accounts, no servers, Data Not Collected. CrispFrame performs deterministic pixel super-resolution and camera-noise removal only — it includes no text prompts, no generative image synthesis, and no community or user-to-user sharing.</p>
-      </div>
-      <div class="point">
-        <h3>Transparent Pricing</h3>
-        <p><strong>Free to download</strong> with unlimited live Before/After preview on built-in samples and your own Photos library. Upgrade to <strong>CrispFrame Pro</strong> for unlimited watermark-free 4K video &amp; photo export: <strong>$49.99/year</strong> (includes 7-day free trial, Family Sharing), <strong>$6.99/week</strong>, or <strong>$99.99 Lifetime</strong> one-time purchase (Family Sharing; welcome offer $29.99/year may appear in-app). Subscriptions auto-renew unless cancelled at least 24 hours before renewal in iPhone Settings.</p>
+        <h2>On-device processing</h2>
+        <p>CrispFrame processes photos and videos locally on iPhone. This preview uses a fixed sample and never asks for access to your library.</p>
       </div>
     </div>
 
     <footer>
       <a href="/apps/">More Apps</a>
       <a href="/privacy.html">Privacy</a>
-      <a href="/support.html">Support</a>
+      <a href="/support.html#crispframe">Support</a>
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
     </footer>
   </main>
@@ -151,12 +121,28 @@ sitemap: true
     const before = document.getElementById('beforeImg');
     const div = document.getElementById('divider');
     let dragging = false;
-    function setPos(clientX) {
-      const r = el.getBoundingClientRect();
-      const pct = Math.min(96, Math.max(4, ((clientX - r.left) / r.width) * 100));
+    function setPercent(value) {
+      const pct = Math.min(96, Math.max(4, Math.round(value)));
       before.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
       div.style.left = pct + '%';
+      el.setAttribute('aria-valuenow', pct);
+      el.setAttribute('aria-valuetext', pct + '% original');
     }
+    function setPos(clientX) {
+      const r = el.getBoundingClientRect();
+      setPercent((clientX - r.left) / r.width * 100);
+    }
+    el.addEventListener('keydown', e => {
+      const current = Number(el.getAttribute('aria-valuenow'));
+      switch (e.key) {
+        case 'ArrowLeft': case 'ArrowDown': setPercent(current - 5); break;
+        case 'ArrowRight': case 'ArrowUp': setPercent(current + 5); break;
+        case 'Home': setPercent(4); break;
+        case 'End': setPercent(96); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
     el.addEventListener('pointerdown', e => { dragging = true; el.setPointerCapture(e.pointerId); setPos(e.clientX); });
     el.addEventListener('pointermove', e => { if (dragging) setPos(e.clientX); });
     el.addEventListener('pointerup', () => { dragging = false; });

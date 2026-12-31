@@ -2,28 +2,30 @@
 layout: default
 lang: zh-Hans
 title: "Dotislash：在 iPhone 上运行的私密 AI 助理，断网也能用"
-description: "Dotislash 是完全在 iPhone 上运行的 AI 助理：读合同和文件、联网搜索、做 PPT 和 Word，断网照样能用，什么都不上传。"
+description: "用 Dotislash 在 iPhone 上离线阅读私密 PDF，从合同中整理日期并对照原文。Dot 模型约 1.05 GB，视觉文件约 203 MB。"
 permalink: /zh/
 hreflang_en: /
 hreflang_zh: /zh/
 ---
 
-# 不能上传的东西，交给它。
+# 在 iPhone 上离线读私密 PDF
 
-Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体检报告、公司文件都可以交给它：在本机阅读、总结、改写，什么都不上传。
+合同什么时候续约，最迟哪天要发出通知？让 Dotislash 把日期和对应原文列成清单，方便你逐条核对。离线处理时，文件无需上传给云端 AI。
 
-<div class="box">
-<p><strong>亲自验证：</strong>打开飞行模式，随便问一句。它能回答，就说明什么都没发出去。</p>
-</div>
+<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">在 App Store 下载 Dotislash</a></p>
 
-<p><a class="btn main" href="https://apps.apple.com/app/id6830996469">在 App Store 下载</a></p>
+## 用一段虚构合同试试
+
+1. 连上 Wi-Fi，先下载 Dot（约 1.05 GB，另有约 203 MB 的视觉文件）。做这个练习不需要下载 Pro 模型。
+2. 关闭 Wi-Fi 和蜂窝数据，点「+」添加保存在本机的文字版 PDF，或直接粘贴这段示例。「本协议于 2027 年 6 月 1 日自动续约。书面通知须在 2027 年 5 月 1 日或之前送达。」
+3. 问「请列出每个日期、对应事项和原文」。核对 5 月 1 日是通知送达期限，6 月 1 日是续约日。模型可能遗漏或混淆日期，重要信息请以原件为准。
 
 ## 你的文件只属于你
 
 - 在 iPhone 上读 PDF、Word、Excel、PPT、EPUB 和照片。
-- 不用账号，不经服务器，没有统计，没有广告。
+- 无需注册账号，没有应用内跟踪或广告。联网搜索可能发送问题中的词语，处理私密文件时建议保持离线。
 - 面容 ID 上锁，切换应用时隐藏内容。
-- 一键清除全部数据。
+- 可以清除对话、记忆和生成的文档，下载的模型可单独删除。
 
 ## 会干活的 AI 助理
 
@@ -35,9 +37,9 @@ Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体�
 
 ## 手机上的大模型
 
-- **Dot**：轻量常驻伙伴，支持看图与自然语音，永久免费。
-- **Pro**：35B 本地大模型，完全离线，适用于 8 GB 内存及以上的 iPhone。
-- **深挖**：由 Pro 驱动的多步深度研究。
+- **Dot** 适合日常问答和读文件，含视觉文件下载合计约 1.25 GB。
+- **35B Pro** 为可选模型，两份模型文件共约 22.62 GB，需至少 8 GB 运行内存。下载前请确认可用存储空间。
+- 在应用的模型页面查看适配本机的选项，或查阅[模型大小与要求](/models/)。
 
 ## 没网的时候它还在
 
@@ -45,6 +47,6 @@ Dotislash 是一个完全在你的 iPhone 上运行的 AI 助理。合同、体�
 
 ## 免费版与 Pro
 
-免费下载使用，包括 Dot 无限对话、看图、自然语音、联网搜索和读文件。免费版另有每天 5 条 Pro 回复、每周 3 个 PPT、文档或游戏、1 个定时任务，以及每日免费深挖。Dotislash Pro 解除全部限制，含 14 天免费试用。
+可以先用 Dot 读取文件和聊天。Pro 的价格、试用资格、首次扣款时间和续订条件以 Apple 购买确认页为准。应用供应情况因 App Store 地区而异。
 
 [English](/) · [隐私政策](/privacy.html) · [支持](/support.html) · 联系我们：[sqz@dotislash.app](mailto:sqz@dotislash.app)
