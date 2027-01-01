@@ -2,7 +2,8 @@
 // Use only the provider token issued by App Store Connect. Leave empty for plain links.
 (() => {
   const providerToken = '129743226';
-  const sources = new Set(['site', 'demo', 'plans', 'gh', 'ig', 'tt', 'xhs', 'yt']);
+  const sources = new Set(['site', 'demo', 'plans', 'ram', 'gh', 'ig', 'tt', 'xhs', 'yt']);
+  const pageSource = location.pathname === '/ram-checker/' ? 'ram' : 'site';
   const params = new URLSearchParams(location.search);
   const requestedApps = params.getAll('app');
   const requestedSources = params.getAll('src');
@@ -12,7 +13,7 @@
     if (!/^https:\/\/apps\.apple\.com\/app\/id\d+$/.test(link.href)) continue;
     const shortcut = link.dataset.storeRedirect;
     const direct = requestedApps.length === 1 && requestedApps[0] === link.dataset.app;
-    const defaultSource = shortcut ?? link.dataset.campaign ?? (direct ? '' : 'site');
+    const defaultSource = shortcut ?? link.dataset.campaign ?? (direct ? '' : pageSource);
     const source = requestedSources.length === 0 ? defaultSource
       : requestedSources.length === 1 ? requestedSources[0] : '';
 

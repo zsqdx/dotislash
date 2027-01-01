@@ -97,6 +97,9 @@ description: "Get help with private files, voice journals, offline reading, alar
 
 ## Dotislash troubleshooting
 
+<details><summary>How can I try a document without sharing my own files?</summary>
+<p>After downloading Dot, start a new chat and tap <strong>Try a sample</strong>. Send the suggested question and compare the answer with the attached text. The example gives a May 12 draft deadline and an $850 payment due by May 20, 2027. For a separate PDF test, see <a href="/watch/">the offline recording and sample PDF</a>.</p></details>
+
 <details><summary>The app closed while a model was loading or replying.</summary>
 <p>iOS closes apps that use more memory than it allows. Close other apps, or restart your iPhone, and try again. A smaller model uses less memory.</p></details>
 
@@ -124,8 +127,8 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
 <details><summary>Can I write offline if the microphone or a voice pack isn’t working?</summary>
 <p>Yes. Use the keyboard to continue. For dictation, check Microphone and Speech Recognition access in iPhone Settings and make sure your language supports on-device dictation. Install any missing speech resources while online. Choose an installed system voice if a studio voice is unavailable. Without the optional AI model, AirVault uses built-in prompts and can still make a basic card.</p></details>
 
-<details><summary>Why am I still seeing a limit after a week?</summary>
-<p>Free use checks two counts. You need fewer than three calls in the last seven days and fewer than three saved cards to start another session. Waiting changes the call count, but saved cards remain. If you already purchased access, <a href="#purchases">restore your purchase</a> before changing your journal.</p></details>
+<details><summary>Do saved cards count toward the free limit?</summary>
+<p>No. AirVault 1.0.3 includes three sessions in any rolling seven days. Once the oldest of those three falls outside that window, you can start another. You can always read your saved cards. Keep them even if you hit the limit.</p></details>
 
 <h2 id="loomread">LoomRead</h2>
 
@@ -135,13 +138,13 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
 <details><summary>Can I listen before the voice models finish downloading?</summary>
 <p>Keep the book on your device and use an installed system voice. Download optional voices or the Book Assistant over Wi-Fi before a trip. Without the assistant model, book questions can return matching passages instead of a generated explanation.</p></details>
 
-<details><summary>Why do playback or character voices differ from the sample?</summary>
-<p>Free listening is limited to five minutes a day and one imported book. The built-in demo can play multiple roles. Multi-voice playback for your own books requires Pro. Check <a href="#purchases">trial eligibility and purchases</a> before confirming a plan.</p></details>
+<details><summary>Can I try multiple voices on my own book?</summary>
+<p>Yes. In LoomRead 1.0.3, import one book and tap <strong>Cast</strong> to hear dialogue and narration in different voices. The free five minutes per day are shared across the samples and your book. Pro removes the listening limit.</p></details>
 
 <h2 id="wakecall">WakeCall</h2>
 
 <details><summary>Did the demo schedule an alarm?</summary>
-<p>No. You can preview a caller or try an immediate demo. Saving or enabling a scheduled alarm requires Pro or an active trial. After purchasing or <a href="#purchases">restoring access</a>, reopen the app, check the alarm is enabled and verify the next scheduled time.</p></details>
+<p>No. In WakeCall 1.0.3 you can keep one basic alarm active for free. Choose <strong>Morning Wake</strong> with the Drill Sergeant, Voice Debate and Gentle or Firm mode. Tap <strong>Save &amp; Arm</strong> and check the next alarm time. Turn off that alarm before enabling another, or choose Pro to keep several active.</p></details>
 
 <details><summary>Why didn’t I hear the alarm?</summary>
 <p>On iOS 26 or later, check alarm permission for WakeCall. Earlier supported iOS versions use time-sensitive notifications. Check notification and sound permissions, volume, Silent mode and Focus settings. Test a near-term alarm with the phone locked under your usual settings. Keep a backup alarm for important mornings.</p></details>

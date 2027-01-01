@@ -1,219 +1,209 @@
 ---
 layout: default
 wide: true
-title: "Can My iPhone Run Local AI? 2026 iPhone & Mac RAM & Jetsam Checker | Dotislash"
-description: "Check whether your iPhone (13 through 18 Pro Max & Air), iPad, or Apple Silicon Mac can run offline local AI models, including iOS Jetsam memory ceilings and 35B Pro support."
+body: memory-guide
+title: "iPhone RAM for local AI | Model sizes and 8B Q4 calculator"
+description: "How much of an iPhone’s RAM can one app use? Check your model, estimate memory for an 8B Q4 file and find your current iOS memory budget in Dotislash."
 permalink: /ram-checker/
 ---
-<span class="eyebrow">Interactive Compatibility Tool · Updated 2026</span>
-<h1>Can My iPhone Run Local AI?</h1>
-<p class="lead-page">Choose a device and the work you want to do. Check the model size and the free allowance before deciding whether to upgrade. This is a guide, not a live device scan. Confirm available models in <strong>Hub → Models</strong> on your device.</p>
+<style>
+.memory-guide .page {max-width:800px;padding-top:32px}
+.memory-guide .page h1 {font-size:clamp(28px,5vw,40px);letter-spacing:-.04em}
+.memory-guide .page h2 {line-height:1.2;letter-spacing:-.03em}
+.memory-guide .page p {line-height:1.48}
+.memory-guide #ram-checker,.memory-guide #memory {padding:0}
+.memory-guide #memory h2 {margin-top:24px}
+.memory-guide .guide-intro {margin:0 0 20px;font-size:16px}
+.memory-guide .checker-controls {grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:12px;gap:14px}
+.memory-guide .device-select,.memory-guide input {min-width:0;max-width:100%;font:inherit;font-size:16px;color:var(--ink);width:100%;padding:11px 38px 11px 12px;border-radius:10px}
+.memory-guide label {display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.memory-guide .device-select {text-overflow:ellipsis}
+.memory-guide .reading {font-size:15px;line-height:1.45;margin:0}
+.memory-guide .fit {padding:19px 22px 18px;background:var(--soft);border-radius:16px;margin:16px 0 0}
+.memory-guide .fit h2 {margin:0;font-size:23px}
+.memory-guide .fit p {font-size:16px;margin:7px 0 14px}
+.memory-guide .checker-actions {padding:0;gap:10px 20px}
+.memory-guide .btn.main {background:#382bbc;color:white;justify-content:center;min-height:46px;padding:10px 18px;font-size:16px;border-radius:12px;box-shadow:none}
+.memory-guide .page a:not(.btn),.memory-guide .copy {color:#4036bb;text-decoration:underline;text-underline-offset:3px}
+.memory-guide .copy {background:none;border:0;font:inherit;cursor:pointer;font-size:15px;min-height:44px;padding:0}
+.memory-guide .fit-note,.memory-guide .calc-note {font-size:15px;margin:10px 0}
+.memory-guide .below-fit {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;padding-top:2px}
+.memory-guide .working {border-block:1px solid var(--line);margin:30px 0 20px;padding:24px 0}
+.memory-guide .working h2 {margin-top:0}
+.memory-guide .working input {background:var(--soft);border:1.5px solid var(--line);padding-right:8px}
+.memory-guide .number {display:block;font-size:clamp(21px,4vw,34px);font-weight:700;letter-spacing:-.025em;line-height:1.25;font-variant-numeric:tabular-nums}
+.memory-guide .metrics,.memory-guide .working .checker-controls {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.memory-guide .metrics {border-left:3px solid #7971ed;padding-left:16px;line-height:1.4;margin:18px 0}
+.memory-guide .metrics span {font-size:14px;color:var(--ink2)}
+.memory-guide .page summary {cursor:pointer;font-weight:600;line-height:1.5;min-height:44px;padding:10px 0}
+.memory-guide .page details p {margin-top:0}
+.memory-guide .page th,.memory-guide .page td {min-width:0;font-size:15px}
+.memory-guide .page td:first-child {min-width:68px;font-weight:600}
+@media(prefers-color-scheme:dark){
+  .memory-guide .page a:not(.btn),.memory-guide .copy {color:#b3baff}
+  .memory-guide .btn.main {background:#bbbfff;color:#141145}
+  .memory-guide .device-select {color-scheme:dark}
+}
+@media(max-width:620px){
+  .memory-guide .page {padding:21px 16px 50px}
+  .memory-guide .top nav a:not(.nav-cta) {display:none}
+  .memory-guide .top .brand span {position:static;clip-path:none;width:auto;height:auto}
+  .memory-guide .top .nav-cta {padding:8px 14px}
+  .memory-guide .checker-controls {grid-template-columns:minmax(0,1fr);gap:10px}
+  .memory-guide .page h1 {margin-bottom:6px}
+  .memory-guide .guide-intro {font-size:15px;margin-bottom:14px}
+  .memory-guide .fit {padding:16px;margin-top:12px}
+  .memory-guide .checker-actions {flex-direction:column;align-items:stretch;text-align:center;font-size:15px}
+  .memory-guide .page .fit h2 {font-size:21px}
+  .memory-guide .page .fit p {font-size:15px}
+  .memory-guide .working .device-select {padding-left:9px}
+}
+@media(max-width:350px){
+  .memory-guide .page {padding:12px}
+  .memory-guide .page h1 {font-size:24px}
+  .memory-guide .page .guide-intro {margin-bottom:9px}
+  .memory-guide .checker-controls {gap:7px;margin-bottom:9px}
+  .memory-guide .reading {font-size:14px}
+  .memory-guide .fit {padding:12px;margin-top:8px}
+  .memory-guide .page .fit h2 {font-size:19px}
+  .memory-guide .page .fit p {margin:5px 0 10px}
+}
+</style>
 
-<div class="checker-panel" id="ram-checker">
+<h1>iPhone RAM for local AI</h1>
+<p class="guide-intro">Find a model. <a href="#memory">Check usable RAM</a></p>
+
+<section id="ram-checker" aria-label="Dotislash compatibility">
   <div class="checker-controls">
     <div>
-      <label for="device-select">Choose your Apple device</label>
-      <select id="device-select" class="device-select" aria-label="Choose your Apple device">
+      <label for="device-select">Your device</label>
+      <select id="device-select" class="device-select">
         <optgroup label="iPhone 18 &amp; 17 Series (2025–2026)">
-          <option value="iphone-18-pro-max">iPhone 18 Pro Max (12 GB · A20 Pro)</option>
-          <option value="iphone-18-pro">iPhone 18 Pro (12 GB · A20 Pro)</option>
-          <option value="iphone-17-pro-max" selected>iPhone 17 Pro Max (12 GB · A19 Pro)</option>
-          <option value="iphone-17-pro">iPhone 17 Pro (12 GB · A19 Pro)</option>
-          <option value="iphone-air">iPhone Air (12 GB · A19 Pro)</option>
-          <option value="iphone-17">iPhone 17 (8 GB · A19)</option>
+          <option value="iphone-18-pro-max">iPhone 18 Pro Max</option>
+          <option value="iphone-18-pro">iPhone 18 Pro</option>
+          <option value="iphone-17-pro-max" selected>iPhone 17 Pro Max</option>
+          <option value="iphone-17-pro">iPhone 17 Pro</option>
+          <option value="iphone-air">iPhone Air</option>
+          <option value="iphone-17">iPhone 17</option>
         </optgroup>
         <optgroup label="iPhone 16 &amp; 15 Series">
-          <option value="iphone-16-pro-max">iPhone 16 Pro Max (8 GB · A18 Pro)</option>
-          <option value="iphone-16-pro">iPhone 16 Pro (8 GB · A18 Pro)</option>
-          <option value="iphone-16-plus">iPhone 16 Plus (8 GB · A18)</option>
-          <option value="iphone-16">iPhone 16 (8 GB · A18)</option>
-          <option value="iphone-16e">iPhone 16e (8 GB · A18)</option>
-          <option value="iphone-15-pro-max">iPhone 15 Pro Max (8 GB · A17 Pro)</option>
-          <option value="iphone-15-pro">iPhone 15 Pro (8 GB · A17 Pro)</option>
-          <option value="iphone-15-plus">iPhone 15 Plus (6 GB · A16)</option>
-          <option value="iphone-15">iPhone 15 (6 GB · A16)</option>
+          <option value="iphone-16-pro-max">iPhone 16 Pro Max</option>
+          <option value="iphone-16-pro">iPhone 16 Pro</option>
+          <option value="iphone-16-plus">iPhone 16 Plus</option>
+          <option value="iphone-16">iPhone 16</option>
+          <option value="iphone-16e">iPhone 16e</option>
+          <option value="iphone-15-pro-max">iPhone 15 Pro Max</option>
+          <option value="iphone-15-pro">iPhone 15 Pro</option>
+          <option value="iphone-15-plus">iPhone 15 Plus</option>
+          <option value="iphone-15">iPhone 15</option>
         </optgroup>
         <optgroup label="iPhone 14 &amp; 13 Series">
-          <option value="iphone-14-pro-max">iPhone 14 Pro Max (6 GB · A16)</option>
-          <option value="iphone-14-pro">iPhone 14 Pro (6 GB · A16)</option>
-          <option value="iphone-14-plus">iPhone 14 Plus (6 GB · A15)</option>
-          <option value="iphone-14">iPhone 14 (6 GB · A15)</option>
-          <option value="iphone-13-pro-max">iPhone 13 Pro Max (6 GB · A15)</option>
-          <option value="iphone-13-pro">iPhone 13 Pro (6 GB · A15)</option>
-          <option value="iphone-13">iPhone 13 (4 GB · A15)</option>
-          <option value="iphone-13-mini">iPhone 13 mini (4 GB · A15)</option>
-          <option value="iphone-se-3">iPhone SE (3rd gen) (4 GB · A15)</option>
+          <option value="iphone-14-pro-max">iPhone 14 Pro Max</option>
+          <option value="iphone-14-pro">iPhone 14 Pro</option>
+          <option value="iphone-14-plus">iPhone 14 Plus</option>
+          <option value="iphone-14">iPhone 14</option>
+          <option value="iphone-13-pro-max">iPhone 13 Pro Max</option>
+          <option value="iphone-13-pro">iPhone 13 Pro</option>
+          <option value="iphone-13">iPhone 13</option>
+          <option value="iphone-13-mini">iPhone 13 mini</option>
+          <option value="iphone-se-3">iPhone SE (3rd gen)</option>
         </optgroup>
         <optgroup label="iPad Air &amp; iPad Pro (Apple Silicon)">
-          <option value="ipad-pro-m4-16">iPad Pro M4 · 1TB/2TB (16 GB · M4)</option>
-          <option value="ipad-pro-m4-8">iPad Pro M4 · 256GB/512GB (8 GB · M4)</option>
-          <option value="ipad-pro-m2-16">iPad Pro M1 / M2 · 1TB/2TB (16 GB · M1/M2)</option>
-          <option value="ipad-pro-m2-8">iPad Pro M1 / M2 · 128–512GB (8 GB · M1/M2)</option>
-          <option value="ipad-air-m1-m3">iPad Air M1 / M2 / M3 (8 GB · M1–M3)</option>
+          <option value="ipad-pro-m4-16">iPad Pro M4 · 16 GB</option>
+          <option value="ipad-pro-m4-8">iPad Pro M4 · 8 GB</option>
+          <option value="ipad-pro-m2-16">iPad Pro M1/M2 · 16 GB</option>
+          <option value="ipad-pro-m2-8">iPad Pro M1/M2 · 8 GB</option>
+          <option value="ipad-air-m1-m3">iPad Air M1/M2/M3 · 8 GB</option>
         </optgroup>
-        <optgroup label="Apple Silicon Mac (M1–M4)">
-          <option value="mac-8gb">Apple Silicon Mac (8 GB Unified)</option>
-          <option value="mac-16gb">Apple Silicon Mac (16 GB Unified)</option>
-          <option value="mac-24gb">Apple Silicon Mac (24 GB Unified)</option>
-          <option value="mac-32gb">Apple Silicon Mac (32–36 GB Unified)</option>
-          <option value="mac-48gb">Apple Silicon Mac (48–64 GB Unified)</option>
-          <option value="mac-128gb">Apple Silicon Mac (96–128 GB Unified)</option>
+        <optgroup label="Mac (M1–M4)">
+          <option value="mac-8gb">Mac (8 GB)</option>
+          <option value="mac-16gb">Mac (16 GB)</option>
+          <option value="mac-24gb">Mac (24 GB)</option>
+          <option value="mac-32gb">Mac (32–36 GB)</option>
+          <option value="mac-48gb">Mac (48–64 GB)</option>
+          <option value="mac-128gb">Mac (96–128 GB)</option>
         </optgroup>
       </select>
     </div>
-    <button type="button" id="copy-share-btn" class="btn subtle">Copy Result to Share</button>
+    <div>
+      <label for="fit-use">What do you want to do?</label>
+      <select id="fit-use" class="device-select">
+        <option value="read">Read a PDF or photo</option>
+        <option value="model">Try the 35B model</option>
+        <option value="files">Make slides or documents</option>
+        <option value="tasks">Schedule a task</option>
+      </select>
+    </div>
   </div>
-
-  <div class="quick-chips" aria-label="Popular devices">
-    <button type="button" class="chip-btn" data-dev="iphone-18-pro-max">iPhone 18 Pro Max</button>
-    <button type="button" class="chip-btn" data-dev="iphone-17-pro-max">iPhone 17 Pro Max</button>
-    <button type="button" class="chip-btn" data-dev="iphone-air">iPhone Air</button>
-    <button type="button" class="chip-btn" data-dev="iphone-16-pro">iPhone 16 Pro</button>
-    <button type="button" class="chip-btn" data-dev="iphone-15-pro">iPhone 15 Pro</button>
-    <button type="button" class="chip-btn" data-dev="iphone-15">iPhone 15</button>
-    <button type="button" class="chip-btn" data-dev="iphone-13">iPhone 13</button>
-    <button type="button" class="chip-btn" data-dev="ipad-pro-m4-16">iPad Pro M4 16GB</button>
-    <button type="button" class="chip-btn" data-dev="mac-16gb">Mac 16GB</button>
-  </div>
-
-  <style>
-    .fit{margin:24px 0;padding:20px 0;border-block:1px solid var(--line)}
-    .fit label{display:block;font-weight:650;margin-bottom:8px}
-    .fit-output h3{margin:22px 0 6px;letter-spacing:-.03em}
-    .fit-output p{margin:0 0 16px}
-    .fit .checker-actions a{overflow-wrap:anywhere;white-space:normal}
-    .fit .fit-note{margin:15px 0 0;font-size:15px;color:var(--ink2)}
-    .fit .device-select{min-width:0;font-size:16px;max-width:100%}
-    @media(max-width:570px){.fit .checker-actions{align-items:stretch;flex-direction:column;text-align:center}}
-  </style>
-  <section class="fit" aria-labelledby="fit-title">
-    <label id="fit-title" for="fit-use">What will you use Dotislash for?</label>
-    <select id="fit-use" class="device-select">
-      <option value="read">Reading PDFs or photos</option>
-      <option value="model">Using the 35B model</option>
-      <option value="files">Creating slides or files</option>
-      <option value="tasks">Scheduling tasks</option>
-    </select>
-    <div class="fit-output" role="status" aria-live="polite" aria-atomic="true">
-      <h3 id="fit-answer">Start with free Dot</h3>
-      <p id="fit-reason">File reading and Dot chat are free. The initial download is about 1.25 GB including vision.</p>
+  <p class="reading" aria-live="polite"><strong id="stat-ram">12 GB</strong> RAM · <span id="stat-chip">Apple A19 Pro · iOS</span><br>In Hub → Models, look for <strong id="stat-tier">Dot and Pro (35B)</strong></p>
+  <div class="fit">
+    <div role="status" aria-live="polite" aria-atomic="true">
+      <h2 id="fit-answer">Start with free Dot</h2>
+      <p id="fit-reason">Download Dot with vision (about 1.25 GB). Tap “Try a sample” in a new chat. No subscription required.</p>
     </div>
     <div class="checker-actions">
-      <a class="btn main" id="cta-link" data-campaign="plans" href="https://apps.apple.com/app/id6830996469">Get Dotislash on the App Store</a>
-      <a id="fit-more" href="/watch/">Try the PDF example</a>
-    </div>
-    <p class="fit-note" id="cta-note">In the app, go to <strong>Settings → Plan → Get Pro</strong> to see local prices and any eligible trial. Pro removes usage limits. It cannot add RAM or storage.</p>
-  </section>
-  <div class="ram-summary">
-    <div class="stat-box">
-      <div class="stat-label">Hardware RAM</div>
-      <div class="stat-val" id="stat-ram">12 GB</div>
-      <div class="stat-sub" id="stat-chip">Apple A19 Pro · iOS</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-label" id="stat-ceiling-label">Estimated app headroom</div>
-      <div class="stat-val" id="stat-ceiling">~8.5–9.2 GB</div>
-      <div class="stat-sub" id="stat-ceiling-note">A rough estimate, not a guarantee</div>
-    </div>
-    <div class="stat-box">
-      <div class="stat-label">Largest model to check</div>
-      <div class="stat-val" id="stat-tier">Pro (35B Offline)</div>
-      <div class="stat-sub" id="stat-tier-note">Check availability before downloading</div>
+      <a class="btn main" id="cta-link" data-campaign="ram" href="https://apps.apple.com/app/id6830996469">Get Dotislash free</a>
+      <a id="fit-more" href="/watch/">Watch the PDF test</a>
     </div>
   </div>
-
-  <div class="mem-bar-wrap">
-    <div class="mem-bar-head">
-      <span id="bar-left">Estimated app headroom</span>
-      <span id="bar-right">System and other tasks</span>
-    </div>
-    <div class="mem-bar-track">
-      <div class="mem-bar-usable" id="bar-fill" style="width:74%;"></div>
-      <div class="mem-bar-os"></div>
-    </div>
+  <div class="below-fit">
+    <a href="#q4">8B Q4 calculator</a>
+    <button type="button" id="copy-share-btn" class="copy">Copy device result</button>
   </div>
+  <noscript><p>This example shows an iPhone 17 Pro Max. Use the <a href="#models">device table</a> to look up other models without JavaScript.</p></noscript>
+</section>
 
-  <div class="cap-grid" id="cap-grid"></div>
+<section id="memory">
+  <h2>How much of 12 GB can an iPhone app use?</h2>
+  <p>An <a href="?device=iphone-17-pro#ram-checker">iPhone 17 Pro</a> has <a href="https://www.macrumors.com/2025/09/09/iphone-17-pro-iphone-air-ram-amounts/">12 GB of RAM</a>. Your app’s memory limit can change while it runs. iOS can close an app under memory pressure, a process called <a href="https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports">jetsam</a>. A browser can’t measure how much memory iOS will give another app.</p>
+  <p>To check on your iPhone, open <strong>Dotislash → Hub → Settings → Diagnostics</strong>. Read <strong>Available to this app</strong> before and after loading a model. The reading refreshes every two seconds.</p>
+  <details>
+    <summary>How to read the numbers in Diagnostics</summary>
+    <p><strong>RAM</strong> shows physical memory. <strong>Counted toward the cap</strong> shows the footprint iOS charges to Dotislash. <strong>Available to this app</strong> is the remaining headroom reported by <a href="https://developer.apple.com/documentation/os/os_proc_available_memory">Apple’s memory API</a> at that moment. Leave room for the next prompt and for other apps.</p>
+    <p><strong>Free storage</strong> tells you how much space you have for downloads. A model can read parts of a file as needed, so its file size alone cannot tell you how much RAM it will use.</p>
+  </details>
+  <a href="https://apps.apple.com/app/id6830996469" data-campaign="ram">Get Dotislash to check memory on iPhone</a>
+</section>
 
-</div>
+<section class="working" id="q4" aria-labelledby="q4-title">
+  <h2 id="q4-title">How much memory does an 8B Q4 model need?</h2>
+  <p>Suppose the weights of a 4-bit model take up 4.5 GB in RAM. A longer conversation also needs space to cache earlier tokens. Change the example below to see the difference.</p>
+  <div class="checker-controls">
+    <div><label for="weights">Weights (GB)</label><input id="weights" inputmode="decimal" type="text" value="4.5" maxlength="8" spellcheck="false" autocomplete="off" aria-describedby="calc-note"></div>
+    <div><label for="context">Context (tokens)</label><select class="device-select" id="context">
+      <option value="1024">1,024</option><option value="2048">2,048</option>
+      <option value="4096" selected>4,096</option><option value="8192">8,192</option>
+      <option value="16384">16,384</option><option value="32768">32,768</option>
+    </select></div>
+  </div>
+  <div role="status" aria-live="polite" aria-atomic="true">
+    <div class="metrics">
+      <div><span>KV cache</span><strong id="cache-gb" class="number">0.54 GB</strong></div>
+      <div><span>Weights + cache</span><strong id="total-gb" class="number">5.04 GB</strong></div>
+    </div>
+    <p id="calc-note" class="calc-note">This subtotal excludes the app, temporary buffers and vision. It cannot predict whether the model will run.</p>
+  </div>
+  <details>
+    <summary>Assumptions for this example</summary>
+    <p>This example uses 32 layers, 8 key/value heads, 128 values per head and two bytes per value (FP16). Each token needs 2 × 32 × 8 × 128 × 2 = 131,072 bytes for keys and values. One GB is one billion bytes. The example assumes a full cache for one conversation.</p>
+    <p>Q4 describes the weights. A different architecture, cache format or memory mapping strategy changes the result. This is a hypothetical 8B model, separate from the models offered by Dotislash. Your inputs stay on this page.</p>
+  </details>
+  <p>For a smaller first download, try <a href="/watch/">a one-page PDF with Dot</a>. Its language and vision files take about 1.25 GB of storage together.</p>
+</section>
 
-<h2>What does the download size mean?</h2>
-<p>The model download occupies storage. Working memory is shared with the operating system and other processes. A 22.62 GB download does not mean that the whole file must fit in RAM at once. The checker estimates headroom for a device class. It cannot measure current memory pressure, speed, temperature or free disk space.</p>
-<p>For PDFs, try the <a href="/watch/">one-page sample</a> first. For longer work, check whether the larger model appears in Hub → Models before choosing a paid plan.</p>
-
-<h2>Model compatibility by device family</h2>
-<div class="compare-wrap">
-  <table class="compare-table">
-    <thead>
-      <tr>
-        <th>Device Family</th>
-        <th>Hardware RAM</th>
-        <th>Estimated headroom</th>
-        <th>Dot (free)</th>
-        <th>Standard (6 GB)</th>
-        <th>Pro (35B Offline)</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>iPhone 13 / 13 mini / SE 3</td>
-        <td>4 GB</td>
-        <td>~2.0–2.4 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-no">Needs 6 GB+</td>
-        <td class="t-no">Needs 8 GB+</td>
-      </tr>
-      <tr>
-        <td>iPhone 13 Pro / 14 Series / 15 &amp; 15 Plus</td>
-        <td>6 GB</td>
-        <td>~3.6–4.0 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-no">Needs 8 GB+</td>
-      </tr>
-      <tr>
-        <td>iPhone 15 Pro / 16 Series / 16e / 17</td>
-        <td>8 GB</td>
-        <td>~5.5–6.2 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-part">Replaced by Pro</td>
-        <td class="t-yes">35B Offline (Dot handles vision)</td>
-      </tr>
-      <tr class="hl">
-        <td>iPhone Air / 17 Pro / 17 Pro Max / 18 Pro / 18 Pro Max</td>
-        <td>12 GB</td>
-        <td>~8.5–9.2 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-part">Replaced by Pro</td>
-        <td class="t-yes">35B Offline + Direct Pro Vision</td>
-      </tr>
-      <tr>
-        <td>iPad Air &amp; iPad Pro (M1–M4, 8 GB)</td>
-        <td>8 GB</td>
-        <td>~5.8–6.4 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-part">Replaced by Pro</td>
-        <td class="t-yes">35B Offline</td>
-      </tr>
-      <tr>
-        <td>iPad Pro (M1–M4, 16 GB)</td>
-        <td>16 GB</td>
-        <td>~11.5–12.5 GB</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-part">Replaced by Pro</td>
-        <td class="t-yes">35B on supported devices</td>
-      </tr>
-      <tr>
-        <td>Apple Silicon Mac (M1–M4, 8–128 GB)</td>
-        <td>8–128 GB</td>
-        <td>~6–96 GB unified</td>
-        <td class="t-yes">Full support</td>
-        <td class="t-part">Replaced by Pro</td>
-        <td class="t-yes">35B on supported devices</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+<h2 id="models">Which model can I try for free?</h2>
+<p>Check <strong>Hub → Models</strong> on the device before downloading. Buying a plan changes usage limits. It cannot add memory or storage.</p>
+<table>
+  <thead><tr><th scope="col">RAM</th><th scope="col">Example devices</th><th scope="col">Model options</th></tr></thead>
+  <tbody>
+    <tr><td>4 GB</td><td>iPhone 13, 13 mini, SE 3</td><td>Dot for free chat and reading</td></tr>
+    <tr><td>6 GB</td><td>iPhone 13 Pro, 14 series, 15 and 15 Plus</td><td>Dot and 20 Standard replies per day</td></tr>
+    <tr><td>8 GB</td><td>iPhone 15 Pro, 16 series and 17</td><td>Dot and 5 Pro replies per day where supported. Dot handles photos.</td></tr>
+    <tr><td>12 GB</td><td>iPhone Air, 17 Pro and 17 Pro Max</td><td>Dot and 5 Pro replies per day where supported</td></tr>
+    <tr><td>8 GB+</td><td>Apple silicon iPad or Mac</td><td>Check for Dot and the optional 35B Pro model</td></tr>
+  </tbody>
+</table>
+<p class="fit-note">See <strong>Settings → Plan → Get Pro</strong> for your local price and any eligible offer. <a href="/watch/#purchase">Compare annual and lifetime prices</a>.</p>
 
 <h2>Questions before upgrading</h2>
 <details open>
@@ -243,122 +233,78 @@ permalink: /ram-checker/
 <script>
 (function() {
   var DEVICES = {
-    "iphone-18-pro-max": { name: "iPhone 18 Pro Max", ram: 12, chip: "Apple A20 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "iphone-18-pro": { name: "iPhone 18 Pro", ram: 12, chip: "Apple A20 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "iphone-17-pro-max": { name: "iPhone 17 Pro Max", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "iphone-17-pro": { name: "iPhone 17 Pro", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "iphone-air": { name: "iPhone Air", ram: 12, chip: "Apple A19 Pro · iOS", ceiling: "~8.5–9.2 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "iphone-17": { name: "iPhone 17", ram: 8, chip: "Apple A19 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-16-pro-max": { name: "iPhone 16 Pro Max", ram: 8, chip: "Apple A18 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-16-pro": { name: "iPhone 16 Pro", ram: 8, chip: "Apple A18 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-16-plus": { name: "iPhone 16 Plus", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-16": { name: "iPhone 16", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-16e": { name: "iPhone 16e", ram: 8, chip: "Apple A18 · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-15-pro-max": { name: "iPhone 15 Pro Max", ram: 8, chip: "Apple A17 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-15-pro": { name: "iPhone 15 Pro", ram: 8, chip: "Apple A17 Pro · iOS", ceiling: "~5.5–6.2 GB", pct: 72, tier: "Pro (35B Offline)", cat: "8gb" },
-    "iphone-15-plus": { name: "iPhone 15 Plus", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-15": { name: "iPhone 15", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-14-pro-max": { name: "iPhone 14 Pro Max", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-14-pro": { name: "iPhone 14 Pro", ram: 6, chip: "Apple A16 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-14-plus": { name: "iPhone 14 Plus", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-14": { name: "iPhone 14", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-13-pro-max": { name: "iPhone 13 Pro Max", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-13-pro": { name: "iPhone 13 Pro", ram: 6, chip: "Apple A15 · iOS", ceiling: "~3.6–4.0 GB", pct: 64, tier: "Standard (6 GB)", cat: "6gb" },
-    "iphone-13": { name: "iPhone 13", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (free)", cat: "4gb" },
-    "iphone-13-mini": { name: "iPhone 13 mini", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (free)", cat: "4gb" },
-    "iphone-se-3": { name: "iPhone SE (3rd gen)", ram: 4, chip: "Apple A15 · iOS", ceiling: "~2.0–2.4 GB", pct: 56, tier: "Dot (free)", cat: "4gb" },
-    "ipad-pro-m4-16": { name: "iPad Pro M4 (16 GB)", ram: 16, chip: "Apple M4 · iPadOS", ceiling: "~11.5–12.5 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "ipad-pro-m4-8": { name: "iPad Pro M4 (8 GB)", ram: 8, chip: "Apple M4 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", cat: "8gb" },
-    "ipad-pro-m2-16": { name: "iPad Pro M1 / M2 (16 GB)", ram: 16, chip: "Apple M1 / M2 · iPadOS", ceiling: "~11.5–12.5 GB", pct: 76, tier: "Pro (35B Offline)", cat: "12gb" },
-    "ipad-pro-m2-8": { name: "iPad Pro M1 / M2 (8 GB)", ram: 8, chip: "Apple M1 / M2 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", cat: "8gb" },
-    "ipad-air-m1-m3": { name: "iPad Air (M1 / M2 / M3, 8 GB)", ram: 8, chip: "Apple M1–M3 · iPadOS", ceiling: "~5.8–6.4 GB", pct: 75, tier: "Pro (35B Offline)", cat: "8gb" },
-    "mac-8gb": { name: "Apple Silicon Mac (8 GB)", ram: 8, chip: "Apple M1–M4 · macOS", ceiling: "~6 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac8" },
-    "mac-16gb": { name: "Apple Silicon Mac (16 GB)", ram: 16, chip: "Apple M1–M4 · macOS", ceiling: "~12 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac" },
-    "mac-24gb": { name: "Apple Silicon Mac (24 GB)", ram: 24, chip: "Apple M2–M4 · macOS", ceiling: "~18 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac" },
-    "mac-32gb": { name: "Apple Silicon Mac (32–36 GB)", ram: 32, chip: "Apple M1–M4 Pro/Max · macOS", ceiling: "~24–27 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac" },
-    "mac-48gb": { name: "Apple Silicon Mac (48–64 GB)", ram: 48, chip: "Apple M1–M4 Pro/Max · macOS", ceiling: "~36–48 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac" },
-    "mac-128gb": { name: "Apple Silicon Mac (96–128 GB)", ram: 128, chip: "Apple M2–M4 Max/Ultra · macOS", ceiling: "~72–96 GB wired GPU", pct: 75, tier: "Pro (35B Offline)", cat: "mac" }
+    "iphone-18-pro-max": { name: "iPhone 18 Pro Max", ram: 12, chip: "Apple A20 Pro · iOS" },
+    "iphone-18-pro": { name: "iPhone 18 Pro", ram: 12, chip: "Apple A20 Pro · iOS" },
+    "iphone-17-pro-max": { name: "iPhone 17 Pro Max", ram: 12, chip: "Apple A19 Pro · iOS" },
+    "iphone-17-pro": { name: "iPhone 17 Pro", ram: 12, chip: "Apple A19 Pro · iOS" },
+    "iphone-air": { name: "iPhone Air", ram: 12, chip: "Apple A19 Pro · iOS" },
+    "iphone-17": { name: "iPhone 17", ram: 8, chip: "Apple A19 · iOS" },
+    "iphone-16-pro-max": { name: "iPhone 16 Pro Max", ram: 8, chip: "Apple A18 Pro · iOS" },
+    "iphone-16-pro": { name: "iPhone 16 Pro", ram: 8, chip: "Apple A18 Pro · iOS" },
+    "iphone-16-plus": { name: "iPhone 16 Plus", ram: 8, chip: "Apple A18 · iOS" },
+    "iphone-16": { name: "iPhone 16", ram: 8, chip: "Apple A18 · iOS" },
+    "iphone-16e": { name: "iPhone 16e", ram: 8, chip: "Apple A18 · iOS" },
+    "iphone-15-pro-max": { name: "iPhone 15 Pro Max", ram: 8, chip: "Apple A17 Pro · iOS" },
+    "iphone-15-pro": { name: "iPhone 15 Pro", ram: 8, chip: "Apple A17 Pro · iOS" },
+    "iphone-15-plus": { name: "iPhone 15 Plus", ram: 6, chip: "Apple A16 · iOS" },
+    "iphone-15": { name: "iPhone 15", ram: 6, chip: "Apple A16 · iOS" },
+    "iphone-14-pro-max": { name: "iPhone 14 Pro Max", ram: 6, chip: "Apple A16 · iOS" },
+    "iphone-14-pro": { name: "iPhone 14 Pro", ram: 6, chip: "Apple A16 · iOS" },
+    "iphone-14-plus": { name: "iPhone 14 Plus", ram: 6, chip: "Apple A15 · iOS" },
+    "iphone-14": { name: "iPhone 14", ram: 6, chip: "Apple A15 · iOS" },
+    "iphone-13-pro-max": { name: "iPhone 13 Pro Max", ram: 6, chip: "Apple A15 · iOS" },
+    "iphone-13-pro": { name: "iPhone 13 Pro", ram: 6, chip: "Apple A15 · iOS" },
+    "iphone-13": { name: "iPhone 13", ram: 4, chip: "Apple A15 · iOS" },
+    "iphone-13-mini": { name: "iPhone 13 mini", ram: 4, chip: "Apple A15 · iOS" },
+    "iphone-se-3": { name: "iPhone SE (3rd gen)", ram: 4, chip: "Apple A15 · iOS" },
+    "ipad-pro-m4-16": { name: "iPad Pro M4 (16 GB)", ram: 16, chip: "Apple M4 · iPadOS" },
+    "ipad-pro-m4-8": { name: "iPad Pro M4 (8 GB)", ram: 8, chip: "Apple M4 · iPadOS" },
+    "ipad-pro-m2-16": { name: "iPad Pro M1 / M2 (16 GB)", ram: 16, chip: "Apple M1 / M2 · iPadOS" },
+    "ipad-pro-m2-8": { name: "iPad Pro M1 / M2 (8 GB)", ram: 8, chip: "Apple M1 / M2 · iPadOS" },
+    "ipad-air-m1-m3": { name: "iPad Air (M1 / M2 / M3, 8 GB)", ram: 8, chip: "Apple M1–M3 · iPadOS" },
+    "mac-8gb": { name: "Mac (8 GB)", ram: 8, chip: "Apple M1–M4 · macOS" },
+    "mac-16gb": { name: "Mac (16 GB)", ram: 16, chip: "Apple M1–M4 · macOS" },
+    "mac-24gb": { name: "Mac (24 GB)", ram: 24, chip: "Apple M2–M4 · macOS" },
+    "mac-32gb": { name: "Mac (32–36 GB)", ram: 32, range: "32–36", chip: "Apple M1–M4 Pro/Max · macOS" },
+    "mac-48gb": { name: "Mac (48–64 GB)", ram: 48, range: "48–64", chip: "Apple M1–M4 Pro/Max · macOS" },
+    "mac-128gb": { name: "Mac (96–128 GB)", ram: 128, range: "96–128", chip: "Apple M2–M4 Max/Ultra · macOS" }
   };
 
-  function getCaps(d) {
-    var is12 = d.cat === "12gb" || d.cat === "mac";
-    var is8 = d.cat === "8gb" || d.cat === "mac8";
-    var is6 = d.cat === "6gb";
+  function showMemoryExample() {
+    var value = document.getElementById("weights").value.trim().replace(",", ".");
+    var weights = Number(value);
+    var length = Number(document.getElementById("context").value);
+    var valid = /^(?:[0-9]+[.]?[0-9]*|[.][0-9]+)$/.test(value) && weights >= 0.01 && weights <= 999;
+    var cache = length * (2 * 32 * 8 * 128 * 2) / 1e9;
+    document.getElementById("cache-gb").textContent = cache.toFixed(2) + " GB";
+    document.getElementById("total-gb").textContent = valid ? (weights + cache).toFixed(2) + " GB" : "—";
+    document.getElementById("calc-note").textContent = valid ?
+      "This subtotal excludes the app, temporary buffers and vision. It cannot predict whether the model will run." :
+      "Enter a weight size between 0.01 and 999 GB.";
+  }
+  document.getElementById("weights").addEventListener("input", showMemoryExample);
+  document.getElementById("context").addEventListener("change", showMemoryExample);
+  showMemoryExample();
 
-    var standardBadge, standardDesc;
-    if (is6) {
-      standardBadge = { cls: "badge-green", txt: "Supported" };
-      standardDesc = "2.5 GB balanced model tailored for 6 GB iPhones. 20 replies/day free, unlimited with Pro.";
-    } else if (is8 || is12) {
-      standardBadge = { cls: "badge-amber", txt: "Other model offered" };
-      standardDesc = "Check the optional 35B model in Hub → Models. Standard is intended for phones in the 6 GB class.";
-    } else {
-      standardBadge = { cls: "badge-muted", txt: "Needs 6 GB+" };
-      standardDesc = "Requires a 6 GB iPhone (13 Pro, 14 series, or 15/15 Plus). Dot runs without limits on 4 GB.";
-    }
-
-    var proBadge, proDesc;
-    if (is12) {
-      proBadge = { cls: "badge-green", txt: "Check in app" };
-      proDesc = "The optional 35B model takes about 22.62 GB to download. Five replies per day are free on supported devices.";
-    } else if (is8) {
-      proBadge = { cls: "badge-green", txt: "Check in app" };
-      proDesc = "The optional 35B model takes about 22.62 GB to download. Five replies a day are free on supported devices. Dot handles photos on 8 GB iPhones.";
-    } else {
-      proBadge = { cls: "badge-amber", txt: "Needs 8 GB+" };
-      proDesc = "35B Pro requires an 8 GB+ iPhone (15 Pro, 16 series, 17, Air, 18 Pro), M-series iPad, or Apple Silicon Mac.";
-    }
-
-    return [
-      {
-        title: "Dot (free)",
-        badge: { cls: "badge-green", txt: "Free chat" },
-        desc: "About 1.25 GB with vision. Chat and file reading are free after download. Response time varies."
-      },
-      {
-        title: "Standard (6 GB)",
-        badge: standardBadge,
-        desc: standardDesc
-      },
-      {
-        title: "Pro (35B Offline)",
-        badge: proBadge,
-        desc: proDesc
-      },
-      {
-        title: "Offline PDF & Office Agent",
-        badge: { cls: "badge-green", txt: "Full Support" },
-        desc: "Read PDF, Word, Excel, PowerPoint, EPUB & photos locally; export editable PPTX & DOCX files; run on-device Python math."
-      },
-      {
-        title: "Offline Voice & Photo Vision",
-        badge: { cls: "badge-green", txt: "On-Device" },
-        desc: "Hands-free natural offline neural voice and on-device photo understanding—zero audio or images sent to any server."
-      },
-      {
-        title: "1-Tap Offline First Aid",
-        badge: { cls: "badge-green", txt: "Zero Network" },
-        desc: "Instant offline step cards for CPR, choking, bleeding & burns. General first-aid info; always call emergency services first."
-      }
-    ];
+  function optionsFor(d) {
+    return d.ram >= 8 ? "Dot and Pro (35B)" : d.ram === 6 ? "Dot and Standard" : "Dot";
   }
 
   var selectEl = document.getElementById("device-select");
   var copyBtn = document.getElementById("copy-share-btn");
-  var chips = document.querySelectorAll(".chip-btn");
   var currentKey = "iphone-17-pro-max";
   var need = document.getElementById("fit-use");
   function planFor(d, goal) {
     if (goal === "model") {
       if (d.ram < 8) {
-        if (d.ram === 6) return ["35B needs more memory", "This device class supports Standard instead. Try up to 20 Standard replies a day for free. Pro lifts that limit but does not unlock 35B on this device.", "/models/", "Compare compatible models"];
+        if (d.ram === 6) return ["35B needs more memory", "Try 20 Standard replies per day for free. A paid plan lifts that limit. The 35B model needs at least 8 GB of RAM.", "/models/", "Compare compatible models"];
         return ["Use Dot on this device", "The 35B model needs at least 8 GB of RAM. No purchase will change this. Start with Dot for free chat and file reading.", "/watch/", "See the offline PDF test"];
       }
-      return ["Try five Pro replies a day for free", "First check Hub → Models for 35B support and allow about 22.62 GB for its files. If five Pro replies a day are too few, compare a yearly subscription with the one-time purchase.", "/watch/#plans", "Compare yearly and lifetime"];
+      return ["Try five Pro replies a day for free", "Check Hub → Models first. The two 35B files take 22.62 GB of storage. Pro lifts the daily reply limit on supported devices.", "/watch/#purchase", "Compare yearly and lifetime"];
     }
-    if (goal === "files") return ["Three creations or edits a week are free", "The weekly allowance is shared by presentations, documents and games. For a fourth creation or edit in the same week, Pro lifts the limit. Reading files stays free.", "/watch/#plans", "Compare free and Pro"];
+    if (goal === "files") return ["Three creations or edits a week are free", "Presentations, documents and games share this allowance. Pro lifts the weekly limit. Reading files stays free.", "/watch/#plans", "Compare free and Pro"];
     if (goal === "tasks") return ["One scheduled task is free", "Pro lets you keep more than one task scheduled at a time. Tasks that use web search still need internet access.", "/watch/#plans", "Compare free and Pro"];
-    return ["Start with free Dot", "Read local PDFs, ask follow-up questions and check photos without buying Pro. Dot takes about 1.25 GB to download with vision. Skip the large 35B download for this task.", "/watch/", "Try the PDF example"];
+    return ["Start with free Dot", "Download Dot with vision (about 1.25 GB). Tap “Try a sample” in a new chat. No subscription required.", "/watch/", "Watch the PDF test"];
   }
   function updateFit(){
     var result = planFor(DEVICES[currentKey],need.value);
@@ -383,28 +329,10 @@ permalink: /ram-checker/
     var d = DEVICES[key];
     selectEl.value = key;
 
-    document.getElementById("stat-ram").textContent = d.ram + " GB";
+    document.getElementById("stat-ram").textContent = (d.range || d.ram) + " GB";
     document.getElementById("stat-chip").textContent = d.chip;
-    document.getElementById("stat-ceiling-label").textContent = d.cat.indexOf("mac") === 0 ? "Estimated Mac GPU headroom" : "Estimated app headroom";
-    document.getElementById("stat-ceiling").textContent = d.ceiling;
-    document.getElementById("stat-ceiling-note").textContent = d.cat.indexOf("mac") === 0 ? "Estimate only. Other apps share this memory." : "Estimate only. Actual headroom varies.";
-    document.getElementById("stat-tier").textContent = d.tier;
-    document.getElementById("stat-tier-note").textContent = d.ram >= 8 ? "Check availability before downloading" : d.ram === 6 ? "20 free Standard replies a day" : "Dot chat and file reading are free";
-
-    document.getElementById("bar-left").textContent = "Estimated app headroom: " + d.ceiling + " (~" + d.pct + "%)";
-    document.getElementById("bar-right").textContent = d.cat.indexOf("mac") === 0 ? "macOS & active apps" : "iOS, GPU display & background reserve";
-    document.getElementById("bar-fill").style.width = d.pct + "%";
-
-    var grid = document.getElementById("cap-grid");
-    grid.innerHTML = getCaps(d).map(function(c) {
-      return '<div class="cap-card"><div class="cap-top"><span class="cap-title">' + c.title + '</span><span class="badge ' + c.badge.cls + '">' + c.badge.txt + '</span></div><p class="cap-desc">' + c.desc + '</p></div>';
-    }).join("");
-
+    document.getElementById("stat-tier").textContent = optionsFor(d);
     updateFit();
-
-    chips.forEach(function(btn) {
-      btn.classList.toggle("active", btn.getAttribute("data-dev") === key);
-    });
 
     if (updateUrl && window.history && window.history.replaceState) {
       var u = new URL(window.location.href);
@@ -414,18 +342,15 @@ permalink: /ram-checker/
   }
 
   selectEl.addEventListener("change", function() { render(selectEl.value, true); });
-  chips.forEach(function(btn) {
-    btn.addEventListener("click", function() { render(btn.getAttribute("data-dev"), true); });
-  });
 
   copyBtn.addEventListener("click", function() {
     var d = DEVICES[currentKey];
     var shareUrl = "https://dotislash.app/ram-checker/?device=" + encodeURIComponent(currentKey) + "&use=" + encodeURIComponent(need.value);
-    var summary = d.name + " (" + d.ram + " GB RAM). Model to check in Dotislash: " + d.tier + ". " + planFor(d, need.value)[0] + ". " + shareUrl;
+    var summary = d.name + " · " + optionsFor(d) + " in Dotislash. " + planFor(d, need.value)[0] + ". " + shareUrl;
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(summary).then(function() {
-        copyBtn.textContent = "Copied Result!";
-        setTimeout(function() { copyBtn.textContent = "Copy Result to Share"; }, 2000);
+        copyBtn.textContent = "Copied";
+        setTimeout(function() { copyBtn.textContent = "Copy device result"; }, 2000);
       }).catch(function(){window.prompt("Copy your result:",summary);});
     } else {
       window.prompt("Copy your result:", summary);
@@ -433,8 +358,8 @@ permalink: /ram-checker/
   });
 
   var params = new URLSearchParams(window.location.search);
-  var requested = params.get("device");
-  if (["read","model","files","tasks"].includes(params.get("use"))) need.value = params.get("use");
+  var requested = params.getAll("device").length === 1 ? params.get("device") : null;
+  if (params.getAll("use").length === 1 && ["read","model","files","tasks"].includes(params.get("use"))) need.value = params.get("use");
   render(requested || "iphone-17-pro-max", false);
 })();
 </script>
@@ -470,7 +395,7 @@ permalink: /ram-checker/
           "priceCurrency": "USD"
         }
       ],
-      "description": "Offline on-device AI agent for iPhone and Apple Silicon Mac offering Dot (free forever), Standard (6 GB iPhones), and 35B Pro (8 GB+ iPhones and Apple Silicon Macs)."
+      "description": "Read files with free Dot. Check the available model list on your device before downloading Standard or Pro."
     },
     {
       "@type": "FAQPage",
