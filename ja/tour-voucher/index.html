@@ -1,0 +1,91 @@
+---
+sitemap: true
+---
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6830996469">
+<title>旅行の集合時間と場所を1枚の画像に｜無料の集合メモ・Dotislash</title>
+<meta name="description" content="LINEで旅行の待ち合わせを伝える、無料で登録不要の集合メモ。日付・現地時間・場所だけを画像に。ツアーの予約確認書をiPhoneでオフラインで読む練習用PDFもあります。">
+<link rel="canonical" href="https://dotislash.app/ja/tour-voucher/">
+<meta property="og:title" content="集合、何時だっけ？｜旅行の集合メモ">
+<meta property="og:description" content="予約番号は送らずに、日時と場所だけを1枚に。インストール不要で作れます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dotislash.app/ja/tour-voucher/">
+<meta property="og:image" content="https://dotislash.app/ja/tour-voucher/example.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png"><link rel="stylesheet" href="ticket.css">
+<script src="ticket.js" defer></script>
+</head>
+<body>
+<header><a href="/ja/"><img width="30" height="30" alt="" src="/assets/icon-180.png">Dotislash</a><a class="guide" href="#dot">iPhoneでPDFを読む <span>↓</span></a></header>
+<main>
+<div class="hero">
+<section class="intro">
+<p class="label">旅の道具　/　集合メモ</p>
+<h1>集合、何時だっけ？</h1>
+<p>予約番号は送らずに、日時と場所だけを1枚に。<br class="wide">LINEでそのまま共有できます。</p>
+</section>
+<div class="ticket">
+<canvas id="card" role="img" width="1350" height="945" aria-label="記入例 5月16日 現地時間7時45分 サンプルホテル台北 1階 東口ロビー">練習用の集合メモ</canvas>
+</div>
+<section class="edit">
+<noscript>画像を作るにはJavaScriptを有効にしてください。下の練習用PDFはそのまま使えます。</noscript>
+<div id="make" hidden>
+<button class="primary" type="button" id="start">自分の集合メモを作る <span>→</span></button>
+<p class="note">無料・登録不要。入力した内容はサイトに送信されません。</p>
+<a href="#read" class="shortcut">予約確認書の例を見る ↓</a>
+</div>
+<div id="fields" hidden>
+<div class="pair">
+<label>日付<input type="date" id="date" min="2020-01-01" max="2100-12-31"></label>
+<label>集合時間（現地）<input type="time" id="time"></label>
+</div>
+<label>集合場所<input id="where" maxlength="44" type="text" autocomplete="off" spellcheck="false" placeholder="ホテル名、階、入口など"></label>
+<p class="note" id="explain">予約番号や氏名は入れずに、日付と集合場所を原文でご確認ください。</p>
+<div class="actions">
+<button type="button" id="save" class="primary" disabled>画像を保存</button>
+<button type="button" id="share" hidden disabled>画像を共有</button>
+<button type="button" id="copy" disabled>文をコピー</button>
+</div>
+<p id="status" role="status"></p>
+<img id="preview" hidden alt="保存用の集合メモ" width="1350" height="945">
+<div id="manual" hidden><textarea readonly aria-label="コピー用の集合メモ" rows="4"></textarea></div>
+<button class="reset" type="button" id="reset">入力を消して例に戻る</button>
+</div>
+</section>
+</div>
+<section id="read">
+<div class="prompt">
+<p class="label">予約確認書を読む練習</p>
+<h2>8時に行けば、間に合う？</h2>
+<p>次のバスツアーの出発は8時です。どちらの時刻に集合しますか？</p>
+<div class="choices" hidden>
+<button type="button" data-pick="745">7:45</button><button type="button" data-pick="800">8:00</button>
+</div>
+<p id="feedback" role="status"></p>
+</div>
+<div class="voucher">
+<p>練習用・架空の予約確認書</p>
+<h3>台北発　日帰りバスツアー</h3>
+<dl><div><dt>出発</dt><dd>08:00</dd></div><div id="meet"><dt>集合</dt><dd>07:45</dd></div><div><dt>集合場所</dt><dd>サンプルホテル台北<br>1階 東口ロビー</dd></div></dl>
+<a download="バスツアー練習用.pdf" href="sample.pdf">練習用PDFを保存する ↓</a>
+</div>
+</section>
+<section id="dot">
+<div><p class="label">iPhoneで使う</p><h2>機内モードで、<br>PDFに質問する。</h2><p>Dotislashの無料モデルで試せます。Proの契約は不要です。</p>
+<a id="install" href="https://apps.apple.com/jp/app/apple-store/id6830996469?pt=129743226&amp;ct=jpmeet&amp;mt=8" class="primary">App Storeで無料入手 <span>↗</span></a>
+<p class="note">アプリ内課金あり。<a href="/ja/#plans">料金と無料で使える範囲</a></p></div>
+<ol>
+<li><b>出発前に準備</b><p>Wi-FiでDotをダウンロード（画像用ファイル込みで約1.25 GB）。練習用PDFを「ファイル」の「このiPhone内」に保存します。</p></li>
+<li><b>通信を切って質問</b><p>機内モードにしてWi-Fiもオフにします。新規チャットの「ファイルを読む」でPDFを選び、質問を送ります。</p><blockquote id="question">集合は現地時間で何時、どこですか？出発時刻と区別してください。</blockquote><button type="button" id="qcopy" hidden>質問をコピー</button><small id="qstatus" role="status"></small></li>
+<li><b>原文と見比べる</b><p>時刻だけでなく、階や入口も確認してください。変更の有無は通信が戻ったら主催者の最新案内でご確認ください。</p></li>
+</ol></section>
+<aside><p>このページのメモは手入力で作ります。画像のQRコードはこの作成ページを開くもので、入力内容は含みません。メモは参加券として使えません。PDFの読み取りには別途アプリを使用します。</p></aside>
+</main>
+<footer><a href="/ja/">Dotislash 日本語</a><a href="/privacy.html">プライバシー</a><a href="/support.html">サポート</a></footer>
+</body>
+</html>

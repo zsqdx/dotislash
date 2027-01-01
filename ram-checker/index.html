@@ -2,8 +2,8 @@
 layout: default
 wide: true
 body: memory-guide
-title: "iPhone RAM for local AI | Model sizes and 8B Q4 calculator"
-description: "How much of an iPhone’s RAM can one app use? Check your model, estimate memory for an 8B Q4 file and find your current iOS memory budget in Dotislash."
+title: "iPhone RAM limits for local AI | 8B Q4 memory calculator"
+description: "Can an 8B Q4 model fit on your iPhone? Estimate weights and cache, look up your phone’s RAM and check how much memory iOS makes available to one app."
 permalink: /ram-checker/
 ---
 <style>
@@ -71,7 +71,7 @@ permalink: /ram-checker/
 </style>
 
 <h1>iPhone RAM for local AI</h1>
-<p class="guide-intro">Find a model. <a href="#memory">Check usable RAM</a></p>
+<p class="guide-intro"><a href="#memory">Check the iOS app memory limit</a> · <a href="#q4">Estimate 8B Q4 memory</a></p>
 
 <section id="ram-checker" aria-label="Dotislash compatibility">
   <div class="checker-controls">
@@ -154,7 +154,7 @@ permalink: /ram-checker/
 </section>
 
 <section id="memory">
-  <h2>How much of 12 GB can an iPhone app use?</h2>
+  <h2>How much of the iPhone 17 Pro’s 12 GB can one app use?</h2>
   <p>An <a href="?device=iphone-17-pro#ram-checker">iPhone 17 Pro</a> has <a href="https://www.macrumors.com/2025/09/09/iphone-17-pro-iphone-air-ram-amounts/">12 GB of RAM</a>. Your app’s memory limit can change while it runs. iOS can close an app under memory pressure, a process called <a href="https://developer.apple.com/documentation/xcode/identifying-high-memory-use-with-jetsam-event-reports">jetsam</a>. A browser can’t measure how much memory iOS will give another app.</p>
   <p>To check on your iPhone, open <strong>Dotislash → Hub → Settings → Diagnostics</strong>. Read <strong>Available to this app</strong> before and after loading a model. The reading refreshes every two seconds.</p>
   <details>
