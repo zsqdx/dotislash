@@ -1,0 +1,131 @@
+---
+sitemap: true
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin">
+  <meta name="apple-itunes-app" content="app-id=6830996469">
+  <title>iPhoneでPDFにオフラインで質問する｜Dotislash（ドティスラッシュ）</title>
+  <meta name="description" content="iPhoneの中で日本語のPDFを読み、納期や金額を原文と照合。無料のDotで試せる制作依頼書と質問例、必要な空き容量、日本のApp Storeでの年額と買い切りの違いを紹介します。">
+  <link rel="canonical" href="https://dotislash.app/ja/">
+  <link rel="alternate" hreflang="ja" href="https://dotislash.app/ja/">
+  <link rel="alternate" hreflang="en" href="https://dotislash.app/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://dotislash.app/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://dotislash.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dotislash">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://dotislash.app/ja/">
+  <meta property="og:title" content="初稿はいつ？ 支払いはいつ？ iPhoneでPDFに質問">
+  <meta property="og:description" content="無料モデルのDotで、日本語の制作依頼書を機内モードで読み解く手順を紹介します。">
+  <meta property="og:image" content="https://dotislash.app/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
+  <link rel="stylesheet" href="/ja/guide.css">
+  <script defer src="/assets/app-store.js?v=ja1"></script>
+  <script defer src="/assets/offline-demo/copy.js"></script>
+  <script defer src="/ja/guide.js"></script>
+</head>
+<body>
+  <header>
+    <a href="/ja/" class="brand"><img src="/assets/icon-180.png" alt="" width="36" height="36">Dotislash</a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#plans">料金</a>
+      <a href="/" lang="en">English</a>
+    </nav>
+  </header>
+  <main>
+    <section class="lead" aria-labelledby="headline">
+      <div class="intro">
+        <p class="eyebrow">iPhoneの中で動くAI</p>
+        <h1 id="headline">機内モードでも、<br>PDFに質問。</h1>
+        <p class="intro-body">初稿の締め切りと、報酬の支払日。<br>圏外でも、保存した依頼書から探せます。</p>
+        <a class="store" href="https://apps.apple.com/jp/app/id6830996469" data-campaign="jp">App Storeで無料入手<span aria-hidden="true">↗</span></a>
+        <p class="small">登録不要。無料モデルのDotは画像用ファイル込みで約<span class="unit">1.25 GB</span>です。</p>
+      </div>
+      <div class="example">
+        <article class="sheet" aria-labelledby="brief">
+          <div class="paper-head"><span>検証用サンプル</span><span>PDF &nbsp; / &nbsp; 1ページ</span></div>
+          <h2 id="brief">制作依頼書</h2>
+          <p>表紙イラストの制作を依頼します。</p>
+          <p id="draft">初稿の提出期限は<mark>2027年5月12日</mark>です。</p>
+          <p id="payment">依頼主は<mark>2027年5月20日</mark>までに<mark>85,000円</mark>を制作者に支払います。</p>
+          <div class="paper-foot">架空の書類から抜粋</div>
+        </article>
+        <div class="reader" id="reader" hidden>
+          <div class="switch" role="group" aria-label="原文で確かめる項目">
+            <button data-section="draft" type="button" aria-pressed="true" aria-controls="draft answer">初稿の期限</button>
+            <button data-section="payment" type="button" aria-pressed="false" aria-controls="payment answer">報酬と期限</button>
+          </div>
+          <p id="answer" role="status" aria-live="polite"></p>
+        </div>
+        <a class="sample" href="/assets/offline-demo/ja.pdf" download="制作依頼書.pdf">このPDFを保存する <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="reading" id="test">
+      <h2>自分の書類を使わずに試す</h2>
+      <p>上の表示は原文を照合するための例です。アプリで同じ依頼書を試すには、次の手順で進めます。</p>
+      <ol>
+        <li><strong>準備はWi-Fiで。</strong> Dotislashを開いてDotをダウンロードします。上のPDFを「ファイル」アプリの「このiPhone内」に保存します。</li>
+        <li><strong>通信を切って添付。</strong> 機内モードをオンにし、Wi-Fiをオフにします。新規チャットで「ファイルを読む」をタップし、制作依頼書を選びます。</li>
+        <li><strong>質問して原文を確認。</strong> 下の質問を送信します。回答の日付と金額をPDFの「初稿の提出」「報酬の支払い」と見比べてください。</li>
+      </ol>
+      <div class="prompt">
+        <p id="question">この依頼書の初稿の提出期限、支払期限、報酬額を日本語で簡潔に教えてください。</p>
+        <button type="button" hidden id="copy" data-done="コピーしました" data-fail="選択してコピー" aria-live="polite">質問をコピー</button>
+      </div>
+      <p class="small">バージョン1.1.6のシミュレータ環境で、無料モデルのDotがこの1ページのPDFから2つの期限と金額を読み取ることを確認しました。回答は毎回同じとは限りません。</p>
+      <details>
+        <summary>ファイルを保存せずに試すには？</summary>
+        <p>新規チャットの「サンプルを試す」を選ぶと、契約書の例と質問が入ります。そのまま送信できます。内蔵の例では報酬は850米ドルです。上のPDFの85,000円とは異なります。</p>
+      </details>
+    </section>
+
+    <section class="reading" id="plans">
+      <h2>どこまで無料？</h2>
+      <p>Dotとのチャット、PDFの読み取り、続けて質問するところまで無料です。書類やスライドなどの作成・編集は合計で週3回、定期タスクは同時に1件まで使えます。</p>
+      <p>Proではこれらの回数制限がなくなります。年払いと買い切りで使えるProの機能は同じです。</p>
+      <dl class="prices">
+        <div><dt>年額プラン</dt><dd>10,000円<span> / 年</span></dd></div>
+        <div><dt>買い切り</dt><dd>25,000円<span> / 1回</span></dd></div>
+      </dl>
+      <p>今の価格で年額プランを3回支払うと合計30,000円です。3年間使うなら、買い切りのほうが5,000円安くなります。</p>
+      <p class="small">日本のApp Storeで2027年1月1日に確認した表示額に基づきます。割引や無料期間は計算に含みません。アプリの「設定」→「プラン」→「Proを入手」から、Appleの購入確認画面で最新の価格をご確認ください。</p>
+      <details>
+        <summary>14日間の無料体験と自動更新</summary>
+        <p>年額プランの購入画面に14日間の無料体験が表示される方が対象です。解約しない場合、無料期間の終了後に年額料金が発生し、以降は自動更新されます。継続しない場合は、<a href="https://support.apple.com/ja-jp/118428">Appleの案内</a>に従い、無料期間終了の24時間以上前に解約してください。買い切りには自動更新はありません。</p>
+      </details>
+      <details>
+        <summary>35Bモデルのダウンロードは必要？</summary>
+        <p>このPDFの例はDotで試せます。35Bモデルは対応端末で1日5回まで無料で試せます。メモリは<span class="unit">8 GB</span>以上が目安です。画像用ファイル込みで約<span class="unit">23.23 GB</span>をダウンロードするため、約<span class="unit">24 GB</span>の空き容量を確保してください。購入しても端末の対応条件は変わりません。</p>
+      </details>
+      <a class="store" href="https://apps.apple.com/jp/app/id6830996469" data-campaign="jp">無料のDotから試す<span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="reading" id="details">
+      <h2>書類を開く前に</h2>
+      <details open>
+        <summary>書類や質問はどこで処理される？</summary>
+        <p>添付書類と質問は端末内で処理します。1.1.6では添付がある会話で、追加の質問でもウェブ検索やウェブページの読み込みを無効にしています。</p>
+        <p>本文を貼り付けただけでは添付扱いになりません。通常の会話でウェブ検索を使うと、質問に含まれる語句が検索先に送られる場合があります。モデルの取得には通信が必要です。共有やバックアップについては<a href="/privacy.html">プライバシーポリシー（英語）</a>をご覧ください。</p>
+      </details>
+      <details>
+        <summary>どんなPDFでも読める？</summary>
+        <p>文字を選択できるPDFが向いています。画像だけのスキャンは文字を抽出できない場合があります。段組みや複雑な表、長い文書では読み違いや抜けが生じることがあります。契約の条件や金額は必ず原文で確認してください。</p>
+      </details>
+      <details>
+        <summary>対応するiPhoneと空き容量</summary>
+        <p>無料モデルのDotはiOS 17以上を搭載したiPhone 12以降が目安です。ダウンロード前に「ハブ」→「モデル」で使えるモデルを確認してください。Dotの初回ダウンロードには約<span class="unit">2 GB</span>の空きをおすすめします。</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <span>Dotislash（ドティスラッシュ）</span>
+    <nav aria-label="関連ページ"><a href="/support.html">サポート（英語）</a><a href="/zh/" lang="zh-Hans">中文</a><a href="/" lang="en">English</a></nav>
+  </footer>
+</body>
+</html>

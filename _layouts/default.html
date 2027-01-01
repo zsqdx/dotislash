@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="strict-origin">
 {% unless page.shared %}<meta name="apple-itunes-app" content="app-id=6830996469">{% endunless %}
-<script defer src="/assets/app-store.js?v=ram1"></script>
+<script defer src="/assets/app-store.js?v=ja1"></script>
 {% assign page_title = page.title | default: site.title %}{% assign page_desc = page.description | default: site.description %}{% assign page_url = page.url | replace: 'index.html', '' %}
 <title>{{ page_title }}</title>
 <meta name="description" content="{{ page_desc }}">
 <link rel="canonical" href="https://dotislash.app{{ page_url }}">
 {% if page.hreflang_en %}<link rel="alternate" hreflang="en" href="https://dotislash.app{{ page.hreflang_en }}">
 <link rel="alternate" hreflang="zh-Hans" href="https://dotislash.app{{ page.hreflang_zh }}">
+<link rel="alternate" hreflang="ja" href="https://dotislash.app/ja/">
 <link rel="alternate" hreflang="x-default" href="https://dotislash.app{{ page.hreflang_en }}">
 {% endif %}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Dotislash">
@@ -37,11 +38,23 @@
 {% endif %}<link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+@media (max-width: 700px) {
+  .top nav:has(.jp-guide) a:not(.jp-guide):not(.nav-cta):not([href="/support.html"]){display:none}
+  .top nav:has(.jp-guide){gap:10px}
+  .top nav .jp-guide{display:inline-flex;align-items:center;min-height:44px}
+  .top nav:has(.jp-guide) .nav-cta{padding:6px 10px}
+}
+@media (max-width:410px){
+  .top nav:has(.jp-guide) a[href="/support.html"]{display:none}
+}
+</style>
 </head>
 <body class="{{ page.body }}">
 <header class="top">
   <a class="brand" href="/"><img src="/assets/icon-180.png" alt="" width="32" height="32"><span>Dotislash</span></a>
   <nav>
+    {% if page.home or page.url == '/offline-pdf-ai-iphone/' or page.lang == 'zh-Hans' %}<a class="jp-guide" href="/ja/" lang="ja" hreflang="ja">日本語</a>{% endif %}
     <a href="/#agent">Agent</a>
     <a href="/#features">Features</a>
     <a href="/support.html">Support</a>
@@ -69,6 +82,7 @@
       <a href="/offline-ai/">Offline AI</a>
       <a href="/private-ai/">Private AI</a>
       <a href="/ai-agent/">AI agent</a>
+      <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
       <a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
       <a href="mailto:sqz@dotislash.app">sqz@dotislash.app</a>
     </nav>

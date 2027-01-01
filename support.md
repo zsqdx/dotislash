@@ -25,6 +25,8 @@ description: "Get help with private files, voice journals, offline reading, alar
 
 <h2 id="dotislash">Dotislash — Getting started</h2>
 
+<p lang="ja"><a href="/ja/" hreflang="ja">日本語のPDFで試す方法と日本の料金</a></p>
+
 <details><summary>How do I check dates in a private PDF offline?</summary>
 <p>Download Dot over Wi-Fi if it’s offered on your device. The model is about <strong>1.05 GB</strong> plus <strong>203 MB</strong> for vision. You can skip the optional 35B Pro model for this task. Save a text PDF locally and disconnect from Wi-Fi and cellular data. Tap <strong>+</strong>, attach the file and ask “List each date, what it means and the exact sentence it came from.” Compare every answer with the original. Try the <a href="/#private-files">fictional contract</a> first.</p></details>
 
