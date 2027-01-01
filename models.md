@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Dotislash Models: AI Models That Run on Your iPhone"
-description: "The AI models Dotislash runs on the iPhone, including Dot (about 1.05 GB plus 203 MB for vision) and optional 35B Pro (about 22.62 GB, 8 GB RAM or more)."
+description: "The AI models Dotislash runs on the iPhone, including Dot (1.25 GB with vision) and optional 35B Pro (23.23 GB with vision, at least 8 GB RAM)."
 permalink: /models/
 ---
 
@@ -27,15 +27,28 @@ Made for older iPhones, whose graphics chip the larger models can't use well. It
 
 ## Standard
 
-**2.5 GB download · for 6 GB iPhones · 20 replies a day free, no limit with Dotislash Pro**
+**About 3.15 GB with vision · for 6 GB iPhones · 20 replies a day free**
 
 Balanced model offered on 6 GB iPhones that can't run Pro. It reads photos, makes slides, and handles Dig deeper research.
 
 ## Pro
 
-**Optional · about 22.62 GB across two model files · 8 GB RAM or more**
+**Optional · about 23.23 GB with vision · 8 GB RAM or more**
 
-The 35B model is available for more complex tasks and Dig deeper. Check available storage and use Wi-Fi for this larger download. On 8 GB iPhones, Dot handles photos. On supported devices, Pro can use a separate vision file.
+Try up to five replies a day with the 35B model on a compatible device before deciding whether to pay for Pro. The two model files total about 22.62 GB. A fresh download includes a 611 MB vision file. On 8 GB iPhones, Dot handles photos.
+
+## How much space should I leave free?
+
+Check **Hub → Settings → Diagnostics → Free storage**. Dotislash checks for an extra 500 MB beyond the files it still needs. These estimates assume a fresh model download after installing the app.
+
+| Model | Total download | Suggested free space |
+|---|---:|---:|
+| Dot with vision | 1.25 GB | 2 GB |
+| Mini | 1.28 GB | 2 GB |
+| Standard with vision | 3.15 GB | 4 GB |
+| Pro with vision | 23.23 GB | 24 GB |
+
+If you keep Dot and add the 35B model, the two sets of files occupy about 24.49 GB together. Leave extra room for your own documents and iOS updates. [Compare Pro plans](/watch/#purchase).
 
 ## Good to know
 

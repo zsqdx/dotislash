@@ -38,10 +38,13 @@ description: "Get help with private files, voice journals, offline reading, alar
 <p>No. There is no account, no analytics, and no tracking. Your chats, attached files, photos, memory, and generated documents stay on your device and are processed locally. Optional searches can include words from your questions. Opening web links and using location services can also make network requests. For private documents, work offline. See the <a href="/privacy.html">privacy policy</a>.</p></details>
 
 <details><summary>Which iPhones and Macs can run Dotislash?</summary>
-<p>Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the optional 35B Pro model (about 22.62 GB across two files) for iPhones with 8 GB of memory or more and Apple Silicon Macs. See <a href="/models/">Models</a> for details.</p></details>
+<p>Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (about 1.25 GB with vision) for devices with 4 GB of memory or more, Standard (about 3.15 GB with vision) for 6 GB iPhones, and the optional 35B Pro model (about 23.23 GB with vision) for iPhones with 8 GB of memory or more and Apple Silicon Macs. See <a href="/models/">Models</a> for details.</p></details>
 
 <details><summary>Which model should I choose?</summary>
 <p>The welcome page downloads Dot, a fast everyday companion that reads photos, speaks naturally, and searches the web when needed. On iPhones with 8 GB of memory or more, you can also download Pro (a 35B model) for heavier tasks and Dig deeper research; on 6 GB iPhones, Standard adds deeper reasoning. The Models page shows only what your iPhone can run. See <a href="/models/">Models</a> for sizes and requirements.</p></details>
+
+<details><summary>Do I need 24 GB of space to try Dotislash?</summary>
+<p>No. Start with free Dot (about 1.25 GB with vision) for a local PDF. The separate 35B model needs more space. For a fresh download, allow about 24 GB free. The app checks for an extra 500 MB beyond the missing files. See <a href="/models/">download sizes</a> and check <strong>Hub → Settings → Diagnostics → Free storage</strong> before starting.</p></details>
 
 <details><summary>A download is taking a long time.</summary>
 <p>The page shows the speed while it downloads. Keep the app open on Wi-Fi for the fastest download; it carries on in the background if you leave. If it says "Waiting for Wi-Fi…", join a Wi-Fi network, or turn on <strong>Settings → Downloads → Use cellular data</strong> and download again. A download that stops picks up where it left off when it can.</p></details>
@@ -186,7 +189,7 @@ Dotislash is built on open-source software. Licenses are in **Settings → About
       "name": "Which iPhones and Macs can run Dotislash?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (1.05 GB) for devices with 4 GB of memory or more, Standard (2.5 GB) for 6 GB iPhones, and the optional 35B Pro model (about 22.62 GB across two files) for iPhones with 8 GB of memory or more and Apple Silicon Macs."
+        "text": "Dotislash works on iPhone running iOS 17 or later and on Apple Silicon Macs. The app automatically offers only the models your device has memory for: Mini (1.3 GB) for iPhone 11 and older, Dot (about 1.25 GB with vision) for devices with 4 GB of memory or more, Standard (about 3.15 GB with vision) for 6 GB iPhones, and the optional 35B Pro model (about 23.23 GB with vision) for iPhones with 8 GB of memory or more and Apple Silicon Macs."
       }
     },
     {

@@ -10,7 +10,7 @@ permalink: /private-ai/
 Ask for the renewal date and notice deadline in a contract, along with the sentence behind each date. Check the result against the original. Try the [sample PDF workflow](/offline-pdf-ai-iphone/) before working with sensitive documents.
 
 <div class="box">
-<p><strong>Start with Dot.</strong> The model is about 1.05 GB plus 203 MB for vision. The optional 35B Pro model is about 22.62 GB and needs at least 8 GB of RAM. <a href="/models/">Compare downloads</a>.</p>
+<p><strong>Start with Dot.</strong> The model is about 1.05 GB plus 203 MB for vision. The optional 35B model needs at least 8 GB of RAM and about 23.23 GB of storage with its vision file. <a href="/models/">Compare downloads</a>.</p>
 </div>
 
 ## What you can do with a document

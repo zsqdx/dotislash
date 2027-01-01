@@ -208,7 +208,7 @@ permalink: /ram-checker/
 <h2>Questions before upgrading</h2>
 <details open>
   <summary>Can I try the 35B model before I buy?</summary>
-  <p>On a compatible device with at least 8 GB of RAM, the free plan includes five Pro replies a day. Allow about 22.62 GB for the model files, plus space for the app, documents and any vision files. Check the download size in the app before starting.</p>
+  <p>On a compatible device with at least 8 GB of RAM, the free plan includes five Pro replies a day. The 22.62 GB model and 611 MB vision file total about 23.23 GB. Allow 24 GB of free storage for a fresh download.</p>
 </details>
 <details>
   <summary>Which model works on my iPhone?</summary>
@@ -300,7 +300,7 @@ permalink: /ram-checker/
         if (d.ram === 6) return ["35B needs more memory", "Try 20 Standard replies per day for free. A paid plan lifts that limit. The 35B model needs at least 8 GB of RAM.", "/models/", "Compare compatible models"];
         return ["Use Dot on this device", "The 35B model needs at least 8 GB of RAM. No purchase will change this. Start with Dot for free chat and file reading.", "/watch/", "See the offline PDF test"];
       }
-      return ["Try five Pro replies a day for free", "Check Hub → Models first. The two 35B files take 22.62 GB of storage. Pro lifts the daily reply limit on supported devices.", "/watch/#purchase", "Compare yearly and lifetime"];
+      return ["Try five Pro replies a day for free", "Check Hub → Models first. Leave 24 GB free for the 22.62 GB model and its 611 MB vision file. Pro lifts the daily limit.", "/watch/#purchase", "Compare yearly and lifetime"];
     }
     if (goal === "files") return ["Three creations or edits a week are free", "Presentations, documents and games share this allowance. Pro lifts the weekly limit. Reading files stays free.", "/watch/#plans", "Compare free and Pro"];
     if (goal === "tasks") return ["One scheduled task is free", "Pro lets you keep more than one task scheduled at a time. Tasks that use web search still need internet access.", "/watch/#plans", "Compare free and Pro"];
@@ -405,7 +405,7 @@ permalink: /ram-checker/
           "name": "Can I try the 35B model before I buy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On a compatible device with at least 8 GB of RAM, the free plan includes five Pro replies a day. Allow about 22.62 GB for the model files, plus space for the app, documents and any vision files. Check the download size in the app before starting."
+            "text": "On a compatible device with at least 8 GB of RAM, the free plan includes five Pro replies a day. The 22.62 GB model and 611 MB vision file total about 23.23 GB. Allow 24 GB of free storage for a fresh download."
           }
         },
         {
