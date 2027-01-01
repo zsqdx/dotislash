@@ -27,10 +27,11 @@ sitemap: true
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.png">
-<link rel="stylesheet" href="/assets/offline-demo/demo.css?v=plans2">
+<link rel="stylesheet" href="/assets/offline-demo/demo.css?v=region1">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Kann dein iPhone im Flugmodus Fragen zu einem PDF beantworten?", "description": "Sieh dir an, wie ein iPhone ohne WLAN zwei Fristen aus einem PDF liest. Lade das Beispiel herunter und teste das kostenlose Dot-Modell ohne Anmeldung.", "inLanguage": "de", "url": "https://dotislash.app/de/", "uploadDate": "2026-12-31T10:39:00-08:00", "duration": "PT16.3S", "thumbnailUrl": "https://dotislash.app/assets/offline-demo/de.jpg", "contentUrl": "https://dotislash.app/assets/offline-demo/de.mp4", "transcript": "Warte mal, das geht im Flugmodus? WLAN ist aus. Und hier ist der Auftrag. Wann krieg ich mein Geld? Ah, am Zwölften muss ich liefern. Und die achthundertfünfzig Dollar? Die sind am Zwanzigsten fällig. Dotislash. Probier’s offline!", "publisher": {"@type": "Organization", "name": "Dotislash", "url": "https://dotislash.app/", "logo": {"@type": "ImageObject", "url": "https://dotislash.app/assets/icon-512.png"}}}</script>
 <script defer src="/assets/app-store.js?v=plans1"></script>
 <script defer src="/assets/offline-demo/copy.js"></script>
+<script defer src="/assets/offline-demo/regions.js?v=1"></script>
 </head>
 <body>
 <header><a class="logo" href="/"><img width="33" height="33" alt="" src="/assets/icon-180.png"> Dotislash</a>
@@ -70,6 +71,11 @@ sitemap: true
   </div>
   <h3 id="purchase">Jahresabo oder Einmalkauf?</h3>
   <p>Beide schalten dieselben Pro-Funktionen frei. Das Abo verlängert sich jährlich bis zur Kündigung. Beim Einmalkauf zahlst du nur einmal.</p>
+  <div class="region-picker" hidden>
+    <label for="region-choice">App Store-Region</label>
+    <select id="region-choice" aria-describedby="region-note"></select>
+    <p id="region-note">Wähle die Region deines Apple Accounts. Die Auswahl ändert nur das Rechenbeispiel.</p>
+  </div>
   <table class="plan-costs">
     <caption>Preisbeispiel für den deutschen App Store · 31. Dezember 2026</caption>
     <thead><tr><th scope="col">Nutzung</th><th scope="col">Jahresabo</th><th scope="col">Einmalkauf</th></tr></thead>
@@ -79,7 +85,8 @@ sitemap: true
       <tr><th scope="row">3 Jahre</th><td>209,97 €</td><td>179,99 €</td></tr>
     </tbody>
   </table>
-  <p>Bei gleichbleibenden Preisen ist das Abo für ein oder zwei Jahre günstiger. Ab der dritten Jahreszahlung kostet der Einmalkauf insgesamt <b>29,98 € weniger</b>. Die Rechnung berücksichtigt keine Probezeit oder Rabatte.</p>
+  <p id="price-difference" role="status" aria-live="polite">Bei gleichbleibenden Preisen ist das Abo für ein oder zwei Jahre günstiger. Ab der dritten Jahreszahlung kostet der Einmalkauf insgesamt <b>29,98 € weniger</b>. Die Rechnung berücksichtigt keine Probezeit oder Rabatte.</p>
+  <p class="cost-source" hidden><a id="region-source" href="https://apps.apple.com/de/app/id6830996469"></a></p>
   <p class="checkout-note">Öffne <b>Einstellungen → Tarif → Pro holen</b> in Dotislash. Vor dem Kauf siehst du bei Apple den für dich geltenden Preis und ein eventuell verfügbares Probeabo.</p>
   <div class="links"><a class="cta" data-campaign="plans" href="https://apps.apple.com/app/id6830996469">Dotislash im App Store ↗</a><a class="pdf" href="/models/">Modellgrößen prüfen</a></div>
   <small>Auf unterstützten Geräten mit mindestens 8 GB Arbeitsspeicher kannst du das 35B-Modell vor dem Kauf testen. Halte für den ersten Download rund 24 GB frei (22,62 GB für das Modell und 611 MB für die Bilderkennung).</small>

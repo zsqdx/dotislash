@@ -91,6 +91,10 @@ description: "Get help with private files, voice journals, offline reading, alar
 <details><summary>What is free, and what does Pro add?</summary>
 <p>Free: Dot without limits, chat, voice, web search, reading files and photos, first aid, and the app lock. Free use also includes 5 Pro replies a day (or 20 Standard replies on 6 GB iPhones), 3 slide decks, documents or games a week, daily Dig deeper research, and one scheduled task. <strong>Dotislash Pro</strong> removes all of these limits.</p></details>
 
+<details><summary>Why do I see a different price or currency?</summary>
+<p>Use the country or region of the Apple Account you buy with. A dollar example in a store description or review can be for a different country. <a href="/watch/#purchase">Compare annual and lifetime examples by region</a>. Selecting a region on this page only changes the comparison.</p>
+<p>In Dotislash, open <strong>Settings → Plan → Get Pro</strong>. Read the currency, billing period and trial terms on the Apple confirmation sheet. If anything looks wrong, dismiss it before confirming. The Apple sheet shows the price you would pay.</p></details>
+
 <details><summary>How much does it cost?</summary>
 <p>The US App Store price is $59.99 a year or $149.99 for lifetime access. Eligible accounts may see a 14-day trial on the annual plan. Check the local price and any trial on Apple’s purchase sheet before confirming.</p></details>
 

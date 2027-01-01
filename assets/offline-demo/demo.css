@@ -75,3 +75,16 @@ footer{padding-bottom:36px}
  .plan-costs :is(th,td){padding-left:6px}
  .plan-costs th:first-child{padding-left:0}
 }
+
+.region-picker{margin-top:22px;max-width:695px}
+.region-picker label{display:block;font-size:15px;font-weight:650;margin-bottom:6px}
+.region-picker select{font:inherit;font-size:16px;background:#202442;color:var(--paper);border:1px solid #777f9d;border-radius:10px;padding:10px 12px;min-height:46px;width:min(100%,390px)}
+.region-picker select:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.plan-guide #region-note,.plan-guide .cost-source{font-size:14px;margin-top:9px;color:var(--dim)}
+.plan-costs caption{color:var(--sun);font-size:15px;font-weight:600}
+.plan-costs td{white-space:nowrap}
+@media(max-width:374px){
+  .plan-costs{font-size:13px}
+  .plan-costs :is(th,td){padding-left:4px}
+  .plan-costs th:first-child{padding-left:0}
+}
