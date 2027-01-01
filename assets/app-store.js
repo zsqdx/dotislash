@@ -3,6 +3,10 @@
 (() => {
   const providerToken = '129743226';
   const sources = new Set(['site', 'demo', 'plans', 'ram', 'jp', 'gh', 'ig', 'tt', 'xhs', 'yt']);
+  // Round 2 is limited to the Japanese guide. Preserve the legacy codes everywhere.
+  if (location.pathname === '/ja/') {
+    for (const token of ['jp2yt', 'jp2tt', 'jp2media']) sources.add(token);
+  }
   const pageSource = location.pathname === '/ram-checker/' ? 'ram' : 'site';
   const params = new URLSearchParams(location.search);
   const requestedApps = params.getAll('app');
